@@ -1,0 +1,523 @@
+{
+    "label": "Hechizos",
+    "entries": {
+        "lU9lQiwqGUz427YQ": {
+            "name": "Dividir el Ka",
+            "description": "<p>Una porción de la esencia vital del lanzador —su «ka»— se transfiere a uno de sus órganos vitales o a un objeto, permitiéndole sobrevivir como entidad separada si su cuerpo muere.</p>"
+        },
+        "MqI4b5l1CTvRxmG9": {
+            "name": "Destierro de Yde Etad",
+            "description": "<p>Envía de vuelta a su origen a la mayoría de inteligencias trans-dimensionales de naturaleza humana o similar. Es una de las pocas defensas fiables contra ciertos tipos de posesión.</p>"
+        },
+        "7y4QfL6JZXsNEEbJ": {
+            "name": "Vincular a Byakhee",
+            "description": "<p>Vincula a un Byakhee previamente convocado, obligándole a servir al lanzador. Un silbato encantado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+        },
+        "7IH9zTiZOgoCNpwq": {
+            "name": "Vincular a Retoño Oscuro",
+            "description": "<p>Vincula a un Retoño Oscuro convocado, obligándole a obedecer al lanzador. Un cuchillo encantado usado en un sacrificio ritual proporciona un dado de bonificación.</p>"
+        },
+        "yNx7CHGQrzPCcoFZ": {
+            "name": "Vincular a Vagabundo Dimensional",
+            "description": "<p>Vincula a un Vagabundo Dimensional, sometiéndolo a la voluntad del lanzador. Poseer una daga encantada de metal puro otorga un dado de bonificación.</p>"
+        },
+        "LFMkHi0g1QjmiFIW": {
+            "name": "Vincular a Vampiro de Fuego",
+            "description": "<p>Vincula a un Vampiro de Fuego convocado. Si el lanzador está dentro de una hoguera al lanzar el hechizo, obtiene un dado de bonificación a la tirada de POD enfrentada.</p>"
+        },
+        "tZfugKWh7Vr3ioSB": {
+            "name": "Vincular a Horror Cazador",
+            "description": "<p>Vincula a un Horror Cazador. Requiere el sacrificio de sangre de un ser sintiente. El lanzador no realiza la tirada de POD en el mismo asalto en que mata a la víctima.</p>"
+        },
+        "ZRYtpFu1nBe2m27J": {
+            "name": "Vincular a Nightgaunt",
+            "description": "<p>Vincula a un Nightgaunt convocado. Una piedra con el Signo Primordial grabado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+        },
+        "1xtWUOdV8wUXL2BB": {
+            "name": "Vincular a Servidor de los Dioses Exteriores",
+            "description": "<p>Vincula a un Servidor de los Dioses Exteriores. Poseer una flauta encantada otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+        },
+        "XWHbxQXSfJ2p4Uch": {
+            "name": "Vincular a Vampiro Estelar",
+            "description": "<p>Vincula a un Vampiro Estelar convocado. Poseer un libro encantado con el hechizo inscrito otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+        },
+        "1ynBUTn3M6kpOlBC": {
+            "name": "Bendecir la Hoja",
+            "description": "<p>Crea una hoja capaz de dañar o matar entidades que no pueden ser heridas por armas mundanas. La hoja bendecida puede infligir daño real a seres del Mito.</p>"
+        },
+        "B6kvMZXgRgEBYClC": {
+            "name": "Distorsión Corporal de Gorgoroth",
+            "description": "<p>Permite al lanzador cambiar su forma física adoptando cualquier apariencia deseada, aunque mantiene su mente original intacta durante la transformación.</p>"
+        },
+        "LH7xvAGSbTlySldN": {
+            "name": "Aliento de las Profundidades",
+            "description": "<p>Los pulmones del objetivo se llenan de agua de mar, causando potencialmente una desagradable muerte por ahogamiento aunque la víctima esté en tierra firme.</p>"
+        },
+        "86H7VG9fJgB3cH6q": {
+            "name": "Elaborar Hidromiel Espacial",
+            "description": "<p>Elabora una bebida dorada y maravillosa que permite al consumidor viajar a través del espacio y visitar otros mundos y dimensiones en un estado de trance.</p>"
+        },
+        "vylkprpdnNcbV5RV": {
+            "name": "Convocar a Azathoth",
+            "description": "<p>Convocar a este dios es extremadamente peligroso y puede destruir toda vida en la zona. Requiere una hoguera, un silbato y los rituales correctos entonados durante horas.</p>"
+        },
+        "RYotgMGkfbsjLmOS": {
+            "name": "Convocar a Cthugha",
+            "description": "<p>Cthugha irrumpe a través de una llama sostenida por el lanzador. Su presencia destruye cualquier no muerto, demonio o criatura del Mito en la zona.</p>"
+        },
+        "1WlRRTc7d4vTBnjh": {
+            "name": "Convocar a Cyaegha",
+            "description": "<p>Despierta a Cyaegha de su largo sueño. La deidad exige un sacrificio y puede decidir actuar en contra del lanzador si no está satisfecha con la ofrenda.</p>"
+        },
+        "siG17Xj2ZAaNVFfx": {
+            "name": "Convocar a Ghatanothoa",
+            "description": "<p>Convoca al Señor del Volcán. El hechizo supuestamente lo obliga a aparecer aunque se dice que puede actuar contra la voluntad del lanzador si no se dan las condiciones correctas.</p>"
+        },
+        "wgJOrjkW2XL5QWBZ": {
+            "name": "Convocar a Hastur",
+            "description": "<p>Convoca a la deidad a nueve grandes bloques de piedra dispuestos en V. Solo puede lanzarse cuando el Rey Amarillo es visible en el firmamento.</p>"
+        },
+        "NrTj6fuvG08knXs4": {
+            "name": "Convocar al Hombre Cornudo (Avatar de Nyarlathotep)",
+            "description": "<p>Convoca al Hombre Cornudo, un avatar de Nyarlathotep, generalmente invocado por covens de brujas que se reúnen en bosques remotos bajo la luna llena.</p>"
+        },
+        "VLBWz2nWBvYOesDh": {
+            "name": "Convocar a Ithaqua",
+            "description": "<p>Dirige la atención de Ithaqua hacia el lanzador. Sin embargo, la presencia del Gran Antiguo puede ser peligrosa incluso para quien lo convoca.</p>"
+        },
+        "bVeDNjCVxa1UIEpt": {
+            "name": "Convocar a Nyogtha",
+            "description": "<p>Invoca el favor de Nyogtha, quien aparece para conceder una gracia al lanzador, si Nyogtha lo considera apropiado según sus criterios inescrutables.</p>"
+        },
+        "4UGrZ0h89S3CmaSG": {
+            "name": "Convocar a Shub-Niggurath",
+            "description": "<p>Convoca al Dios Exterior a un altar de piedra consagrado, que debe estar situado en oscuridad total al aire libre. El ritual requiere sacrificios y plegarias específicas.</p>"
+        },
+        "yvnqhwXUOWTS59Mm": {
+            "name": "Convocar a Yog-Sothoth",
+            "description": "<p>Convoca al Dios Exterior a una torre de piedra especialmente construida. La torre debe estar en pie y haberse usado en rituales previos durante al menos un año.</p>"
+        },
+        "7BfdHPtmzkU9MMiR": {
+            "name": "Convocar y Disipar"
+        },
+        "D9PxO8ikyDlxhs0s": {
+            "name": "Causar/Curar Ceguera",
+            "description": "<p>El objetivo sufre ceguera completa y permanente como si hubiera sufrido un derrame cerebral. El mismo hechizo, lanzado de forma inversa, puede devolver la visión.</p>"
+        },
+        "I0As5RAqtlUs2xyT": {
+            "name": "Cántico de Thoth",
+            "description": "<p>El uso de este hechizo aumenta las facultades mentales del lanzador, incrementando su capacidad para resolver problemas académicos e intelectuales durante un tiempo limitado.</p>"
+        },
+        "kWXeQzB7IR6Hvzjz": {
+            "name": "Nublar la Memoria",
+            "description": "<p>El hechizo bloquea la capacidad del objetivo de recordar conscientemente un evento concreto. El recuerdo no desaparece sino que queda oculto en el subconsciente.</p>"
+        },
+        "oVGygCgME9auD4xh": {
+            "name": "Garra de Nyogtha",
+            "description": "<p>El lanzador debe gastar 1 punto de magia para iniciar el hechizo y el objetivo debe estar al alcance de la voz. La víctima siente una presión terrible que puede causarle daño físico.</p>"
+        },
+        "yb5cFxB86EjLb1cZ": {
+            "name": "Combate"
+        },
+        "G6EYgGT6uBTYZB5i": {
+            "name": "Consumir Semejanza",
+            "description": "<p>El lanzador puede asumir la apariencia viva de una persona recién fallecida. El engaño es casi perfecto para observadores externos que hayan conocido a la persona imitada.</p>"
+        },
+        "qPNKoESBYcAk7AEG": {
+            "name": "Contactar con el Ctnoniano",
+            "description": "<p>Debe lanzarse en una ubicación con terremotos recientes o puntos calientes conocidos. Un Ctnoniano puede responder al conjuro si se dan las condiciones adecuadas.</p>"
+        },
+        "wx51f1k17BdfOWge": {
+            "name": "Contactar con Hombre Marino",
+            "description": "<p>Debe lanzarse en la orilla de un océano o mar de agua salada. Para mejores resultados, debe realizarse a medianoche durante la marea alta.</p>"
+        },
+        "Uly1KaFbx45Gh8gh": {
+            "name": "Contactar con la Deidad",
+            "description": "<p>Los hechizos de Contactar con la Deidad solo son usados por los insanos sacerdotes de los Grandes Antiguos. Cada versión del hechizo especifica las condiciones y sacrificios necesarios.</p>"
+        },
+        "mXq9g6VtG5oBIFyI": {
+            "name": "Contactar con la Deidad: Chaugnar Faugn",
+            "description": "<p>El lanzador debe preparar una suntuosa comida en honor al Gran Antiguo. Puede realizarse en cualquier lugar, aunque los templos dedicados a Chaugnar Faugn son más propicios.</p>"
+        },
+        "O5lJR6hqS6Yx88M1": {
+            "name": "Contactar con la Deidad: Cthulhu",
+            "description": "<p>Puede realizarse en cualquier lugar. Normalmente se usa una representación del Gran Antiguo. Si tiene éxito, el lanzador entra en comunión telepática con la mente de Cthulhu.</p>"
+        },
+        "4XRz8ZuJUTzswq4S": {
+            "name": "Contactar con la Deidad: Dagon",
+            "description": "<p>Debe lanzarse en la orilla de un océano o mar salado. Para mejores resultados a medianoche durante la marea alta.</p>"
+        },
+        "VKnYTAu2idkYiJ28": {
+            "name": "Contactar con la Deidad: Eihort",
+            "description": "<p>Similar a otros hechizos de Contactar con la Deidad pero el lanzador sacrifica 1 punto de magia en lugar de los habituales y el ritual puede realizarse en cualquier lugar subterráneo.</p>"
+        },
+        "zuq9HJ5rnmSjD2eU": {
+            "name": "Contactar con la Deidad: Glaaki",
+            "description": "<p>Debe lanzarse en áreas de influencia de Glaaki, generalmente cerca del agua y próximas a ciertos asentamientos abandonados de la campiña inglesa.</p>"
+        },
+        "ohYvjiUbWZqXCvBo": {
+            "name": "Contactar con la Deidad: Hydra",
+            "description": "<p>Debe lanzarse en la orilla de un océano o mar salado. Para mejores resultados a medianoche durante la marea alta, igual que el contacto con Dagon.</p>"
+        },
+        "giYgfXZ9KFLeif2P": {
+            "name": "Contactar con la Deidad: Nodens",
+            "description": "<p>Solo puede lanzarse desde un lugar remoto y despoblado, como el borde de un acantilado marino. Nodens responde raramente y solo cuando le place.</p>"
+        },
+        "HuqM5PHeIRsfb0HU": {
+            "name": "Contactar con la Deidad: Nyarlathotep",
+            "description": "<p>Puede lanzarse desde cualquier lugar, pues Nyarlathotep es omnipresente. Tiene fama de responder cuando le parece interesante o útil para sus propios fines.</p>"
+        },
+        "MAcFg3rbuKpeMQGe": {
+            "name": "Contactar con la Deidad: Tsathoggua",
+            "description": "<p>Normalmente se realiza bajo tierra, idealmente en una caverna o gruta, o en un templo excavado en roca viva dedicado a Tsathoggua.</p>"
+        },
+        "cMIm1WvxZ3uuu4fF": {
+            "name": "Contactar con la Deidad: Y’golonac",
+            "description": "<p>Puede realizarse en cualquier lugar. Algunas versiones advierten al no iniciado que leer incluso la descripción del hechizo puede atraer la atención de Y'golonac.</p>"
+        },
+        "R5MRYMwYKfJg6U3e": {
+            "name": "Contactar con la Deidad: Yibb-Tstll",
+            "description": "<p>Los hechizos de Contactar con la Deidad solo son usados por los insanos sacerdotes. Yibb-Tstll es especialmente peligroso de contactar para el lanzador.</p>"
+        },
+        "ycarQ1a2899wga8n": {
+            "name": "Contactar con la Deidad: Yig",
+            "description": "<p>El lanzador prepara una pócima rojiza nauseabunda extraída de las glándulas de veneno de una serpiente sagrada. El ritual debe realizarse en lugares asociados con serpientes.</p>"
+        },
+        "TyYWi2EvhAvupoXN": {
+            "name": "Contactar con la Deidad: Yog-Sothoth",
+            "description": "<p>Debe lanzarse en una torre de piedra especialmente construida de al menos 10 metros de altura, erigida con los rituales correctos.</p>"
+        },
+        "6d5vfxPkTo6LCsIJ": {
+            "name": "Contactar con la Deidad: Zoth-Ommog",
+            "description": "<p>Requiere un ídolo del dios para funcionar. La infame Figurina de Ponape es el objeto ritual más conocido asociado con este conjuro.</p>"
+        },
+        "g5ghTBIkcWXFFFAf": {
+            "name": "Contactar con Cosa Ancestral",
+            "description": "<p>Un cántico específico contacta con las Cosas Ancestrales. Los lugares más probables de éxito son las regiones antárticas o ruinas de sus antiguas ciudades.</p>"
+        },
+        "lJQdyrhSZohFUHNN": {
+            "name": "Contactar con Polipo Volador",
+            "description": "<p>Los Polipos Voladores solo se encuentran en sus ciudades subterráneas. Contactarlos en la superficie es prácticamente imposible.</p>"
+        },
+        "jej5rSbRn9Pnr8nh": {
+            "name": "Contactar con el Engendro Sin Forma",
+            "description": "<p>El mejor lugar para lanzar este hechizo es en un templo de Tsathoggua cuyo altar esté activo. Los Engendros Sin Forma son los guardianes por excelencia de tales lugares.</p>"
+        },
+        "9hRR1cpBo4MuGomh": {
+            "name": "Contactar con el Ghoul",
+            "description": "<p>El mejor lugar para lanzar este hechizo es en un cementerio o en las catacumbas, donde los Ghouls frecuentan en busca de sus macabros alimentos.</p>"
+        },
+        "ZIWrIqFSqeAxww7b": {
+            "name": "Contactar con el Gnoph-Keh",
+            "description": "<p>Los Gnoph-Keh se encuentran normalmente en Groenlandia u otras tierras heladas cerca del Polo Norte. El hechizo debe lanzarse en territorios gélidos.</p>"
+        },
+        "HSaBFrGesSeY1v9e": {
+            "name": "Contacto"
+        },
+        "ymZy6Qo6KuzWRYZ3": {
+            "name": "Contactar con el Sabueso de Tindalos",
+            "description": "<p>Se requiere un espacio con un ángulo no mayor de 120 grados. El lanzador entra en un estado de trance usando hashish para alcanzar ángulos del tiempo donde moran los Sabuesos.</p>"
+        },
+        "5ccsVKpC1dCm5r1R": {
+            "name": "Contactar con el Lloigor",
+            "description": "<p>Permite al lanzador entrevistar a uno o más Lloigor durante el tiempo que estos decidan responder. Son criaturas caprichosas y potencialmente peligrosas.</p>"
+        },
+        "c4BcXyJLLTkQh3nd": {
+            "name": "Contactar con el Mi-Go",
+            "description": "<p>Debe lanzarse en la base o cima de una montaña alta, en una cordillera conocida por ser minada o frecuentada por los Mi-Go.</p>"
+        },
+        "Zi8BVMbbH8OIK5Nf": {
+            "name": "Contactar con la Rata-Cosa",
+            "description": "<p>Para atraer a una Rata-Cosa, el lanzador debe proporcionar ofrendas adecuadas —alimentos apetecibles y ciertos aromas específicos— en un lugar de su hábitat conocido.</p>"
+        },
+        "TCYQ2CIhvp1cmqDH": {
+            "name": "Contactar con el Morador de las Arenas",
+            "description": "<p>Debe lanzarse en un desierto adecuado como el Sahara o el suroeste de Estados Unidos. Los Moradores de las Arenas responden en condiciones específicas.</p>"
+        },
+        "6zF7WGNGdGTi48EY": {
+            "name": "Contactar con el Servidor de los Dioses Exteriores",
+            "description": "<p>Una tirada de Suerte exitosa establece que un Servidor está dentro de la Vía Láctea. El ritual de contacto debe realizarse de noche bajo un cielo despejado.</p>"
+        },
+        "iAs5Indj7IRr8uO6": {
+            "name": "Contactar con los Espíritus de los Muertos",
+            "description": "<p>Existen muchas versiones de este hechizo. Una requiere una tienda de sábanas blancas con velas específicas. Permite comunicarse con los espíritus de los muertos.</p>"
+        },
+        "QQwEMa4vHNktnB2v": {
+            "name": "Contactar con la Progenie Estelar de Cthulhu",
+            "description": "<p>Debe lanzarse en la orilla del océano, quizás cerca de un puesto de Hombres Marinos, o en un lugar cercano a las coordenadas de R'lyeh sumergida.</p>"
+        },
+        "t8yt5uHCn8tscDby": {
+            "name": "Contactar con el Yithiano",
+            "description": "<p>Este hechizo no alcanza hacia adelante ni hacia atrás en el tiempo; si una mente Yithiana ocupa un cuerpo humano en el presente, puede ser contactada con este hechizo.</p>"
+        },
+        "TCz8UNqtPzkL1Uci": {
+            "name": "Crear Barrera de Naach-Tith",
+            "description": "<p>La barrera proporciona defensa tanto física como mágica. Cada participante en el ritual contribuye con puntos de magia que determinan la potencia y duración de la barrera.</p>"
+        },
+        "BAooLezXR42KpVqu": {
+            "name": "Crear Portal",
+            "description": "<p>Permite al lanzador crear puertas entre otras tierras o épocas, dimensiones o mundos de cualquier tipo. Las Puertas son pasadizos permanentes.</p>"
+        },
+        "8kY4hk1w41q5aqtu": {
+            "name": "Crear Niebla de R'lyeh",
+            "description": "<p>Crea una densa niebla de forma ovoide directamente frente al lanzador. La niebla oculta todo lo que hay dentro y puede usarse para cubrir una retirada o confundir a los enemigos.</p>"
+        },
+        "GT6CiaxF6gOG25Pd": {
+            "name": "Crear Ventana de Visión",
+            "description": "<p>Encanta un cristal para crear una ventana mágica permanente que permite al hechicero ver otros lugares en el presente, pero no en el pasado ni el futuro.</p>"
+        },
+        "AHbGRBVXmUvoDctI": {
+            "name": "Crear Zombi",
+            "description": "<p>Un líquido ritual debe verterse sobre un cadáver o en la tumba donde yace. El cadáver se levanta como un zombi que obedece las órdenes del lanzador.</p>"
+        },
+        "e73w0Cj5rDUdQpeo": {
+            "name": "Maldición de la Carcasa Pútrida",
+            "description": "<p>Trae visiones enloquecedoras al objetivo del hechizo. El objetivo percibe su carne pudriéndose lentamente, aunque el efecto es puramente psicológico y no causa daño físico real.</p>"
+        },
+        "lL3SMGFk7ZDiM9Ov": {
+            "name": "Hechizo de Muerte",
+            "description": "<p>Reservado solo para los más malvados hechiceros, este hechizo causa la muerte del desconcertado objetivo de forma misteriosa. El lanzador debe poder ver o tocar a la víctima.</p>"
+        },
+        "WM5m9knmrRBrXXp4": {
+            "name": "Despedir a Azathoth",
+            "description": "<p>Una deidad que no quiere abandonar la Tierra puede ser despedida. Todo hechizo de Despedir requiere que el lanzador gaste puntos de magia y supere una tirada de POD enfrentada.</p>"
+        },
+        "XLfZ42TPc7uUiz47": {
+            "name": "Despedir a Cthugha",
+            "description": "<p>Permite despedir a Cthugha de su manifestación actual. Requiere superar una tirada de POD enfrentada y gastar los puntos de magia necesarios.</p>"
+        },
+        "VRm78Az269hxIEdm": {
+            "name": "Despedir a Cyaegha",
+            "description": "<p>Permite despedir a Cyaegha cuando no desea marcharse. El proceso es idéntico a otros hechizos de Despedir, requiriendo POD enfrentado y puntos de magia.</p>"
+        },
+        "oq2JO6CMc5gYR7k7": {
+            "name": "Despedir a Ghatanothoa",
+            "description": "<p>Permite despedir a Ghatanothoa de su manifestación. Requiere superar una tirada de POD enfrentada con la entidad y el gasto de los puntos de magia correspondientes.</p>"
+        },
+        "HiWwd77lUBHUzjX9": {
+            "name": "Despedir a Hastur",
+            "description": "<p>Permite despedir a Hastur cuando no desea marcharse. Se requiere superar una tirada de POD enfrentada y el gasto adecuado de puntos de magia.</p>"
+        },
+        "GEQQ2f4Cd4do05g6": {
+            "name": "Despedir a Ithaqua",
+            "description": "<p>Permite despedir a Ithaqua de su manifestación actual. Todos los hechizos de Despedir requieren superar una tirada de POD enfrentada y gastar puntos de magia.</p>"
+        },
+        "0tm42CLE9frRp00q": {
+            "name": "Despedir a Nyarlathotep",
+            "description": "<p>Permite despedir a Nyarlathotep, aunque esta entidad raramente se deja enviar de vuelta si tiene razones para quedarse.</p>"
+        },
+        "CwUbSXFmrRXehG4l": {
+            "name": "Despedir a Nyogtha",
+            "description": "<p>Permite despedir a Nyogtha de su manifestación actual mediante una tirada de POD enfrentada y el gasto de los puntos de magia necesarios.</p>"
+        },
+        "1M8tePfJm4xrFD1W": {
+            "name": "Despedir a Shub-Niggurath",
+            "description": "<p>Permite despedir a Shub-Niggurath cuando no desea marcharse. Requiere superar una tirada de POD enfrentada y gastar los puntos de magia adecuados.</p>"
+        },
+        "hzUHvwik47w5cHBX": {
+            "name": "Despedir a Yog-Sothoth",
+            "description": "<p>Permite despedir a Yog-Sothoth de su manifestación. Todos los hechizos de Despedir requieren superar una tirada de POD enfrentada y gastar puntos de magia.</p>"
+        },
+        "Wdy0iuNn61QKWwuG": {
+            "name": "Dominar",
+            "description": "<p>Dobla la voluntad del objetivo a la del lanzador. Para que el hechizo tenga efecto, el lanzador debe ser capaz de hablar tranquilamente con el objetivo antes de lanzarlo.</p>"
+        },
+        "OBrqOTQgxqT8GMnL": {
+            "name": "La Maldición del Terror de Azathoth",
+            "description": "<p>El hechicero canaliza las energías del Dios Exterior para drenar directamente POD de una víctima. Mediante uso repetido puede drenar permanentemente la fuerza de voluntad del objetivo.</p>"
+        },
+        "Hn7yGIrCfGi2VVO2": {
+            "name": "Polvo de Suleimán",
+            "description": "<p>Crea un polvo gris-verdoso que daña a los seres sobrenaturales provenientes de otros planos de existencia, resultando inofensivo para los humanos pero devastador para entidades del Mito.</p>"
+        },
+        "NEqInglbBu43yqtU": {
+            "name": "Signo Primordial",
+            "description": "<p>Un antiguo símbolo de poder que puede sellar puertas interdimensionales e impedir el paso de criaturas del Mito. Tallado o pintado en superficies, crea una barrera protectora duradera.</p>"
+        },
+        "3GVkHuS6UTf7MBvN": {
+            "name": "Encantar el Libro",
+            "description": "<p>Encanta un libro en el que están inscritas las palabras del hechizo Convocar Vampiro Estelar, aumentando las probabilidades de éxito al invocar a estas entidades invisibles.</p>"
+        },
+        "3iWel9GuDCSPRwUl": {
+            "name": "Encantar el Cuchillo",
+            "description": "<p>Un cuchillo encantado incrementa la probabilidad de éxito al lanzar ciertos otros hechizos, así como en rituales que requieren sacrificio. Es un objeto ritual esencial para muchos hechiceros.</p>"
+        },
+        "EJ1rnGN6ZX5V5AqR": {
+            "name": "Encantar las Gaitas",
+            "description": "<p>Encanta unas gaitas que aumentan las probabilidades de éxito al vincular a los Servidores de los Dioses Exteriores. Las gaitas resonarán con frecuencias sobrenaturales.</p>"
+        },
+        "GLjmL1C4vOSnN3Jm": {
+            "name": "Encantar la Daga Sacrificial",
+            "description": "<p>El lanzador crea una daga con forma de llama sobre la que se realiza este ritual. La daga encantada de metal puro aumenta las probabilidades de vincular a los Vagabundos Dimensionales.</p>"
+        },
+        "bnGeUTCeG6ZJKDKV": {
+            "name": "Encantar el Silbato",
+            "description": "<p>Encanta un silbato que aumenta la probabilidad de éxito al convocar a un Byakhee. El silbato encantado se convierte en un poderoso vínculo con estas criaturas del Mito.</p>"
+        },
+        "TVXYg7huaz0XmSWW": {
+            "name": "Encantamiento"
+        },
+        "1w3ngcK9NwJwcIg9": {
+            "name": "Hechizar a la Víctima",
+            "description": "<p>El lanzador debe poder hablar tranquilamente con el objetivo antes de que el hechizo pueda surtir efecto, sometiendo gradualmente su voluntad a la del hechicero.</p>"
+        },
+        "j2Cs9JXCxp6b4K4n": {
+            "name": "Mal de Ojo",
+            "description": "<p>Lanzar este hechizo hace que la víctima sufra mala suerte persistente. El objetivo debe estar a la vista del lanzador cuando se lanza, pero los efectos nefastos continúan incluso a distancia.</p>"
+        },
+        "3lGaypLWaKFfffb4": {
+            "name": "Encontrar el Portal",
+            "description": "<p>Mediante una serie de gestos y un cántico específico, el hechizo revela al lanzador cualquier Puerta existente en un radio determinado. Es esencial para la navegación interdimensional.</p>"
+        },
+        "mQs4SAz5Y06dqoTo": {
+            "name": "Puño de Yog-Sothoth",
+            "description": "<p>El lanzador causa que una fuerza masiva e invisible golpee a un solo objetivo. El lanzador debe poder ver al objetivo para que el hechizo tenga efecto.</p>"
+        },
+        "Y6w9APbuvHNMQvbZ": {
+            "name": "Escudo de Carne",
+            "description": "<p>Concede protección contra ataques físicos. Cada punto de magia gastado otorga al lanzador o al destinatario elegido un punto de armadura temporal contra el daño físico.</p>"
+        },
+        "h7W5aYCRunphdhvb": {
+            "name": "Portal"
+        },
+        "fepSe7ddWLuM99zt": {
+            "name": "Podredumbre Verde",
+            "description": "<p>Una maldición que convierte a un individuo en un montón verde de moho. Debe dedicarse un día al ritual, que requiere una tirada de POD enfrentada para tener éxito.</p>"
+        },
+        "zjVgAnrqGW6WZ00C": {
+            "name": "Implantar el Miedo",
+            "description": "<p>Este hechizo causa un terror paralizante que rompe la concentración del objetivo y altera su comportamiento normal, dejando a la víctima presa de un miedo irracional e incapacitante.</p>"
+        },
+        "OVfZB81JvkvBIyB8": {
+            "name": "Fundir la Carne (carne muerta)",
+            "description": "<p>Este diabólico hechizo calienta la carne —muerta o viva— hasta su punto de fusión en un solo asalto. La versión para carne muerta permite destruir cadáveres o crear armas de carne fundida.</p>"
+        },
+        "uEYEinWUZKRgcoMR": {
+            "name": "Fundir la Carne (carne viva)",
+            "description": "<p>Este diabólico hechizo calienta la carne viva hasta su punto de fusión en un solo asalto, causando un daño terrible e irreversible al objetivo.</p>"
+        },
+        "8ltiL6oZrTwhNU2t": {
+            "name": "Sugestión Mental",
+            "description": "<p>El lanzador puede ordenar a cualquier ser con sangre humana en sus venas. Un solo objetivo puede ser comandado con este hechizo si el lanzador supera la tirada enfrentada.</p>"
+        },
+        "QFeknDmG92P7Fdww": {
+            "name": "Intercambio Mental",
+            "description": "<p>Permite al hechicero intercambiar mentes con otro individuo. El lanzador debe estar en presencia del objetivo y superar la tirada de POD enfrentada para tener éxito.</p>"
+        },
+        "FVa9N39RlPe5KMrJ": {
+            "name": "Transferencia Mental",
+            "description": "<p>Un poderoso hechizo que permite al lanzador intercambiar mentes permanentemente con un objetivo, potencialmente habitando su cuerpo de forma indefinida.</p>"
+        },
+        "5cMHIXVioP1IadsA": {
+            "name": "Explosión Mental",
+            "description": "<p>La víctima de este hechizo sufre un terrible asalto mental que causa la pérdida de 5 puntos de Cordura y deja al objetivo estuporoso durante un tiempo proporcional a los puntos de magia invertidos.</p>"
+        },
+        "DL4fuBRWLMFdzblT": {
+            "name": "Espejo de Tarkhun Atep",
+            "description": "<p>Como acoso o advertencia, el lanzador es capaz de proyectar su imagen en cualquier espejo o superficie reflectante que el objetivo pueda ver, apareciendo para darle un mensaje.</p>"
+        },
+        "P0i2pJR0vwAIzn2G": {
+            "name": "Canto Fúnebre de Nyhargo",
+            "description": "<p>Este hechizo es la inversión del Signo Primordial. Donde el Signo Primordial sella y protege, el Canto Fúnebre de Nyhargo abre y destruye esas protecciones.</p>"
+        },
+        "dhTr45gVHlr0FZwT": {
+            "name": "Polvo de Ibn-Ghazi",
+            "description": "<p>Hace visibles las cosas mágicamente invisibles al soplar el polvo sobre o contra la cosa invisible. Especialmente útil para revelar la presencia de entidades que normalmente son imperceptibles.</p>"
+        },
+        "cY0ft4ylsZiybv3y": {
+            "name": "Cruz Ansata de Prinn",
+            "description": "<p>Crea un ankh —cruz ansada— que puede desterrar temporal o permanentemente a criaturas individuales del Mito. El poder del símbolo es especialmente efectivo contra ciertos no muertos y demonios.</p>"
+        },
+        "d7IrSd3dA5rw9HGP": {
+            "name": "Signo Rojo de Shudde M'ell",
+            "description": "<p>Un hechizo horrible que provoca la muerte de una o varias víctimas de forma espantosa. El lanzador inscribe el Signo Rojo en el aire y este se dirige inexorablemente hacia sus objetivos.</p>"
+        },
+        "A5jpIOH2izKrGf3d": {
+            "name": "Resurrección",
+            "description": "<p>Reduce un cadáver a sus sales esenciales —un polvo gris-azulado— o invierte el proceso para reconstituir el cuerpo. Puede usarse para preservar y revivir a los muertos bajo ciertas condiciones.</p>"
+        },
+        "tZbg6PqDxZHPrErp": {
+            "name": "Marchitamiento",
+            "description": "<p>Un poderoso hechizo ofensivo que causa daño físico a un objetivo. El lanzador invierte tantos puntos de magia como desee; cada punto causa un daño proporcional al objetivo.</p>"
+        },
+        "5qChW6FnKQEcLemd": {
+            "name": "Canción de Hastur",
+            "description": "<p>Un poderoso hechizo ofensivo que canaliza el poder de Hastur. El lanzador invierte puntos de magia para causar daño físico creciente al objetivo seleccionado.</p>"
+        },
+        "MVz2RGgHRFmb9opE": {
+            "name": "Convocar a Byakhee",
+            "description": "<p>Debe soplarse un silbato durante el cántico. Este hechizo solo es activo en noches en que Aldebarán está sobre el horizonte. Un Byakhee llega volando desde los espacios entre las estrellas.</p>"
+        },
+        "g2GzjiExcjGcnz7H": {
+            "name": "Convocar a Retoño Oscuro",
+            "description": "<p>Convoca a un Retoño Oscuro. Debe sacrificarse una bestia de al menos TAM 40. El Retoño Oscuro aparece de entre los árboles como una masa negra palpitante.</p>"
+        },
+        "As0xxfIaWYaulXeo": {
+            "name": "Convocar a Vagabundo Dimensional",
+            "description": "<p>Un único Vagabundo Dimensional se materializa gradualmente en el aire. El espectáculo de su aparición es suficientemente perturbador para costar puntos de Cordura.</p>"
+        },
+        "kHxIDkE3wpvaQ4Vi": {
+            "name": "Convocar a Vampiro de Fuego",
+            "description": "<p>Provoca que un vampiro de fuego descienda del cielo como una estrella errante. Se requiere una hoguera activa; el vampiro desciende hacia las llamas de forma espectacular.</p>"
+        },
+        "e1E4enfjsR18UVuN": {
+            "name": "Convocar a Horror Cazador",
+            "description": "<p>Un único Horror aparece de cabeza, como si entrara a través de un agujero en el aire. El sonido antes de su aparición recuerda al batir de alas cuero.</p>"
+        },
+        "JypDwBNc5I3iwIP2": {
+            "name": "Convocar a Nightgaunt",
+            "description": "<p>Un silencioso soplo de aire llega, y entonces la siniestra forma de un Nightgaunt aparece casi silenciosamente. Estas criaturas no tienen rostro y son horribles de contemplar.</p>"
+        },
+        "37TBl7Tk8oe64w36": {
+            "name": "Convocar a Servidor de los Dioses Exteriores",
+            "description": "<p>Un único Servidor llega entre inquietantes ecos de gaitas enloquecidas. Los puntos de magia determinan cuántos asaltos permanece bajo el control del lanzador.</p>"
+        },
+        "a8tQLFGOPOp6HwOO": {
+            "name": "Convocar a Vampiro Estelar",
+            "description": "<p>Se oyen curiosos sonidos de crujidos cuando esta cosa invisible merodea cerca. El lanzador corre el riesgo de ser atacado por la criatura que convoca si no la controla correctamente.</p>"
+        },
+        "lUS7CetfwPyc2wFT": {
+            "name": "Invocación"
+        },
+        "k7VeUTsEJySp7Bab": {
+            "name": "Portal Temporal",
+            "description": "<p>Crea una Puerta Temporal hacia el futuro o el pasado. El hechizo se asemeja al de Crear Portal pero incluye el componente temporal, lo que lo hace extremadamente peligroso.</p>"
+        },
+        "lwYBUv158yvxGkW5": {
+            "name": "Ver el Portal",
+            "description": "<p>Cuando se lanza en una supuesta Puerta, este hechizo permite al lanzador y a sus acompañantes ver a través de ella sin necesidad de cruzarla físicamente.</p>"
+        },
+        "HcptXnjo3MrrQ5uv": {
+            "name": "Signo de Voorish",
+            "description": "<p>Un antiguo y poderoso gesto de mano usado por los magos que beneficia el lanzamiento de otros hechizos. Aumenta la potencia y la probabilidad de éxito de los hechizos lanzados inmediatamente después.</p>"
+        },
+        "ROFqYlLDFUNIxIdG": {
+            "name": "Barrera Protectora",
+            "description": "<p>Se colocan piedras blancas ordinarias en el suelo formando un perímetro. La barrera resultante impide el paso de ciertas criaturas del Mito que no pueden traspasar el umbral.</p>"
+        },
+        "2Fa6zcU3H7vNhyDO": {
+            "name": "Ola del Olvido",
+            "description": "<p>Un poderoso hechizo que hace que una enorme ola de energía choque en el lugar que el lanzador designe. Todo lo que no supere la tirada correspondiente es barrido por la onda.</p>"
+        },
+        "6jueeVE8KHXi0EcG": {
+            "name": "Marchitar Miembro",
+            "description": "<p>Un hechizo aterrador diseñado para atormentar y causar daño permanente. El miembro afectado se marchita y queda inútil, aunque la víctima sobrevive al ataque con secuelas permanentes.</p>"
+        },
+        "eFO2s2XOc4PABD6t": {
+            "name": "Palabras de Poder",
+            "description": "<p>Crea un intenso vínculo con un gran grupo de oyentes. El lanzador debe hablar durante un tiempo para que el hechizo surta efecto en todos los presentes en el área.</p>"
+        },
+        "Uhv78rUOLoWdWLat": {
+            "name": "Destrucción",
+            "description": "<p>Este hechizo incapacitará temporalmente a un único objetivo que esté a menos de 10 metros del lanzador. El afectado cae al suelo retorciéndose de dolor durante varios asaltos.</p>"
+        }
+    },
+    "folders": {
+        "Call and Dismiss": "Convocar y Despedir",
+        "Contact": "Contactar",
+        "Enchantment": "Encantamiento",
+        "Gate": "Portal",
+        "Summoning": "Convocación",
+        "Combat": "Combate"
+    }
+}

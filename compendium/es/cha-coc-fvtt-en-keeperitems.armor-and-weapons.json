@@ -1,0 +1,410 @@
+{
+    "label": "Armaduras y Armas",
+    "entries": {
+        "wN1cFvtbsigHqUUg": {
+            "name": "Escopeta calibre 10 (2B)"
+        },
+        "HACQGMpixA3T6Hwq": {
+            "name": "Cañón de tanque 120mm (estabilizado)"
+        },
+        "HzeI5ToRMuH2P89Q": {
+            "name": "Benelli M3 calibre 12 (culata plegable)"
+        },
+        "hbVCGXFYTvPc2mX1": {
+            "name": "SPAS calibre 12 (culata plegable)"
+        },
+        "WWjUqZiNeQawbov3": {
+            "name": "Escopeta calibre 12 (2B)"
+        },
+        "ut0OCM9YzkPJHbSb": {
+            "name": "Escopeta calibre 12 recortada (2B)"
+        },
+        "wuV404ZU8jIdBRXO": {
+            "name": "Escopeta de bomba calibre 12"
+        },
+        "HjUCJs9TemQtKcLM": {
+            "name": "Escopeta semiautomática calibre 12"
+        },
+        "sA33qF1g75Pk1sPi": {
+            "name": "Escopeta calibre 16 (2B)"
+        },
+        "KfbeKZJJH4OXbhzi": {
+            "name": "Escopeta calibre 20 (2B)"
+        },
+        "EmWoc45bWHAGtTpt": {
+            "name": "Cañón de campaña 75mm"
+        },
+        "eq2DyFBKlv3BniWw": {
+            "name": "Mortero 81mm"
+        },
+        "kGNphEWzLLC3GMsR": {
+            "name": "AK-47 o AKM"
+        },
+        "YwOkf2AHrsiRPlcK": {
+            "name": "AK-74"
+        },
+        "BiCbtDmxPUI6b824": {
+            "name": "Artefactos Alienígenas"
+        },
+        "fzFCkvN1IV2qUzQp": {
+            "name": "Mina antipersona"
+        },
+        "wx29nzAUXwZ5gpLf": {
+            "name": "Armaduras"
+        },
+        "KJYOOeC28ZgsYVB0": {
+            "name": "Fusiles de asalto"
+        },
+        "6bSIOf3eIry2ElMZ": {
+            "name": "Barrett Modelo 82"
+        },
+        "OP0Vk3X2pRVRRUCj": {
+            "name": "Beretta M70/90"
+        },
+        "CdAda0vRigBOdJf8": {
+            "name": "Beretta M9"
+        },
+        "PiiQXo79zd1P6nx4": {
+            "name": "Bergmann MP181/MP2811 (cargador 20)"
+        },
+        "1oPgW49DmEOIfZ3w": {
+            "name": "Bergmann MP181/MP2811 (cargador 30)"
+        },
+        "gWgWXmGYmjNHiirv": {
+            "name": "Bergmann MP181/MP2811 (cargador 32)"
+        },
+        "hoDpfb8hCVnnsHRc": {
+            "name": "Porra (cachiporra)"
+        },
+        "xpyuGNKs40wnBtpM": {
+            "name": "Detonador"
+        },
+        "n1Rm2tRfdIiGlHbt": {
+            "name": "Arco y Flechas"
+        },
+        "jTH5Ndn3NrFuI9O7": {
+            "name": "Puño americano"
+        },
+        "JoZqd6XItllxTjDo": {
+            "name": "Ametralladora Bren (cargador 100)"
+        },
+        "OpRa2D9vPpkHoBW1": {
+            "name": "Ametralladora Bren (cargador 30)"
+        },
+        "h7mlnOi30vWnQw0F": {
+            "name": "Fusil Automático Browning M1918"
+        },
+        "GjRHjh7UMbclCRPK": {
+            "name": "Látigo"
+        },
+        "Pg8SRyQYskFunzHq": {
+            "name": "Antorcha encendida"
+        },
+        "R6Bl8IEzdBVnwfov": {
+            "name": "Motosierra"
+        },
+        "JsmA8z6YmiZBPxfD": {
+            "name": "Mina Claymore"
+        },
+        "zVNngntc5cGZGYUH": {
+            "name": "Palo grande (bate de béisbol, bat de críquet, etc.)"
+        },
+        "N033q71HI2rE4Den": {
+            "name": "Palo pequeño (porra)"
+        },
+        "5moGu7lHcqDAzBTw": {
+            "name": "Rifle de aire del Coronel Moran"
+        },
+        "mHZSq8JguMoqwO0Q": {
+            "name": "Ballesta"
+        },
+        "iKvJRu0ngJx4e1KH": {
+            "name": "Palo de dinamita"
+        },
+        "F8H0ivNxIc4qFqiC": {
+            "name": "Pistola eléctrica",
+            "specialDescription": "<p>Cuando impacta, la descarga eléctrica actúa como un taser, provocando violentos espasmos musculares que inmovilizan a la víctima durante un número de rondas igual al daño infligido. El objetivo debe superar una tirada de CON o quedar inconsciente durante [[/r 1d6]] rondas; si se falla estrepitosamente, sufre un paro cardíaco y muere salvo que reciba atención médica inmediata.</p>"
+        },
+        "QzY6E5nNvxVCYOhp": {
+            "name": "Escopeta de elefante (2B)"
+        },
+        "esft52Qtl1ioIDdW": {
+            "name": "Explosivos, Armas pesadas, Misc."
+        },
+        "cy7zflXUZDxmrRtj": {
+            "name": "FN FAL Automático Ligero"
+        },
+        "BajBiupklV3Pc9FJ": {
+            "name": "FN Minimi 5,56mm (cargador 200)"
+        },
+        "qpWKtHNx3vC4iu31": {
+            "name": "FN Minimi 5,56mm (cargador 30)"
+        },
+        "1FG4MlhZMTF6Wy6A": {
+            "name": "Lanzallamas"
+        },
+        "Ew4Z3B7CemcoiBra": {
+            "name": "Pistola de chispa"
+        },
+        "BOA4wmp4pIZ8MfL3": {
+            "name": "Fusil de asalto Galil"
+        },
+        "IzG79KbtMeGYCQQp": {
+            "name": "Rifle Garand M1, M2"
+        },
+        "DPcVfId8MlsqE2Jp": {
+            "name": "Garrote"
+        },
+        "lmgbnaQTYGBB3A4C": {
+            "name": "Glock 17 9mm"
+        },
+        "t8U6mn3RO9eHSkop": {
+            "name": "Granada de mano"
+        },
+        "S1Oc2qwHDhrriDiw": {
+            "name": "Armas cuerpo a cuerpo"
+        },
+        "A90Zqmmgw8RDyNhK": {
+            "name": "Pistolas"
+        },
+        "mpMJDWAGD8N0NBnU": {
+            "name": "Hachuela/Hoz"
+        },
+        "z6ppzNeIrplUZnHu": {
+            "name": "Chaleco de kevlar pesado"
+        },
+        "Tj4wWYwja4nprwUZ": {
+            "name": "Chaqueta de cuero gruesa"
+        },
+        "kY4aErL4fGt2yaV8": {
+            "name": "Heckler & Koch MP5 (cargador 15)"
+        },
+        "CXisVCjQj4KjX1cO": {
+            "name": "Heckler & Koch MP5 (cargador 30)"
+        },
+        "m4Anosf4CkCBh8du": {
+            "name": "IMI Desert Eagle"
+        },
+        "aNep00WsXwt9Fu5u": {
+            "name": "Ingram MAC-11"
+        },
+        "ZWf3jS47cqTQEHZr": {
+            "name": "Cuchillo grande (machete, etc.)"
+        },
+        "kJogYy0oNEKGIOGw": {
+            "name": "Cuchillo mediano (cuchillo de trinchar, etc.)"
+        },
+        "nhYbrikapeo8zmru": {
+            "name": "Cuchillo pequeño (navaja, etc.)"
+        },
+        "5gkPkfraYsm4vXTP": {
+            "name": "Arma antitanque ligera"
+        },
+        "aR3hu0dtr0YJeBhB": {
+            "name": "Pistola de rayos",
+            "specialDescription": "<p>Se pueden disparar varias cargas a la vez, aunque cada carga usada por encima de cuatro en el mismo turno otorga un 5 % de probabilidad acumulativa de quemar el arma. Cada carga hace [[/r 1d10]] puntos de daño al objetivo. El alcance base es de 100 metros. Por cada 100 metros adicionales, añade un dado de penalización a la tirada de ataque y reduce el resultado del daño en 3. A bocajarro, añade un dado de bonificación a la tirada de ataque.</p>"
+        },
+        "SIUT3kaVQzVA5IuX": {
+            "name": "Cable en tensión, 220 voltios"
+        },
+        "7WuXNoR2qQlEgj3p": {
+            "name": "M16A2"
+        },
+        "fBAZndkHyrQ6xPFE": {
+            "name": "M4"
+        },
+        "c53ybNJaSXInUYzI": {
+            "name": "Lanzagranadas M79"
+        },
+        "t1VtdjnhxE9zETyc": {
+            "name": "Espray de gas pimienta"
+        },
+        "YluYyOiMpxyCzgLe": {
+            "name": "Ametralladoras"
+        },
+        "wffbyBkIoMxfgkCg": {
+            "name": "Ametralladora Lewis Mark I (cargador 47)"
+        },
+        "X9CEjjCuUyR3849y": {
+            "name": "Ametralladora Lewis Mark I (cargador 97)"
+        },
+        "VByDA3xoAwcrLxlg": {
+            "name": "Armadura corporal militar"
+        },
+        "QftklCR72c6qUvSA": {
+            "name": "Miniún"
+        },
+        "kSOKErbQKmuQJOx3": {
+            "name": "Proyector de niebla",
+            "specialDescription": "<p>La niebla provoca [[/r 1d10]] puntos de daño por ronda de exposición, reducidos en 1 si los objetivos visten ropa abrigada o en 3 si llevan ropa ártica gruesa. Refugiarse dentro de un coche otorga 4 puntos de protección; sin embargo, la niebla congela los motores de los vehículos —en marcha o no— e impide arrancarlos hasta que se calienten. La proyección del arma puede sostenerse: los mi-go suelen rociar niebla sobre un objetivo durante varias rondas para asegurar la muerte de humanos desprotegidos.</p>"
+        },
+        "YgsLhDlRVl8LY8FI": {
+            "name": "Gatling modelo 1882"
+        },
+        "XiU6BeT1RGRk0WSi": {
+            "name": "Luger modelo P08"
+        },
+        "mlS4mFFlvjzhLZUW": {
+            "name": "Cóctel Molotov"
+        },
+        "FrXMtP9tTnYaFwGo": {
+            "name": "Nunchaku"
+        },
+        "CYATeRIzSoIL5RXI": {
+            "name": "Bomba casera"
+        },
+        "RkxMAGuB9AKygwKn": {
+            "name": "Plástico (C-4), 4 oz"
+        },
+        "BizvBDDID066DOl9": {
+            "name": "Casco actual de EE.UU."
+        },
+        "BsQtN2gE51wopRya": {
+            "name": "Rifles"
+        },
+        "GxXGRRZ2awUIREgY": {
+            "name": "Roca lanzada"
+        },
+        "vhOYrRMXTuVZvTSN": {
+            "name": "Carabina SKS"
+        },
+        "y2kJdVAnfwVszXCZ": {
+            "name": "Cañón naval de 5 pulgadas, estabilizado"
+        },
+        "DhleIM2AeTUoEYwr": {
+            "name": "Escopetas"
+        },
+        "gtwLO8bHQjq187af": {
+            "name": "Shuriken"
+        },
+        "4mz4PjDWsNu38bV4": {
+            "name": "Pistola de señales (lanzabengalas)"
+        },
+        "J3OkHQO03rkDf4iI": {
+            "name": "Subfusil Skorpion"
+        },
+        "QmTYTYsbzpWBFH61": {
+            "name": "Lanza arrojada"
+        },
+        "EaJkJJ4Bmx35BmuF": {
+            "name": "Lanza (lanza de caballería)"
+        },
+        "MtPydJrizVsr3KOR": {
+            "name": "Steyr AUG"
+        },
+        "HvpVYKf4xhys08EG": {
+            "name": "Subfusiles"
+        },
+        "8UQSuJhHjc9gwFjK": {
+            "name": "Espada pesada (sable de caballería)"
+        },
+        "sJBAER6GWhmkpjY7": {
+            "name": "Espada ligera (florete afilado, bastón-espada)"
+        },
+        "zVnj3uSsJzg7KUxv": {
+            "name": "Espada mediana (estoque, florete pesado)"
+        },
+        "S4jxJHy56CV3fK7h": {
+            "name": "Taser (contacto)"
+        },
+        "4LFDkHWYzVHSXLX2": {
+            "name": "Taser (dardo)"
+        },
+        "sFML18d9DTLQoDct": {
+            "name": "Thompson (cargador 20)"
+        },
+        "RO5GtecmWhs5EO7Q": {
+            "name": "Thompson (cargador 30)"
+        },
+        "fSsELUAchzbXUjOl": {
+            "name": "Thompson (cargador 50)"
+        },
+        "N7uVveXPakdi9T46": {
+            "name": "Subfusil Uzi"
+        },
+        "Fe7MgNAJgGKDwxuq": {
+            "name": "Ametralladora Vickers .303"
+        },
+        "0vdxbFQbSiGwLQLj": {
+            "name": "Casco de la Primera Guerra Mundial"
+        },
+        "fGwzkTFfTOOH8J1y": {
+            "name": "Bumerán de guerra"
+        },
+        "etCil4tKaIT4kMHe": {
+            "name": "Hacha de leña"
+        },
+        "NVsZIIGP1zcWry0Z": {
+            "name": "Rifle de cerrojo .22"
+        },
+        "Tlu8umpZHjg0Bg6h": {
+            "name": "Pistola automática .22 Short"
+        },
+        "hc2AfykO5GqgHer3": {
+            "name": "Derringer .25 (1B)"
+        },
+        "PZAWuE89eLla3oYg": {
+            "name": "Lee-Enfield .303"
+        },
+        "xURBiZX1iyUC3WAo": {
+            "name": "Rifle de cerrojo .30-06"
+        },
+        "bwqZ8wmFwXhofUD7": {
+            "name": "Rifle semiautomático .30-06"
+        },
+        "4IAyKQBaj0t74vRj": {
+            "name": "Browning M1917A1 .30"
+        },
+        "CndRTM83c4yAqKqR": {
+            "name": "Carabina de palanca .30"
+        },
+        "35XihxbwP28F0sCD": {
+            "name": "Automática .32 o 7,65mm"
+        },
+        "G5rormC76MP5zxR9": {
+            "name": "Revólver .32 o 7,65mm"
+        },
+        "rodfs802hsodEwbO": {
+            "name": "Revólver .357 Magnum"
+        },
+        "x6gcQREz9Syt60ju": {
+            "name": "Automática .38"
+        },
+        "UgI1QQKv2iTerZoX": {
+            "name": "Revólver .38 o 9mm"
+        },
+        "ab5ZZdTxONSJcknE": {
+            "name": "Revólver .41"
+        },
+        "5cJoLIEkxEU8VVyX": {
+            "name": "Rifle Marlin .444"
+        },
+        "T7KUXXTAUaCK9f2Q": {
+            "name": "Revólver .44 Magnum"
+        },
+        "AhhZ2WhBV9JX2kHt": {
+            "name": "Automática .45"
+        },
+        "fQ6ZsCYyrPunNLfX": {
+            "name": "Rifle Martini-Henry .45"
+        },
+        "2w2kExELz198ReV4": {
+            "name": "Revólver .45"
+        },
+        "PtIgzGfsloUjzoqs": {
+            "name": "Mosquete-rifle Springfield .58"
+        }
+    },
+    "folders": {
+        "Handguns": "Pistolas",
+        "Machine Guns": "Ametralladoras",
+        "Assault Rifles": "Fusiles de Asalto",
+        "Shotguns": "Escopetas",
+        "Explosives, Heavy Weapons, Misc.": "Explosivos, Armas Pesadas, Varios",
+        "Rifles": "Fusiles",
+        "Alien, Artifacts": "Alienígenas, Artefactos",
+        "Hand-to-Hand Weapons": "Armas Cuerpo a Cuerpo",
+        "Armor": "Armaduras",
+        "Submachine Guns": "Subfusiles"
+    }
+}

@@ -1,0 +1,1503 @@
+{
+    "label": "Tomos",
+    "entries": {
+        "iNa1OARnrjQlC3x6": {
+            "description": "<p>La forma original es desconocida, pero numerosas versiones manuscritas circularon durante largo tiempo entre los eruditos medievales. Ya en el siglo XII esta versión se daba por perdida. Es un inmenso compendio que abarca casi todos los aspectos del Mythos, y una referencia competente sobre la mayoría de los temas, incluidos gráficos y mapas estelares.</p>",
+            "spells": {
+                "vylkprpdnNcbV5RV": {
+                    "name": "Convocar a Azathoth",
+                    "description": "<p>Convocar a este dios es extremadamente peligroso y puede destruir toda vida en la zona. Requiere una hoguera, un silbato y los rituales correctos entonados durante horas.</p>"
+                },
+                "RYotgMGkfbsjLmOS": {
+                    "name": "Convocar a Cthugha",
+                    "description": "<p>Cthugha irrumpe a través de una llama sostenida por el lanzador. Su presencia destruye cualquier no muerto, demonio o criatura del Mito en la zona.</p>"
+                },
+                "wgJOrjkW2XL5QWBZ": {
+                    "name": "Convocar a Hastur",
+                    "description": "<p>Convoca a la deidad a nueve grandes bloques de piedra dispuestos en V. Solo puede lanzarse cuando el Rey Amarillo es visible en el firmamento.</p>"
+                },
+                "bVeDNjCVxa1UIEpt": {
+                    "name": "Convocar a Nyogtha",
+                    "description": "<p>Invoca el favor de Nyogtha, quien aparece para conceder una gracia al lanzador, si Nyogtha lo considera apropiado según sus criterios inescrutables.</p>"
+                },
+                "4UGrZ0h89S3CmaSG": {
+                    "name": "Convocar a Shub-Niggurath",
+                    "description": "<p>Convoca al Dios Exterior a un altar de piedra consagrado, que debe estar situado en oscuridad total al aire libre. El ritual requiere sacrificios y plegarias específicas.</p>"
+                },
+                "yvnqhwXUOWTS59Mm": {
+                    "name": "Convocar a Yog-Sothoth",
+                    "description": "<p>Convoca al Dios Exterior a una torre de piedra especialmente construida. La torre debe estar en pie y haberse usado en rituales previos durante al menos un año.</p>"
+                },
+                "WM5m9knmrRBrXXp4": {
+                    "name": "Despedir a Azathoth",
+                    "description": "<p>Una deidad que no quiere abandonar la Tierra puede ser despedida. Todo hechizo de Despedir requiere que el lanzador gaste puntos de magia y supere una tirada de POD enfrentada.</p>"
+                },
+                "XLfZ42TPc7uUiz47": {
+                    "name": "Despedir a Cthugha",
+                    "description": "<p>Permite despedir a Cthugha de su manifestación actual. Requiere superar una tirada de POD enfrentada y gastar los puntos de magia necesarios.</p>"
+                },
+                "HiWwd77lUBHUzjX9": {
+                    "name": "Despedir a Hastur",
+                    "description": "<p>Permite despedir a Hastur cuando no desea marcharse. Se requiere superar una tirada de POD enfrentada y el gasto adecuado de puntos de magia.</p>"
+                },
+                "CwUbSXFmrRXehG4l": {
+                    "name": "Despedir a Nyogtha",
+                    "description": "<p>Permite despedir a Nyogtha de su manifestación actual mediante una tirada de POD enfrentada y el gasto de los puntos de magia necesarios.</p>"
+                },
+                "1M8tePfJm4xrFD1W": {
+                    "name": "Despedir a Shub-Niggurath",
+                    "description": "<p>Permite despedir a Shub-Niggurath cuando no desea marcharse. Requiere superar una tirada de POD enfrentada y gastar los puntos de magia adecuados.</p>"
+                },
+                "hzUHvwik47w5cHBX": {
+                    "name": "Despedir a Yog-Sothoth",
+                    "description": "<p>Permite despedir a Yog-Sothoth de su manifestación. Todos los hechizos de Despedir requieren superar una tirada de POD enfrentada y gastar puntos de magia.</p>"
+                },
+                "9hRR1cpBo4MuGomh": {
+                    "name": "Contactar con el Ghoul",
+                    "description": "<p>El mejor lugar para lanzar este hechizo es en un cementerio o en las catacumbas, donde los Ghouls frecuentan en busca de sus macabros alimentos.</p>"
+                },
+                "HuqM5PHeIRsfb0HU": {
+                    "name": "Contactar con la Deidad: Nyarlathotep",
+                    "description": "<p>Puede lanzarse desde cualquier lugar, pues Nyarlathotep es omnipresente. Tiene fama de responder cuando le parece interesante o útil para sus propios fines.</p>"
+                },
+                "TCYQ2CIhvp1cmqDH": {
+                    "name": "Contactar con el Morador de las Arenas",
+                    "description": "<p>Debe lanzarse en un desierto adecuado como el Sahara o el suroeste de Estados Unidos. Los Moradores de las Arenas responden en condiciones específicas.</p>"
+                },
+                "Wdy0iuNn61QKWwuG": {
+                    "name": "Dominar",
+                    "description": "<p>Dobla la voluntad del objetivo a la del lanzador. Para que el hechizo tenga efecto, el lanzador debe ser capaz de hablar tranquilamente con el objetivo antes de lanzarlo.</p>"
+                },
+                "OBrqOTQgxqT8GMnL": {
+                    "name": "La Maldición del Terror de Azathoth",
+                    "description": "<p>El hechicero canaliza las energías del Dios Exterior para drenar directamente POD de una víctima. Mediante uso repetido puede drenar permanentemente la fuerza de voluntad del objetivo.</p>"
+                },
+                "Hn7yGIrCfGi2VVO2": {
+                    "name": "Polvo de Suleimán",
+                    "description": "<p>Crea un polvo gris-verdoso que daña a los seres sobrenaturales provenientes de otros planos de existencia, resultando inofensivo para los humanos pero devastador para entidades del Mito.</p>"
+                },
+                "NEqInglbBu43yqtU": {
+                    "name": "Signo Primordial",
+                    "description": "<p>Un antiguo símbolo de poder que puede sellar puertas interdimensionales e impedir el paso de criaturas del Mito. Tallado o pintado en superficies, crea una barrera protectora duradera.</p>"
+                },
+                "dhTr45gVHlr0FZwT": {
+                    "name": "Polvo de Ibn-Ghazi",
+                    "description": "<p>Hace visibles las cosas mágicamente invisibles al soplar el polvo sobre o contra la cosa invisible. Especialmente útil para revelar la presencia de entidades que normalmente son imperceptibles.</p>"
+                },
+                "A5jpIOH2izKrGf3d": {
+                    "name": "Resurrección",
+                    "description": "<p>Reduce un cadáver a sus sales esenciales —un polvo gris-azulado— o invierte el proceso para reconstituir el cuerpo. Puede usarse para preservar y revivir a los muertos bajo ciertas condiciones.</p>"
+                },
+                "tZbg6PqDxZHPrErp": {
+                    "name": "Marchitamiento",
+                    "description": "<p>Un poderoso hechizo ofensivo que causa daño físico a un objetivo. El lanzador invierte tantos puntos de magia como desee; cada punto causa un daño proporcional al objetivo.</p>"
+                },
+                "MVz2RGgHRFmb9opE": {
+                    "name": "Convocar a Byakhee",
+                    "description": "<p>Debe soplarse un silbato durante el cántico. Este hechizo solo es activo en noches en que Aldebarán está sobre el horizonte. Un Byakhee llega volando desde los espacios entre las estrellas.</p>"
+                },
+                "kHxIDkE3wpvaQ4Vi": {
+                    "name": "Convocar a Vampiro de Fuego",
+                    "description": "<p>Provoca que un vampiro de fuego descienda del cielo como una estrella errante. Se requiere una hoguera activa; el vampiro desciende hacia las llamas de forma espectacular.</p>"
+                },
+                "37TBl7Tk8oe64w36": {
+                    "name": "Convocar a Servidor de los Dioses Exteriores",
+                    "description": "<p>Un único Servidor llega entre inquietantes ecos de gaitas enloquecidas. Los puntos de magia determinan cuántos asaltos permanece bajo el control del lanzador.</p>"
+                },
+                "7y4QfL6JZXsNEEbJ": {
+                    "name": "Vincular a Byakhee",
+                    "description": "<p>Vincula a un Byakhee previamente convocado, obligándole a servir al lanzador. Un silbato encantado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "LFMkHi0g1QjmiFIW": {
+                    "name": "Vincular a Vampiro de Fuego",
+                    "description": "<p>Vincula a un Vampiro de Fuego convocado. Si el lanzador está dentro de una hoguera al lanzar el hechizo, obtiene un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "1xtWUOdV8wUXL2BB": {
+                    "name": "Vincular a Servidor de los Dioses Exteriores",
+                    "description": "<p>Vincula a un Servidor de los Dioses Exteriores. Poseer una flauta encantada otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "HcptXnjo3MrrQ5uv": {
+                    "name": "Signo de Voorish",
+                    "description": "<p>Un antiguo y poderoso gesto de mano usado por los magos que beneficia el lanzamiento de otros hechizos. Aumenta la potencia y la probabilidad de éxito de los hechizos lanzados inmediatamente después.</p>"
+                }
+            }
+        },
+        "UKAmsVQ0dYa5V1sl": {
+            "name": "Azathoth y otros",
+            "description": "<p>Una colección de las primeras obras del poeta nacido en Arkham. Publicada en Boston en una edición de bolsillo de 3,5” × 5,5”, encuadernada en cuero negro. Se imprimieron y vendieron aproximadamente 1.400 ejemplares.</p>"
+        },
+        "kSd6kNuhWPojrrGi": {
+            "name": "Libro de Eibon",
+            "description": "<p>Una traducción defectuosa e incompleta. Se sabe que hoy existen dieciocho copias realizadas por distintas manos.</p>",
+            "spells": {
+                "vylkprpdnNcbV5RV": {
+                    "name": "Convocar a Azathoth",
+                    "description": "<p>Convocar a este dios es extremadamente peligroso y puede destruir toda vida en la zona. Requiere una hoguera, un silbato y los rituales correctos entonados durante horas.</p>"
+                },
+                "WM5m9knmrRBrXXp4": {
+                    "name": "Despedir a Azathoth",
+                    "description": "<p>Una deidad que no quiere abandonar la Tierra puede ser despedida. Todo hechizo de Despedir requiere que el lanzador gaste puntos de magia y supere una tirada de POD enfrentada.</p>"
+                },
+                "MAcFg3rbuKpeMQGe": {
+                    "name": "Contactar con la Deidad: Tsathoggua",
+                    "description": "<p>Normalmente se realiza bajo tierra, idealmente en una caverna o gruta, o en un templo excavado en roca viva dedicado a Tsathoggua.</p>"
+                },
+                "O5lJR6hqS6Yx88M1": {
+                    "name": "Contactar con la Deidad: Cthulhu",
+                    "description": "<p>Puede realizarse en cualquier lugar. Normalmente se usa una representación del Gran Antiguo. Si tiene éxito, el lanzador entra en comunión telepática con la mente de Cthulhu.</p>"
+                },
+                "TyYWi2EvhAvupoXN": {
+                    "name": "Contactar con la Deidad: Yog-Sothoth",
+                    "description": "<p>Debe lanzarse en una torre de piedra especialmente construida de al menos 10 metros de altura, erigida con los rituales correctos.</p>"
+                },
+                "jej5rSbRn9Pnr8nh": {
+                    "name": "Contactar con el Engendro Sin Forma",
+                    "description": "<p>El mejor lugar para lanzar este hechizo es en un templo de Tsathoggua cuyo altar esté activo. Los Engendros Sin Forma son los guardianes por excelencia de tales lugares.</p>"
+                },
+                "BAooLezXR42KpVqu": {
+                    "name": "Crear Portal",
+                    "description": "<p>Permite al lanzador crear puertas entre otras tierras o épocas, dimensiones o mundos de cualquier tipo. Las Puertas son pasadizos permanentes.</p>"
+                },
+                "8kY4hk1w41q5aqtu": {
+                    "name": "Crear Niebla de R'lyeh",
+                    "description": "<p>Crea una densa niebla de forma ovoide directamente frente al lanzador. La niebla oculta todo lo que hay dentro y puede usarse para cubrir una retirada o confundir a los enemigos.</p>"
+                },
+                "3iWel9GuDCSPRwUl": {
+                    "name": "Encantar el Cuchillo",
+                    "description": "<p>Un cuchillo encantado incrementa la probabilidad de éxito al lanzar ciertos otros hechizos, así como en rituales que requieren sacrificio. Es un objeto ritual esencial para muchos hechiceros.</p>"
+                },
+                "fepSe7ddWLuM99zt": {
+                    "name": "Podredumbre Verde",
+                    "description": "<p>Una maldición que convierte a un individuo en un montón verde de moho. Debe dedicarse un día al ritual, que requiere una tirada de POD enfrentada para tener éxito.</p>"
+                },
+                "6jueeVE8KHXi0EcG": {
+                    "name": "Marchitar Miembro",
+                    "description": "<p>Un hechizo aterrador diseñado para atormentar y causar daño permanente. El miembro afectado se marchita y queda inútil, aunque la víctima sobrevive al ataque con secuelas permanentes.</p>"
+                }
+            }
+        },
+        "lgWM8PMfi2RbOpXX": {
+            "name": "Libro de Dzyan",
+            "description": "<p>Citado durante mucho tiempo por la teósofa Helena Blavatsky, ningún ejemplar de este tomo ha sido verificado jamás. Se dice que es una traducción de manuscritos originarios de la Atlántida. También se lo conoce como las Estrofas de Dzyan. Partes de esta obra fueron traducidas como <em>La Doctrina Secreta</em>, pero dicha versión no incluye hechizos ni otra información sobre el Mythos.</p>",
+            "spells": {
+                "MVz2RGgHRFmb9opE": {
+                    "name": "Convocar a Byakhee",
+                    "description": "<p>Debe soplarse un silbato durante el cántico. Este hechizo solo es activo en noches en que Aldebarán está sobre el horizonte. Un Byakhee llega volando desde los espacios entre las estrellas.</p>"
+                },
+                "g2GzjiExcjGcnz7H": {
+                    "name": "Convocar a Retoño Oscuro",
+                    "description": "<p>Convoca a un Retoño Oscuro. Debe sacrificarse una bestia de al menos TAM 40. El Retoño Oscuro aparece de entre los árboles como una masa negra palpitante.</p>"
+                },
+                "As0xxfIaWYaulXeo": {
+                    "name": "Convocar a Vagabundo Dimensional",
+                    "description": "<p>Un único Vagabundo Dimensional se materializa gradualmente en el aire. El espectáculo de su aparición es suficientemente perturbador para costar puntos de Cordura.</p>"
+                },
+                "7y4QfL6JZXsNEEbJ": {
+                    "name": "Vincular a Byakhee",
+                    "description": "<p>Vincula a un Byakhee previamente convocado, obligándole a servir al lanzador. Un silbato encantado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "7IH9zTiZOgoCNpwq": {
+                    "name": "Vincular a Retoño Oscuro",
+                    "description": "<p>Vincula a un Retoño Oscuro convocado, obligándole a obedecer al lanzador. Un cuchillo encantado usado en un sacrificio ritual proporciona un dado de bonificación.</p>"
+                },
+                "yNx7CHGQrzPCcoFZ": {
+                    "name": "Vincular a Vagabundo Dimensional",
+                    "description": "<p>Vincula a un Vagabundo Dimensional, sometiéndolo a la voluntad del lanzador. Poseer una daga encantada de metal puro otorga un dado de bonificación.</p>"
+                },
+                "O5lJR6hqS6Yx88M1": {
+                    "name": "Contactar con la Deidad: Cthulhu",
+                    "description": "<p>Puede realizarse en cualquier lugar. Normalmente se usa una representación del Gran Antiguo. Si tiene éxito, el lanzador entra en comunión telepática con la mente de Cthulhu.</p>"
+                }
+            }
+        },
+        "Gge8Y3f0PCQO6SGb": {
+            "name": "Fragmentos de Celaeno",
+            "description": "<p>Se sabe que existe un único ejemplar, depositado en la Biblioteca de la Universidad de Miskatonic poco antes de que el autor desapareciera misteriosamente.</p>",
+            "spells": {
+                "86H7VG9fJgB3cH6q": {
+                    "name": "Elaborar Hidromiel Espacial",
+                    "description": "<p>Elabora una bebida dorada y maravillosa que permite al consumidor viajar a través del espacio y visitar otros mundos y dimensiones en un estado de trance.</p>"
+                },
+                "RYotgMGkfbsjLmOS": {
+                    "name": "Convocar a Cthugha",
+                    "description": "<p>Cthugha irrumpe a través de una llama sostenida por el lanzador. Su presencia destruye cualquier no muerto, demonio o criatura del Mito en la zona.</p>"
+                },
+                "NEqInglbBu43yqtU": {
+                    "name": "Signo Primordial",
+                    "description": "<p>Un antiguo símbolo de poder que puede sellar puertas interdimensionales e impedir el paso de criaturas del Mito. Tallado o pintado en superficies, crea una barrera protectora duradera.</p>"
+                },
+                "bnGeUTCeG6ZJKDKV": {
+                    "name": "Encantar el Silbato",
+                    "description": "<p>Encanta un silbato que aumenta la probabilidad de éxito al convocar a un Byakhee. El silbato encantado se convierte en un poderoso vínculo con estas criaturas del Mito.</p>"
+                },
+                "7y4QfL6JZXsNEEbJ": {
+                    "name": "Vincular a Byakhee",
+                    "description": "<p>Vincula a un Byakhee previamente convocado, obligándole a servir al lanzador. Un silbato encantado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "MVz2RGgHRFmb9opE": {
+                    "name": "Convocar a Byakhee",
+                    "description": "<p>Debe soplarse un silbato durante el cántico. Este hechizo solo es activo en noches en que Aldebarán está sobre el horizonte. Un Byakhee llega volando desde los espacios entre las estrellas.</p>"
+                }
+            }
+        },
+        "K70GPagopdu75NrL": {
+            "name": "Confesiones del Monje Loco Clithanus",
+            "description": "<p>Una reformulación del material que Clithanus extrajo de la lectura del Necronomicón. Contiene un extenso tratado sobre los sigilos de protección y la progenie de Cthulhu.</p><p>Se conservan copias en el Field Museum de Chicago, el Museo Británico y el Union Theological Seminary de Manhattan.</p>",
+            "spells": {
+                "QQwEMa4vHNktnB2v": {
+                    "name": "Contactar con la Progenie Estelar de Cthulhu",
+                    "description": "<p>Debe lanzarse en la orilla del océano, quizás cerca de un puesto de Hombres Marinos, o en un lugar cercano a las coordenadas de R'lyeh sumergida.</p>"
+                },
+                "NEqInglbBu43yqtU": {
+                    "name": "Signo Primordial",
+                    "description": "<p>Un antiguo símbolo de poder que puede sellar puertas interdimensionales e impedir el paso de criaturas del Mito. Tallado o pintado en superficies, crea una barrera protectora duradera.</p>"
+                },
+                "ROFqYlLDFUNIxIdG": {
+                    "name": "Barrera Protectora",
+                    "description": "<p>Se colocan piedras blancas ordinarias en el suelo formando un perímetro. La barrera resultante impide el paso de ciertas criaturas del Mito que no pueden traspasar el umbral.</p>"
+                }
+            }
+        },
+        "H44UFw8M61hSTlwY": {
+            "description": "<p>Un estudio exhaustivo sobre los profundos. Existen tres copias de esta versión latina, todas encuadernadas de forma idéntica en piel humana que, según se dice, suda cuando la humedad baja demasiado. Una está supuestamente en el Museo Británico —aunque el museo lo niega— y las otras dos pertenecen a coleccionistas británicos.</p>",
+            "spells": {
+                "O5lJR6hqS6Yx88M1": {
+                    "name": "Contactar con la Deidad: Cthulhu",
+                    "description": "<p>Puede realizarse en cualquier lugar. Normalmente se usa una representación del Gran Antiguo. Si tiene éxito, el lanzador entra en comunión telepática con la mente de Cthulhu.</p>"
+                },
+                "MAcFg3rbuKpeMQGe": {
+                    "name": "Contactar con la Deidad: Tsathoggua",
+                    "description": "<p>Normalmente se realiza bajo tierra, idealmente en una caverna o gruta, o en un templo excavado en roca viva dedicado a Tsathoggua.</p>"
+                },
+                "wx51f1k17BdfOWge": {
+                    "name": "Contactar con Hombre Marino",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar de agua salada. Para mejores resultados, debe realizarse a medianoche durante la marea alta.</p>"
+                },
+                "4XRz8ZuJUTzswq4S": {
+                    "name": "Contactar con la Deidad: Dagon",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar salado. Para mejores resultados a medianoche durante la marea alta.</p>"
+                },
+                "ohYvjiUbWZqXCvBo": {
+                    "name": "Contactar con la Deidad: Hydra",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar salado. Para mejores resultados a medianoche durante la marea alta, igual que el contacto con Dagon.</p>"
+                },
+                "QQwEMa4vHNktnB2v": {
+                    "name": "Contactar con la Progenie Estelar de Cthulhu",
+                    "description": "<p>Debe lanzarse en la orilla del océano, quizás cerca de un puesto de Hombres Marinos, o en un lugar cercano a las coordenadas de R'lyeh sumergida.</p>"
+                },
+                "R5MRYMwYKfJg6U3e": {
+                    "name": "Contactar con la Deidad: Yibb-Tstll",
+                    "description": "<p>Los hechizos de Contactar con la Deidad solo son usados por los insanos sacerdotes. Yibb-Tstll es especialmente peligroso de contactar para el lanzador.</p>"
+                },
+                "P0i2pJR0vwAIzn2G": {
+                    "name": "Canto Fúnebre de Nyhargo",
+                    "description": "<p>Este hechizo es la inversión del Signo Primordial. Donde el Signo Primordial sella y protege, el Canto Fúnebre de Nyhargo abre y destruye esas protecciones.</p>"
+                }
+            }
+        },
+        "LAj24X1EcTTPXfOa": {
+            "name": "Cthaat Aquadingen (inglés medieval)",
+            "description": "<p>Un estudio exhaustivo sobre los profundos, aunque en una traducción incompleta y profundamente defectuosa. El Museo Británico conserva un único manuscrito encuadernado.</p>",
+            "spells": {
+                "O5lJR6hqS6Yx88M1": {
+                    "name": "Contactar con la Deidad: Cthulhu",
+                    "description": "<p>Puede realizarse en cualquier lugar. Normalmente se usa una representación del Gran Antiguo. Si tiene éxito, el lanzador entra en comunión telepática con la mente de Cthulhu.</p>"
+                },
+                "wx51f1k17BdfOWge": {
+                    "name": "Contactar con Hombre Marino",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar de agua salada. Para mejores resultados, debe realizarse a medianoche durante la marea alta.</p>"
+                },
+                "4XRz8ZuJUTzswq4S": {
+                    "name": "Contactar con la Deidad: Dagon",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar salado. Para mejores resultados a medianoche durante la marea alta.</p>"
+                },
+                "ohYvjiUbWZqXCvBo": {
+                    "name": "Contactar con la Deidad: Hydra",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar salado. Para mejores resultados a medianoche durante la marea alta, igual que el contacto con Dagon.</p>"
+                },
+                "QQwEMa4vHNktnB2v": {
+                    "name": "Contactar con la Progenie Estelar de Cthulhu",
+                    "description": "<p>Debe lanzarse en la orilla del océano, quizás cerca de un puesto de Hombres Marinos, o en un lugar cercano a las coordenadas de R'lyeh sumergida.</p>"
+                }
+            }
+        },
+        "6cbzXkhpBySUVHUe": {
+            "name": "Cthulhu en el Necronomicón",
+            "description": "<p>Notas manuscritas para un libro que nunca llegó a escribirse. Depositadas en la Biblioteca de la Universidad de Miskatonic poco antes de que el autor desapareciera misteriosamente. Habla del poder de Cthulhu para influir en los sueños de los hombres, y advierte de la existencia de un culto mundial dedicado al retorno de la criatura.</p>",
+            "spells": {
+                "O5lJR6hqS6Yx88M1": {
+                    "name": "Contactar con la Deidad: Cthulhu",
+                    "description": "<p>Puede realizarse en cualquier lugar. Normalmente se usa una representación del Gran Antiguo. Si tiene éxito, el lanzador entra en comunión telepática con la mente de Cthulhu.</p>"
+                },
+                "NEqInglbBu43yqtU": {
+                    "name": "Signo Primordial",
+                    "description": "<p>Un antiguo símbolo de poder que puede sellar puertas interdimensionales e impedir el paso de criaturas del Mito. Tallado o pintado en superficies, crea una barrera protectora duradera.</p>"
+                },
+                "wx51f1k17BdfOWge": {
+                    "name": "Contactar con Hombre Marino",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar de agua salada. Para mejores resultados, debe realizarse a medianoche durante la marea alta.</p>"
+                }
+            }
+        },
+        "r6c7ZVKz1566j2bz": {
+            "description": "<p>Publicado en 1703 en Francia (¿París?), en una edición en cuarto. La Iglesia lo condenó de inmediato. Cataloga un extenso culto que practica la necromancia, la necrofágia y la necrofília en Francia. Se sabe que existen catorce ejemplares, el más reciente localizado en 1906.</p>",
+            "spells": {
+                "bVeDNjCVxa1UIEpt": {
+                    "name": "Convocar a Nyogtha",
+                    "description": "<p>Invoca el favor de Nyogtha, quien aparece para conceder una gracia al lanzador, si Nyogtha lo considera apropiado según sus criterios inescrutables.</p>"
+                },
+                "4UGrZ0h89S3CmaSG": {
+                    "name": "Convocar a Shub-Niggurath",
+                    "description": "<p>Convoca al Dios Exterior a un altar de piedra consagrado, que debe estar situado en oscuridad total al aire libre. El ritual requiere sacrificios y plegarias específicas.</p>"
+                },
+                "CwUbSXFmrRXehG4l": {
+                    "name": "Despedir a Nyogtha",
+                    "description": "<p>Permite despedir a Nyogtha de su manifestación actual mediante una tirada de POD enfrentada y el gasto de los puntos de magia necesarios.</p>"
+                },
+                "1M8tePfJm4xrFD1W": {
+                    "name": "Despedir a Shub-Niggurath",
+                    "description": "<p>Permite despedir a Shub-Niggurath cuando no desea marcharse. Requiere superar una tirada de POD enfrentada y gastar los puntos de magia adecuados.</p>"
+                },
+                "9hRR1cpBo4MuGomh": {
+                    "name": "Contactar con el Ghoul",
+                    "description": "<p>El mejor lugar para lanzar este hechizo es en un cementerio o en las catacumbas, donde los Ghouls frecuentan en busca de sus macabros alimentos.</p>"
+                },
+                "A5jpIOH2izKrGf3d": {
+                    "name": "Resurrección",
+                    "description": "<p>Reduce un cadáver a sus sales esenciales —un polvo gris-azulado— o invierte el proceso para reconstituir el cuerpo. Puede usarse para preservar y revivir a los muertos bajo ciertas condiciones.</p>"
+                },
+                "HcptXnjo3MrrQ5uv": {
+                    "name": "Signo de Voorish",
+                    "description": "<p>Un antiguo y poderoso gesto de mano usado por los magos que beneficia el lanzamiento de otros hechizos. Aumenta la potencia y la probabilidad de éxito de los hechizos lanzados inmediatamente después.</p>"
+                },
+                "7y4QfL6JZXsNEEbJ": {
+                    "name": "Vincular a Byakhee",
+                    "description": "<p>Vincula a un Byakhee previamente convocado, obligándole a servir al lanzador. Un silbato encantado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "7IH9zTiZOgoCNpwq": {
+                    "name": "Vincular a Retoño Oscuro",
+                    "description": "<p>Vincula a un Retoño Oscuro convocado, obligándole a obedecer al lanzador. Un cuchillo encantado usado en un sacrificio ritual proporciona un dado de bonificación.</p>"
+                },
+                "MVz2RGgHRFmb9opE": {
+                    "name": "Convocar a Byakhee",
+                    "description": "<p>Debe soplarse un silbato durante el cántico. Este hechizo solo es activo en noches en que Aldebarán está sobre el horizonte. Un Byakhee llega volando desde los espacios entre las estrellas.</p>"
+                },
+                "g2GzjiExcjGcnz7H": {
+                    "name": "Convocar a Retoño Oscuro",
+                    "description": "<p>Convoca a un Retoño Oscuro. Debe sacrificarse una bestia de al menos TAM 40. El Retoño Oscuro aparece de entre los árboles como una masa negra palpitante.</p>"
+                },
+                "AHbGRBVXmUvoDctI": {
+                    "name": "Crear Zombi",
+                    "description": "<p>Un líquido ritual debe verterse sobre un cadáver o en la tumba donde yace. El cadáver se levanta como un zombi que obedece las órdenes del lanzador.</p>"
+                },
+                "tZbg6PqDxZHPrErp": {
+                    "name": "Marchitamiento",
+                    "description": "<p>Un poderoso hechizo ofensivo que causa daño físico a un objetivo. El lanzador invierte tantos puntos de magia como desee; cada punto causa un daño proporcional al objetivo.</p>"
+                }
+            }
+        },
+        "SwzSyEyOH1Ci2ZaP": {
+            "description": "<p>Folio en letra gótica impreso en Colonia, Alemania, el mismo año. Suprimido por la Iglesia. Han sobrevivido quince ejemplares. Trata en parte del mundo árabe y de sus fenómenos sobrenaturales.</p>",
+            "spells": {
+                "AHbGRBVXmUvoDctI": {
+                    "name": "Crear Zombi",
+                    "description": "<p>Un líquido ritual debe verterse sobre un cadáver o en la tumba donde yace. El cadáver se levanta como un zombi que obedece las órdenes del lanzador.</p>"
+                },
+                "FVa9N39RlPe5KMrJ": {
+                    "name": "Transferencia Mental",
+                    "description": "<p>Un poderoso hechizo que permite al lanzador intercambiar mentes permanentemente con un objetivo, potencialmente habitando su cuerpo de forma indefinida.</p>"
+                },
+                "HcptXnjo3MrrQ5uv": {
+                    "name": "Signo de Voorish",
+                    "description": "<p>Un antiguo y poderoso gesto de mano usado por los magos que beneficia el lanzamiento de otros hechizos. Aumenta la potencia y la probabilidad de éxito de los hechizos lanzados inmediatamente después.</p>"
+                },
+                "7y4QfL6JZXsNEEbJ": {
+                    "name": "Vincular a Byakhee",
+                    "description": "<p>Vincula a un Byakhee previamente convocado, obligándole a servir al lanzador. Un silbato encantado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "7IH9zTiZOgoCNpwq": {
+                    "name": "Vincular a Retoño Oscuro",
+                    "description": "<p>Vincula a un Retoño Oscuro convocado, obligándole a obedecer al lanzador. Un cuchillo encantado usado en un sacrificio ritual proporciona un dado de bonificación.</p>"
+                },
+                "XWHbxQXSfJ2p4Uch": {
+                    "name": "Vincular a Vampiro Estelar",
+                    "description": "<p>Vincula a un Vampiro Estelar convocado. Poseer un libro encantado con el hechizo inscrito otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "MVz2RGgHRFmb9opE": {
+                    "name": "Convocar a Byakhee",
+                    "description": "<p>Debe soplarse un silbato durante el cántico. Este hechizo solo es activo en noches en que Aldebarán está sobre el horizonte. Un Byakhee llega volando desde los espacios entre las estrellas.</p>"
+                },
+                "g2GzjiExcjGcnz7H": {
+                    "name": "Convocar a Retoño Oscuro",
+                    "description": "<p>Convoca a un Retoño Oscuro. Debe sacrificarse una bestia de al menos TAM 40. El Retoño Oscuro aparece de entre los árboles como una masa negra palpitante.</p>"
+                },
+                "a8tQLFGOPOp6HwOO": {
+                    "name": "Convocar a Vampiro Estelar",
+                    "description": "<p>Se oyen curiosos sonidos de crujidos cuando esta cosa invisible merodea cerca. El lanzador corre el riesgo de ser atacado por la criatura que convoca si no la controla correctamente.</p>"
+                },
+                "ycarQ1a2899wga8n": {
+                    "name": "Contactar con la Deidad: Yig",
+                    "description": "<p>El lanzador prepara una pócima rojiza nauseabunda extraída de las glándulas de veneno de una serpiente sagrada. El ritual debe realizarse en lugares asociados con serpientes.</p>"
+                },
+                "GT6CiaxF6gOG25Pd": {
+                    "name": "Crear Ventana de Visión",
+                    "description": "<p>Encanta un cristal para crear una ventana mágica permanente que permite al hechicero ver otros lugares en el presente, pero no en el pasado ni el futuro.</p>"
+                }
+            }
+        },
+        "L0cktfgbfiVKy7bS": {
+            "name": "Fragmentos de Eltdown",
+            "description": "<p>Traducción cuestionable de misteriosos jeroglifícos hallados en fragmentos de arcilla en el sur de Inglaterra, en una edición de 350 folletos de 64 páginas. Habla de seres capaces de intercambiar mentes con otros a través del espacio y el tiempo.</p>",
+            "spells": {
+                "t8yt5uHCn8tscDby": {
+                    "name": "Contactar con el Yithiano",
+                    "description": "<p>Este hechizo no alcanza hacia adelante ni hacia atrás en el tiempo; si una mente Yithiana ocupa un cuerpo humano en el presente, puede ser contactada con este hechizo.</p>"
+                }
+            }
+        },
+        "8cf4HOGcl7cb6xoL": {
+            "name": "Fragmentos de G’harne",
+            "description": "<p>Estudio académico y traducción de fragmentos inscritos con curiosos patrones de puntos. Analiza con gran detalle la ciudad perdida de G’harne, incluida su ubicación. Los fragmentos fueron descubiertos por Windrop en el norte de África. La edición original constaba de 958 ejemplares, impresos a expensas del autor en un humilde formato en dieciseisavo (4,5” × 5,75”).</p>",
+            "spells": {
+                "qPNKoESBYcAk7AEG": {
+                    "name": "Contactar con el Ctnoniano",
+                    "description": "<p>Debe lanzarse en una ubicación con terremotos recientes o puntos calientes conocidos. Un Ctnoniano puede responder al conjuro si se dan las condiciones adecuadas.</p>"
+                },
+                "g5ghTBIkcWXFFFAf": {
+                    "name": "Contactar con Cosa Ancestral",
+                    "description": "<p>Un cántico específico contacta con las Cosas Ancestrales. Los lugares más probables de éxito son las regiones antárticas o ruinas de sus antiguas ciudades.</p>"
+                },
+                "d7IrSd3dA5rw9HGP": {
+                    "name": "Signo Rojo de Shudde M'ell",
+                    "description": "<p>Un hechizo horrible que provoca la muerte de una o varias víctimas de forma espantosa. El lanzador inscribe el Signo Rojo en el aire y este se dirige inexorablemente hacia sus objetivos.</p>"
+                },
+                "1emmSQs58r9ZycB1": {
+                    "name": "Contactar con la Deidad: Shudde M'ell"
+                }
+            }
+        },
+        "YxpGwqF4J2E0f6eR": {
+            "description": "<p>Aunque se dice que el original fue escrito por Eibon, mago de Hiperbórea, no se ha verificado ninguna versión anterior a la latina. Nunca fue impreso; seis versiones manuscritas encuadernadas han sido catalogadas en bibliotecas.</p>",
+            "spells": {
+                "vylkprpdnNcbV5RV": {
+                    "name": "Convocar a Azathoth",
+                    "description": "<p>Convocar a este dios es extremadamente peligroso y puede destruir toda vida en la zona. Requiere una hoguera, un silbato y los rituales correctos entonados durante horas.</p>"
+                },
+                "WM5m9knmrRBrXXp4": {
+                    "name": "Despedir a Azathoth",
+                    "description": "<p>Una deidad que no quiere abandonar la Tierra puede ser despedida. Todo hechizo de Despedir requiere que el lanzador gaste puntos de magia y supere una tirada de POD enfrentada.</p>"
+                },
+                "jej5rSbRn9Pnr8nh": {
+                    "name": "Contactar con el Engendro Sin Forma",
+                    "description": "<p>El mejor lugar para lanzar este hechizo es en un templo de Tsathoggua cuyo altar esté activo. Los Engendros Sin Forma son los guardianes por excelencia de tales lugares.</p>"
+                },
+                "O5lJR6hqS6Yx88M1": {
+                    "name": "Contactar con la Deidad: Cthulhu",
+                    "description": "<p>Puede realizarse en cualquier lugar. Normalmente se usa una representación del Gran Antiguo. Si tiene éxito, el lanzador entra en comunión telepática con la mente de Cthulhu.</p>"
+                },
+                "TyYWi2EvhAvupoXN": {
+                    "name": "Contactar con la Deidad: Yog-Sothoth",
+                    "description": "<p>Debe lanzarse en una torre de piedra especialmente construida de al menos 10 metros de altura, erigida con los rituales correctos.</p>"
+                },
+                "MAcFg3rbuKpeMQGe": {
+                    "name": "Contactar con la Deidad: Tsathoggua",
+                    "description": "<p>Normalmente se realiza bajo tierra, idealmente en una caverna o gruta, o en un templo excavado en roca viva dedicado a Tsathoggua.</p>"
+                },
+                "TCz8UNqtPzkL1Uci": {
+                    "name": "Crear Barrera de Naach-Tith",
+                    "description": "<p>La barrera proporciona defensa tanto física como mágica. Cada participante en el ritual contribuye con puntos de magia que determinan la potencia y duración de la barrera.</p>"
+                },
+                "BAooLezXR42KpVqu": {
+                    "name": "Crear Portal",
+                    "description": "<p>Permite al lanzador crear puertas entre otras tierras o épocas, dimensiones o mundos de cualquier tipo. Las Puertas son pasadizos permanentes.</p>"
+                },
+                "8kY4hk1w41q5aqtu": {
+                    "name": "Crear Niebla de R'lyeh",
+                    "description": "<p>Crea una densa niebla de forma ovoide directamente frente al lanzador. La niebla oculta todo lo que hay dentro y puede usarse para cubrir una retirada o confundir a los enemigos.</p>"
+                },
+                "3iWel9GuDCSPRwUl": {
+                    "name": "Encantar el Cuchillo",
+                    "description": "<p>Un cuchillo encantado incrementa la probabilidad de éxito al lanzar ciertos otros hechizos, así como en rituales que requieren sacrificio. Es un objeto ritual esencial para muchos hechiceros.</p>"
+                },
+                "fepSe7ddWLuM99zt": {
+                    "name": "Podredumbre Verde",
+                    "description": "<p>Una maldición que convierte a un individuo en un montón verde de moho. Debe dedicarse un día al ritual, que requiere una tirada de POD enfrentada para tener éxito.</p>"
+                },
+                "HcptXnjo3MrrQ5uv": {
+                    "name": "Signo de Voorish",
+                    "description": "<p>Un antiguo y poderoso gesto de mano usado por los magos que beneficia el lanzamiento de otros hechizos. Aumenta la potencia y la probabilidad de éxito de los hechizos lanzados inmediatamente después.</p>"
+                },
+                "6jueeVE8KHXi0EcG": {
+                    "name": "Marchitar Miembro",
+                    "description": "<p>Un hechizo aterrador diseñado para atormentar y causar daño permanente. El miembro afectado se marchita y queda inútil, aunque la víctima sobrevive al ataque con secuelas permanentes.</p>"
+                }
+            }
+        },
+        "enjmEgI6wCZ3FIaZ": {
+            "description": "<p>Manuscrito encuadernado del que se sabe que existen trece ejemplares, parciales o completos.</p>",
+            "spells": {
+                "vylkprpdnNcbV5RV": {
+                    "name": "Convocar a Azathoth",
+                    "description": "<p>Convocar a este dios es extremadamente peligroso y puede destruir toda vida en la zona. Requiere una hoguera, un silbato y los rituales correctos entonados durante horas.</p>"
+                },
+                "WM5m9knmrRBrXXp4": {
+                    "name": "Despedir a Azathoth",
+                    "description": "<p>Una deidad que no quiere abandonar la Tierra puede ser despedida. Todo hechizo de Despedir requiere que el lanzador gaste puntos de magia y supere una tirada de POD enfrentada.</p>"
+                },
+                "jej5rSbRn9Pnr8nh": {
+                    "name": "Contactar con el Engendro Sin Forma",
+                    "description": "<p>El mejor lugar para lanzar este hechizo es en un templo de Tsathoggua cuyo altar esté activo. Los Engendros Sin Forma son los guardianes por excelencia de tales lugares.</p>"
+                },
+                "O5lJR6hqS6Yx88M1": {
+                    "name": "Contactar con la Deidad: Cthulhu",
+                    "description": "<p>Puede realizarse en cualquier lugar. Normalmente se usa una representación del Gran Antiguo. Si tiene éxito, el lanzador entra en comunión telepática con la mente de Cthulhu.</p>"
+                },
+                "TyYWi2EvhAvupoXN": {
+                    "name": "Contactar con la Deidad: Yog-Sothoth",
+                    "description": "<p>Debe lanzarse en una torre de piedra especialmente construida de al menos 10 metros de altura, erigida con los rituales correctos.</p>"
+                },
+                "MAcFg3rbuKpeMQGe": {
+                    "name": "Contactar con la Deidad: Tsathoggua",
+                    "description": "<p>Normalmente se realiza bajo tierra, idealmente en una caverna o gruta, o en un templo excavado en roca viva dedicado a Tsathoggua.</p>"
+                },
+                "TCz8UNqtPzkL1Uci": {
+                    "name": "Crear Barrera de Naach-Tith",
+                    "description": "<p>La barrera proporciona defensa tanto física como mágica. Cada participante en el ritual contribuye con puntos de magia que determinan la potencia y duración de la barrera.</p>"
+                },
+                "BAooLezXR42KpVqu": {
+                    "name": "Crear Portal",
+                    "description": "<p>Permite al lanzador crear puertas entre otras tierras o épocas, dimensiones o mundos de cualquier tipo. Las Puertas son pasadizos permanentes.</p>"
+                },
+                "8kY4hk1w41q5aqtu": {
+                    "name": "Crear Niebla de R'lyeh",
+                    "description": "<p>Crea una densa niebla de forma ovoide directamente frente al lanzador. La niebla oculta todo lo que hay dentro y puede usarse para cubrir una retirada o confundir a los enemigos.</p>"
+                },
+                "3iWel9GuDCSPRwUl": {
+                    "name": "Encantar el Cuchillo",
+                    "description": "<p>Un cuchillo encantado incrementa la probabilidad de éxito al lanzar ciertos otros hechizos, así como en rituales que requieren sacrificio. Es un objeto ritual esencial para muchos hechiceros.</p>"
+                },
+                "fepSe7ddWLuM99zt": {
+                    "name": "Podredumbre Verde",
+                    "description": "<p>Una maldición que convierte a un individuo en un montón verde de moho. Debe dedicarse un día al ritual, que requiere una tirada de POD enfrentada para tener éxito.</p>"
+                },
+                "HcptXnjo3MrrQ5uv": {
+                    "name": "Signo de Voorish",
+                    "description": "<p>Un antiguo y poderoso gesto de mano usado por los magos que beneficia el lanzamiento de otros hechizos. Aumenta la potencia y la probabilidad de éxito de los hechizos lanzados inmediatamente después.</p>"
+                },
+                "6jueeVE8KHXi0EcG": {
+                    "name": "Marchitar Miembro",
+                    "description": "<p>Un hechizo aterrador diseñado para atormentar y causar daño permanente. El miembro afectado se marchita y queda inútil, aunque la víctima sobrevive al ataque con secuelas permanentes.</p>"
+                }
+            }
+        },
+        "O1RNBd8nsspPaY04": {
+            "description": "<p>Partitura y libreto de una ópera nunca publicada que, según se cree, fue representada una sola vez. Trata de violación, incesto y otras degradaciones. Músicos entendidos declaran que ciertos pasajes son imposibles de ejecutar. Se conservan copias en el Museo Británico, la Bibliothèque Nationale de París y probablemente en la colección Z del Vaticano.</p>"
+        },
+        "0U8JTshqi4gvTI0T": {
+            "name": "Monstruos y su naturaleza",
+            "description": "<p>Existió un único ejemplar en folio de este libro manuscrito, que fue robado del Museo Británico en 1898. Los rumores de otras copias persisten hasta hoy, aunque ninguna ha sido verificada. Contiene una mezcolanza de temas extraídos del Necronomicón, el Libro de Eibon y varios otros tomos. Se tratan muchas entidades, entre ellas Cthulhu, Yog-Sothoth y Lloigor, el gemelo de Zhar.</p>",
+            "spells": {
+                "3iWel9GuDCSPRwUl": {
+                    "name": "Encantar el Cuchillo",
+                    "description": "<p>Un cuchillo encantado incrementa la probabilidad de éxito al lanzar ciertos otros hechizos, así como en rituales que requieren sacrificio. Es un objeto ritual esencial para muchos hechiceros.</p>"
+                },
+                "EJ1rnGN6ZX5V5AqR": {
+                    "name": "Encantar las Gaitas",
+                    "description": "<p>Encanta unas gaitas que aumentan las probabilidades de éxito al vincular a los Servidores de los Dioses Exteriores. Las gaitas resonarán con frecuencias sobrenaturales.</p>"
+                },
+                "7y4QfL6JZXsNEEbJ": {
+                    "name": "Vincular a Byakhee",
+                    "description": "<p>Vincula a un Byakhee previamente convocado, obligándole a servir al lanzador. Un silbato encantado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "yNx7CHGQrzPCcoFZ": {
+                    "name": "Vincular a Vagabundo Dimensional",
+                    "description": "<p>Vincula a un Vagabundo Dimensional, sometiéndolo a la voluntad del lanzador. Poseer una daga encantada de metal puro otorga un dado de bonificación.</p>"
+                },
+                "tZfugKWh7Vr3ioSB": {
+                    "name": "Vincular a Horror Cazador",
+                    "description": "<p>Vincula a un Horror Cazador. Requiere el sacrificio de sangre de un ser sintiente. El lanzador no realiza la tirada de POD en el mismo asalto en que mata a la víctima.</p>"
+                },
+                "XWHbxQXSfJ2p4Uch": {
+                    "name": "Vincular a Vampiro Estelar",
+                    "description": "<p>Vincula a un Vampiro Estelar convocado. Poseer un libro encantado con el hechizo inscrito otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "MVz2RGgHRFmb9opE": {
+                    "name": "Convocar a Byakhee",
+                    "description": "<p>Debe soplarse un silbato durante el cántico. Este hechizo solo es activo en noches en que Aldebarán está sobre el horizonte. Un Byakhee llega volando desde los espacios entre las estrellas.</p>"
+                },
+                "As0xxfIaWYaulXeo": {
+                    "name": "Convocar a Vagabundo Dimensional",
+                    "description": "<p>Un único Vagabundo Dimensional se materializa gradualmente en el aire. El espectáculo de su aparición es suficientemente perturbador para costar puntos de Cordura.</p>"
+                },
+                "e1E4enfjsR18UVuN": {
+                    "name": "Convocar a Horror Cazador",
+                    "description": "<p>Un único Horror aparece de cabeza, como si entrara a través de un agujero en el aire. El sonido antes de su aparición recuerda al batir de alas cuero.</p>"
+                },
+                "JypDwBNc5I3iwIP2": {
+                    "name": "Convocar a Nightgaunt",
+                    "description": "<p>Un silencioso soplo de aire llega, y entonces la siniestra forma de un Nightgaunt aparece casi silenciosamente. Estas criaturas no tienen rostro y son horribles de contemplar.</p>"
+                },
+                "a8tQLFGOPOp6HwOO": {
+                    "name": "Convocar a Vampiro Estelar",
+                    "description": "<p>Se oyen curiosos sonidos de crujidos cuando esta cosa invisible merodea cerca. El lanzador corre el riesgo de ser atacado por la criatura que convoca si no la controla correctamente.</p>"
+                },
+                "ZRYtpFu1nBe2m27J": {
+                    "name": "Vincular a Nightgaunt",
+                    "description": "<p>Vincula a un Nightgaunt convocado. Una piedra con el Signo Primordial grabado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                }
+            }
+        },
+        "qNv6mlZv3dAS6g3a": {
+            "name": "Cultos sin Nombre (1845)",
+            "description": "<p>Una traducción no autorizada publicada por Bridewell de Inglaterra (probablemente Londres) en una edición en octavo. Al menos veinte ejemplares se conservan en diversas colecciones. El texto presenta graves errores.</p>",
+            "spells": {
+                "vylkprpdnNcbV5RV": {
+                    "name": "Convocar a Azathoth",
+                    "description": "<p>Convocar a este dios es extremadamente peligroso y puede destruir toda vida en la zona. Requiere una hoguera, un silbato y los rituales correctos entonados durante horas.</p>"
+                },
+                "1WlRRTc7d4vTBnjh": {
+                    "name": "Convocar a Cyaegha",
+                    "description": "<p>Despierta a Cyaegha de su largo sueño. La deidad exige un sacrificio y puede decidir actuar en contra del lanzador si no está satisfecha con la ofrenda.</p>"
+                },
+                "bVeDNjCVxa1UIEpt": {
+                    "name": "Convocar a Nyogtha",
+                    "description": "<p>Invoca el favor de Nyogtha, quien aparece para conceder una gracia al lanzador, si Nyogtha lo considera apropiado según sus criterios inescrutables.</p>"
+                },
+                "4UGrZ0h89S3CmaSG": {
+                    "name": "Convocar a Shub-Niggurath",
+                    "description": "<p>Convoca al Dios Exterior a un altar de piedra consagrado, que debe estar situado en oscuridad total al aire libre. El ritual requiere sacrificios y plegarias específicas.</p>"
+                },
+                "WM5m9knmrRBrXXp4": {
+                    "name": "Despedir a Azathoth",
+                    "description": "<p>Una deidad que no quiere abandonar la Tierra puede ser despedida. Todo hechizo de Despedir requiere que el lanzador gaste puntos de magia y supere una tirada de POD enfrentada.</p>"
+                },
+                "VRm78Az269hxIEdm": {
+                    "name": "Despedir a Cyaegha",
+                    "description": "<p>Permite despedir a Cyaegha cuando no desea marcharse. El proceso es idéntico a otros hechizos de Despedir, requiriendo POD enfrentado y puntos de magia.</p>"
+                },
+                "0tm42CLE9frRp00q": {
+                    "name": "Despedir a Nyarlathotep",
+                    "description": "<p>Permite despedir a Nyarlathotep, aunque esta entidad raramente se deja enviar de vuelta si tiene razones para quedarse.</p>"
+                },
+                "CwUbSXFmrRXehG4l": {
+                    "name": "Despedir a Nyogtha",
+                    "description": "<p>Permite despedir a Nyogtha de su manifestación actual mediante una tirada de POD enfrentada y el gasto de los puntos de magia necesarios.</p>"
+                },
+                "1M8tePfJm4xrFD1W": {
+                    "name": "Despedir a Shub-Niggurath",
+                    "description": "<p>Permite despedir a Shub-Niggurath cuando no desea marcharse. Requiere superar una tirada de POD enfrentada y gastar los puntos de magia adecuados.</p>"
+                },
+                "9hRR1cpBo4MuGomh": {
+                    "name": "Contactar con el Ghoul",
+                    "description": "<p>El mejor lugar para lanzar este hechizo es en un cementerio o en las catacumbas, donde los Ghouls frecuentan en busca de sus macabros alimentos.</p>"
+                },
+                "c4BcXyJLLTkQh3nd": {
+                    "name": "Contactar con el Mi-Go",
+                    "description": "<p>Debe lanzarse en la base o cima de una montaña alta, en una cordillera conocida por ser minada o frecuentada por los Mi-Go.</p>"
+                },
+                "A5jpIOH2izKrGf3d": {
+                    "name": "Resurrección",
+                    "description": "<p>Reduce un cadáver a sus sales esenciales —un polvo gris-azulado— o invierte el proceso para reconstituir el cuerpo. Puede usarse para preservar y revivir a los muertos bajo ciertas condiciones.</p>"
+                },
+                "7y4QfL6JZXsNEEbJ": {
+                    "name": "Vincular a Byakhee",
+                    "description": "<p>Vincula a un Byakhee previamente convocado, obligándole a servir al lanzador. Un silbato encantado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "7IH9zTiZOgoCNpwq": {
+                    "name": "Vincular a Retoño Oscuro",
+                    "description": "<p>Vincula a un Retoño Oscuro convocado, obligándole a obedecer al lanzador. Un cuchillo encantado usado en un sacrificio ritual proporciona un dado de bonificación.</p>"
+                },
+                "MVz2RGgHRFmb9opE": {
+                    "name": "Convocar a Byakhee",
+                    "description": "<p>Debe soplarse un silbato durante el cántico. Este hechizo solo es activo en noches en que Aldebarán está sobre el horizonte. Un Byakhee llega volando desde los espacios entre las estrellas.</p>"
+                },
+                "g2GzjiExcjGcnz7H": {
+                    "name": "Convocar a Retoño Oscuro",
+                    "description": "<p>Convoca a un Retoño Oscuro. Debe sacrificarse una bestia de al menos TAM 40. El Retoño Oscuro aparece de entre los árboles como una masa negra palpitante.</p>"
+                },
+                "siG17Xj2ZAaNVFfx": {
+                    "name": "Convocar a Ghatanothoa",
+                    "description": "<p>Convoca al Señor del Volcán. El hechizo supuestamente lo obliga a aparecer aunque se dice que puede actuar contra la voluntad del lanzador si no se dan las condiciones correctas.</p>"
+                },
+                "oq2JO6CMc5gYR7k7": {
+                    "name": "Despedir a Ghatanothoa",
+                    "description": "<p>Permite despedir a Ghatanothoa de su manifestación. Requiere superar una tirada de POD enfrentada con la entidad y el gasto de los puntos de magia correspondientes.</p>"
+                },
+                "NrTj6fuvG08knXs4": {
+                    "name": "Convocar al Hombre Cornudo (Avatar de Nyarlathotep)",
+                    "description": "<p>Convoca al Hombre Cornudo, un avatar de Nyarlathotep, generalmente invocado por covens de brujas que se reúnen en bosques remotos bajo la luna llena.</p>"
+                },
+                "4XRz8ZuJUTzswq4S": {
+                    "name": "Contactar con la Deidad: Dagon",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar salado. Para mejores resultados a medianoche durante la marea alta.</p>"
+                },
+                "TCz8UNqtPzkL1Uci": {
+                    "name": "Crear Barrera de Naach-Tith",
+                    "description": "<p>La barrera proporciona defensa tanto física como mágica. Cada participante en el ritual contribuye con puntos de magia que determinan la potencia y duración de la barrera.</p>"
+                }
+            }
+        },
+        "krI16L20neHRLpWu": {
+            "name": "Cultos sin Nombre (1909)",
+            "description": "<p>Una versión expurgada del defectuoso texto de Bridewell, publicada por Golden Goblin Press, Nueva York. Contiene únicamente descripciones de hechizos, no los rituales completos de las ediciones anteriores. Esta edición puede encontrarse ocasionalmente en librerías de viejo.</p>"
+        },
+        "msfw2NNdRtoyh6LW": {
+            "name": "Necronomicón (inglés)",
+            "description": "<p>Una versión fiel pero expurgada de la traducción griega. Nunca fue impreso; existe únicamente en forma de manuscrito encuadernado. Se conocen tres copias casi completas.</p>",
+            "spells": {
+                "bVeDNjCVxa1UIEpt": {
+                    "name": "Convocar a Nyogtha",
+                    "description": "<p>Invoca el favor de Nyogtha, quien aparece para conceder una gracia al lanzador, si Nyogtha lo considera apropiado según sus criterios inescrutables.</p>"
+                },
+                "yvnqhwXUOWTS59Mm": {
+                    "name": "Convocar a Yog-Sothoth",
+                    "description": "<p>Convoca al Dios Exterior a una torre de piedra especialmente construida. La torre debe estar en pie y haberse usado en rituales previos durante al menos un año.</p>"
+                },
+                "CwUbSXFmrRXehG4l": {
+                    "name": "Despedir a Nyogtha",
+                    "description": "<p>Permite despedir a Nyogtha de su manifestación actual mediante una tirada de POD enfrentada y el gasto de los puntos de magia necesarios.</p>"
+                },
+                "hzUHvwik47w5cHBX": {
+                    "name": "Despedir a Yog-Sothoth",
+                    "description": "<p>Permite despedir a Yog-Sothoth de su manifestación. Todos los hechizos de Despedir requieren superar una tirada de POD enfrentada y gastar puntos de magia.</p>"
+                },
+                "Wdy0iuNn61QKWwuG": {
+                    "name": "Dominar",
+                    "description": "<p>Dobla la voluntad del objetivo a la del lanzador. Para que el hechizo tenga efecto, el lanzador debe ser capaz de hablar tranquilamente con el objetivo antes de lanzarlo.</p>"
+                },
+                "Hn7yGIrCfGi2VVO2": {
+                    "name": "Polvo de Suleimán",
+                    "description": "<p>Crea un polvo gris-verdoso que daña a los seres sobrenaturales provenientes de otros planos de existencia, resultando inofensivo para los humanos pero devastador para entidades del Mito.</p>"
+                },
+                "HuqM5PHeIRsfb0HU": {
+                    "name": "Contactar con la Deidad: Nyarlathotep",
+                    "description": "<p>Puede lanzarse desde cualquier lugar, pues Nyarlathotep es omnipresente. Tiene fama de responder cuando le parece interesante o útil para sus propios fines.</p>"
+                },
+                "9hRR1cpBo4MuGomh": {
+                    "name": "Contactar con el Ghoul",
+                    "description": "<p>El mejor lugar para lanzar este hechizo es en un cementerio o en las catacumbas, donde los Ghouls frecuentan en busca de sus macabros alimentos.</p>"
+                },
+                "NEqInglbBu43yqtU": {
+                    "name": "Signo Primordial",
+                    "description": "<p>Un antiguo símbolo de poder que puede sellar puertas interdimensionales e impedir el paso de criaturas del Mito. Tallado o pintado en superficies, crea una barrera protectora duradera.</p>"
+                },
+                "dhTr45gVHlr0FZwT": {
+                    "name": "Polvo de Ibn-Ghazi",
+                    "description": "<p>Hace visibles las cosas mágicamente invisibles al soplar el polvo sobre o contra la cosa invisible. Especialmente útil para revelar la presencia de entidades que normalmente son imperceptibles.</p>"
+                },
+                "HcptXnjo3MrrQ5uv": {
+                    "name": "Signo de Voorish",
+                    "description": "<p>Un antiguo y poderoso gesto de mano usado por los magos que beneficia el lanzamiento de otros hechizos. Aumenta la potencia y la probabilidad de éxito de los hechizos lanzados inmediatamente después.</p>"
+                },
+                "1xtWUOdV8wUXL2BB": {
+                    "name": "Vincular a Servidor de los Dioses Exteriores",
+                    "description": "<p>Vincula a un Servidor de los Dioses Exteriores. Poseer una flauta encantada otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "37TBl7Tk8oe64w36": {
+                    "name": "Convocar a Servidor de los Dioses Exteriores",
+                    "description": "<p>Un único Servidor llega entre inquietantes ecos de gaitas enloquecidas. Los puntos de magia determinan cuántos asaltos permanece bajo el control del lanzador.</p>"
+                }
+            }
+        },
+        "IoMF6eqwsdTWpnn1": {
+            "name": "Necronomicón (griego)",
+            "description": "<p>Las versiones manuscritas tempranas son desconocidas. Una pequeña tirada en Italia (¿Florencia?) en formato folio fue suprimida por la Iglesia; carecía de ilustraciones, mapas o gráficos. El último ejemplar conocido ardió en Salem en 1692.</p>",
+            "spells": {
+                "vylkprpdnNcbV5RV": {
+                    "name": "Convocar a Azathoth",
+                    "description": "<p>Convocar a este dios es extremadamente peligroso y puede destruir toda vida en la zona. Requiere una hoguera, un silbato y los rituales correctos entonados durante horas.</p>"
+                },
+                "RYotgMGkfbsjLmOS": {
+                    "name": "Convocar a Cthugha",
+                    "description": "<p>Cthugha irrumpe a través de una llama sostenida por el lanzador. Su presencia destruye cualquier no muerto, demonio o criatura del Mito en la zona.</p>"
+                },
+                "wgJOrjkW2XL5QWBZ": {
+                    "name": "Convocar a Hastur",
+                    "description": "<p>Convoca a la deidad a nueve grandes bloques de piedra dispuestos en V. Solo puede lanzarse cuando el Rey Amarillo es visible en el firmamento.</p>"
+                },
+                "bVeDNjCVxa1UIEpt": {
+                    "name": "Convocar a Nyogtha",
+                    "description": "<p>Invoca el favor de Nyogtha, quien aparece para conceder una gracia al lanzador, si Nyogtha lo considera apropiado según sus criterios inescrutables.</p>"
+                },
+                "4UGrZ0h89S3CmaSG": {
+                    "name": "Convocar a Shub-Niggurath",
+                    "description": "<p>Convoca al Dios Exterior a un altar de piedra consagrado, que debe estar situado en oscuridad total al aire libre. El ritual requiere sacrificios y plegarias específicas.</p>"
+                },
+                "yvnqhwXUOWTS59Mm": {
+                    "name": "Convocar a Yog-Sothoth",
+                    "description": "<p>Convoca al Dios Exterior a una torre de piedra especialmente construida. La torre debe estar en pie y haberse usado en rituales previos durante al menos un año.</p>"
+                },
+                "WM5m9knmrRBrXXp4": {
+                    "name": "Despedir a Azathoth",
+                    "description": "<p>Una deidad que no quiere abandonar la Tierra puede ser despedida. Todo hechizo de Despedir requiere que el lanzador gaste puntos de magia y supere una tirada de POD enfrentada.</p>"
+                },
+                "XLfZ42TPc7uUiz47": {
+                    "name": "Despedir a Cthugha",
+                    "description": "<p>Permite despedir a Cthugha de su manifestación actual. Requiere superar una tirada de POD enfrentada y gastar los puntos de magia necesarios.</p>"
+                },
+                "HiWwd77lUBHUzjX9": {
+                    "name": "Despedir a Hastur",
+                    "description": "<p>Permite despedir a Hastur cuando no desea marcharse. Se requiere superar una tirada de POD enfrentada y el gasto adecuado de puntos de magia.</p>"
+                },
+                "CwUbSXFmrRXehG4l": {
+                    "name": "Despedir a Nyogtha",
+                    "description": "<p>Permite despedir a Nyogtha de su manifestación actual mediante una tirada de POD enfrentada y el gasto de los puntos de magia necesarios.</p>"
+                },
+                "1M8tePfJm4xrFD1W": {
+                    "name": "Despedir a Shub-Niggurath",
+                    "description": "<p>Permite despedir a Shub-Niggurath cuando no desea marcharse. Requiere superar una tirada de POD enfrentada y gastar los puntos de magia adecuados.</p>"
+                },
+                "hzUHvwik47w5cHBX": {
+                    "name": "Despedir a Yog-Sothoth",
+                    "description": "<p>Permite despedir a Yog-Sothoth de su manifestación. Todos los hechizos de Despedir requieren superar una tirada de POD enfrentada y gastar puntos de magia.</p>"
+                },
+                "Wdy0iuNn61QKWwuG": {
+                    "name": "Dominar",
+                    "description": "<p>Dobla la voluntad del objetivo a la del lanzador. Para que el hechizo tenga efecto, el lanzador debe ser capaz de hablar tranquilamente con el objetivo antes de lanzarlo.</p>"
+                },
+                "OBrqOTQgxqT8GMnL": {
+                    "name": "La Maldición del Terror de Azathoth",
+                    "description": "<p>El hechicero canaliza las energías del Dios Exterior para drenar directamente POD de una víctima. Mediante uso repetido puede drenar permanentemente la fuerza de voluntad del objetivo.</p>"
+                },
+                "Hn7yGIrCfGi2VVO2": {
+                    "name": "Polvo de Suleimán",
+                    "description": "<p>Crea un polvo gris-verdoso que daña a los seres sobrenaturales provenientes de otros planos de existencia, resultando inofensivo para los humanos pero devastador para entidades del Mito.</p>"
+                },
+                "tZbg6PqDxZHPrErp": {
+                    "name": "Marchitamiento",
+                    "description": "<p>Un poderoso hechizo ofensivo que causa daño físico a un objetivo. El lanzador invierte tantos puntos de magia como desee; cada punto causa un daño proporcional al objetivo.</p>"
+                },
+                "HuqM5PHeIRsfb0HU": {
+                    "name": "Contactar con la Deidad: Nyarlathotep",
+                    "description": "<p>Puede lanzarse desde cualquier lugar, pues Nyarlathotep es omnipresente. Tiene fama de responder cuando le parece interesante o útil para sus propios fines.</p>"
+                },
+                "9hRR1cpBo4MuGomh": {
+                    "name": "Contactar con el Ghoul",
+                    "description": "<p>El mejor lugar para lanzar este hechizo es en un cementerio o en las catacumbas, donde los Ghouls frecuentan en busca de sus macabros alimentos.</p>"
+                },
+                "TCYQ2CIhvp1cmqDH": {
+                    "name": "Contactar con el Morador de las Arenas",
+                    "description": "<p>Debe lanzarse en un desierto adecuado como el Sahara o el suroeste de Estados Unidos. Los Moradores de las Arenas responden en condiciones específicas.</p>"
+                },
+                "NEqInglbBu43yqtU": {
+                    "name": "Signo Primordial",
+                    "description": "<p>Un antiguo símbolo de poder que puede sellar puertas interdimensionales e impedir el paso de criaturas del Mito. Tallado o pintado en superficies, crea una barrera protectora duradera.</p>"
+                },
+                "dhTr45gVHlr0FZwT": {
+                    "name": "Polvo de Ibn-Ghazi",
+                    "description": "<p>Hace visibles las cosas mágicamente invisibles al soplar el polvo sobre o contra la cosa invisible. Especialmente útil para revelar la presencia de entidades que normalmente son imperceptibles.</p>"
+                },
+                "A5jpIOH2izKrGf3d": {
+                    "name": "Resurrección",
+                    "description": "<p>Reduce un cadáver a sus sales esenciales —un polvo gris-azulado— o invierte el proceso para reconstituir el cuerpo. Puede usarse para preservar y revivir a los muertos bajo ciertas condiciones.</p>"
+                },
+                "HcptXnjo3MrrQ5uv": {
+                    "name": "Signo de Voorish",
+                    "description": "<p>Un antiguo y poderoso gesto de mano usado por los magos que beneficia el lanzamiento de otros hechizos. Aumenta la potencia y la probabilidad de éxito de los hechizos lanzados inmediatamente después.</p>"
+                },
+                "7y4QfL6JZXsNEEbJ": {
+                    "name": "Vincular a Byakhee",
+                    "description": "<p>Vincula a un Byakhee previamente convocado, obligándole a servir al lanzador. Un silbato encantado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "LFMkHi0g1QjmiFIW": {
+                    "name": "Vincular a Vampiro de Fuego",
+                    "description": "<p>Vincula a un Vampiro de Fuego convocado. Si el lanzador está dentro de una hoguera al lanzar el hechizo, obtiene un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "1xtWUOdV8wUXL2BB": {
+                    "name": "Vincular a Servidor de los Dioses Exteriores",
+                    "description": "<p>Vincula a un Servidor de los Dioses Exteriores. Poseer una flauta encantada otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "MVz2RGgHRFmb9opE": {
+                    "name": "Convocar a Byakhee",
+                    "description": "<p>Debe soplarse un silbato durante el cántico. Este hechizo solo es activo en noches en que Aldebarán está sobre el horizonte. Un Byakhee llega volando desde los espacios entre las estrellas.</p>"
+                },
+                "kHxIDkE3wpvaQ4Vi": {
+                    "name": "Convocar a Vampiro de Fuego",
+                    "description": "<p>Provoca que un vampiro de fuego descienda del cielo como una estrella errante. Se requiere una hoguera activa; el vampiro desciende hacia las llamas de forma espectacular.</p>"
+                },
+                "37TBl7Tk8oe64w36": {
+                    "name": "Convocar a Servidor de los Dioses Exteriores",
+                    "description": "<p>Un único Servidor llega entre inquietantes ecos de gaitas enloquecidas. Los puntos de magia determinan cuántos asaltos permanece bajo el control del lanzador.</p>"
+                }
+            }
+        },
+        "ANljpTx797BkDmTB": {
+            "name": "Necronomicón (latín)",
+            "description": "<p>Circuló primero en forma manuscrita y luego fue impreso en Alemania (finales del siglo XV) como folio en letra gótica. Una segunda edición casi idéntica se publicó en España a principios del siglo XVII. Se sabe que existe un ejemplar de la primera edición y cuatro de la segunda.</p>",
+            "spells": {
+                "vylkprpdnNcbV5RV": {
+                    "name": "Convocar a Azathoth",
+                    "description": "<p>Convocar a este dios es extremadamente peligroso y puede destruir toda vida en la zona. Requiere una hoguera, un silbato y los rituales correctos entonados durante horas.</p>"
+                },
+                "RYotgMGkfbsjLmOS": {
+                    "name": "Convocar a Cthugha",
+                    "description": "<p>Cthugha irrumpe a través de una llama sostenida por el lanzador. Su presencia destruye cualquier no muerto, demonio o criatura del Mito en la zona.</p>"
+                },
+                "wgJOrjkW2XL5QWBZ": {
+                    "name": "Convocar a Hastur",
+                    "description": "<p>Convoca a la deidad a nueve grandes bloques de piedra dispuestos en V. Solo puede lanzarse cuando el Rey Amarillo es visible en el firmamento.</p>"
+                },
+                "bVeDNjCVxa1UIEpt": {
+                    "name": "Convocar a Nyogtha",
+                    "description": "<p>Invoca el favor de Nyogtha, quien aparece para conceder una gracia al lanzador, si Nyogtha lo considera apropiado según sus criterios inescrutables.</p>"
+                },
+                "4UGrZ0h89S3CmaSG": {
+                    "name": "Convocar a Shub-Niggurath",
+                    "description": "<p>Convoca al Dios Exterior a un altar de piedra consagrado, que debe estar situado en oscuridad total al aire libre. El ritual requiere sacrificios y plegarias específicas.</p>"
+                },
+                "yvnqhwXUOWTS59Mm": {
+                    "name": "Convocar a Yog-Sothoth",
+                    "description": "<p>Convoca al Dios Exterior a una torre de piedra especialmente construida. La torre debe estar en pie y haberse usado en rituales previos durante al menos un año.</p>"
+                },
+                "WM5m9knmrRBrXXp4": {
+                    "name": "Despedir a Azathoth",
+                    "description": "<p>Una deidad que no quiere abandonar la Tierra puede ser despedida. Todo hechizo de Despedir requiere que el lanzador gaste puntos de magia y supere una tirada de POD enfrentada.</p>"
+                },
+                "XLfZ42TPc7uUiz47": {
+                    "name": "Despedir a Cthugha",
+                    "description": "<p>Permite despedir a Cthugha de su manifestación actual. Requiere superar una tirada de POD enfrentada y gastar los puntos de magia necesarios.</p>"
+                },
+                "HiWwd77lUBHUzjX9": {
+                    "name": "Despedir a Hastur",
+                    "description": "<p>Permite despedir a Hastur cuando no desea marcharse. Se requiere superar una tirada de POD enfrentada y el gasto adecuado de puntos de magia.</p>"
+                },
+                "CwUbSXFmrRXehG4l": {
+                    "name": "Despedir a Nyogtha",
+                    "description": "<p>Permite despedir a Nyogtha de su manifestación actual mediante una tirada de POD enfrentada y el gasto de los puntos de magia necesarios.</p>"
+                },
+                "1M8tePfJm4xrFD1W": {
+                    "name": "Despedir a Shub-Niggurath",
+                    "description": "<p>Permite despedir a Shub-Niggurath cuando no desea marcharse. Requiere superar una tirada de POD enfrentada y gastar los puntos de magia adecuados.</p>"
+                },
+                "hzUHvwik47w5cHBX": {
+                    "name": "Despedir a Yog-Sothoth",
+                    "description": "<p>Permite despedir a Yog-Sothoth de su manifestación. Todos los hechizos de Despedir requieren superar una tirada de POD enfrentada y gastar puntos de magia.</p>"
+                },
+                "Wdy0iuNn61QKWwuG": {
+                    "name": "Dominar",
+                    "description": "<p>Dobla la voluntad del objetivo a la del lanzador. Para que el hechizo tenga efecto, el lanzador debe ser capaz de hablar tranquilamente con el objetivo antes de lanzarlo.</p>"
+                },
+                "OBrqOTQgxqT8GMnL": {
+                    "name": "La Maldición del Terror de Azathoth",
+                    "description": "<p>El hechicero canaliza las energías del Dios Exterior para drenar directamente POD de una víctima. Mediante uso repetido puede drenar permanentemente la fuerza de voluntad del objetivo.</p>"
+                },
+                "Hn7yGIrCfGi2VVO2": {
+                    "name": "Polvo de Suleimán",
+                    "description": "<p>Crea un polvo gris-verdoso que daña a los seres sobrenaturales provenientes de otros planos de existencia, resultando inofensivo para los humanos pero devastador para entidades del Mito.</p>"
+                },
+                "tZbg6PqDxZHPrErp": {
+                    "name": "Marchitamiento",
+                    "description": "<p>Un poderoso hechizo ofensivo que causa daño físico a un objetivo. El lanzador invierte tantos puntos de magia como desee; cada punto causa un daño proporcional al objetivo.</p>"
+                },
+                "HuqM5PHeIRsfb0HU": {
+                    "name": "Contactar con la Deidad: Nyarlathotep",
+                    "description": "<p>Puede lanzarse desde cualquier lugar, pues Nyarlathotep es omnipresente. Tiene fama de responder cuando le parece interesante o útil para sus propios fines.</p>"
+                },
+                "9hRR1cpBo4MuGomh": {
+                    "name": "Contactar con el Ghoul",
+                    "description": "<p>El mejor lugar para lanzar este hechizo es en un cementerio o en las catacumbas, donde los Ghouls frecuentan en busca de sus macabros alimentos.</p>"
+                },
+                "TCYQ2CIhvp1cmqDH": {
+                    "name": "Contactar con el Morador de las Arenas",
+                    "description": "<p>Debe lanzarse en un desierto adecuado como el Sahara o el suroeste de Estados Unidos. Los Moradores de las Arenas responden en condiciones específicas.</p>"
+                },
+                "NEqInglbBu43yqtU": {
+                    "name": "Signo Primordial",
+                    "description": "<p>Un antiguo símbolo de poder que puede sellar puertas interdimensionales e impedir el paso de criaturas del Mito. Tallado o pintado en superficies, crea una barrera protectora duradera.</p>"
+                },
+                "dhTr45gVHlr0FZwT": {
+                    "name": "Polvo de Ibn-Ghazi",
+                    "description": "<p>Hace visibles las cosas mágicamente invisibles al soplar el polvo sobre o contra la cosa invisible. Especialmente útil para revelar la presencia de entidades que normalmente son imperceptibles.</p>"
+                },
+                "A5jpIOH2izKrGf3d": {
+                    "name": "Resurrección",
+                    "description": "<p>Reduce un cadáver a sus sales esenciales —un polvo gris-azulado— o invierte el proceso para reconstituir el cuerpo. Puede usarse para preservar y revivir a los muertos bajo ciertas condiciones.</p>"
+                },
+                "HcptXnjo3MrrQ5uv": {
+                    "name": "Signo de Voorish",
+                    "description": "<p>Un antiguo y poderoso gesto de mano usado por los magos que beneficia el lanzamiento de otros hechizos. Aumenta la potencia y la probabilidad de éxito de los hechizos lanzados inmediatamente después.</p>"
+                },
+                "7y4QfL6JZXsNEEbJ": {
+                    "name": "Vincular a Byakhee",
+                    "description": "<p>Vincula a un Byakhee previamente convocado, obligándole a servir al lanzador. Un silbato encantado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "LFMkHi0g1QjmiFIW": {
+                    "name": "Vincular a Vampiro de Fuego",
+                    "description": "<p>Vincula a un Vampiro de Fuego convocado. Si el lanzador está dentro de una hoguera al lanzar el hechizo, obtiene un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "1xtWUOdV8wUXL2BB": {
+                    "name": "Vincular a Servidor de los Dioses Exteriores",
+                    "description": "<p>Vincula a un Servidor de los Dioses Exteriores. Poseer una flauta encantada otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "MVz2RGgHRFmb9opE": {
+                    "name": "Convocar a Byakhee",
+                    "description": "<p>Debe soplarse un silbato durante el cántico. Este hechizo solo es activo en noches en que Aldebarán está sobre el horizonte. Un Byakhee llega volando desde los espacios entre las estrellas.</p>"
+                },
+                "kHxIDkE3wpvaQ4Vi": {
+                    "name": "Convocar a Vampiro de Fuego",
+                    "description": "<p>Provoca que un vampiro de fuego descienda del cielo como una estrella errante. Se requiere una hoguera activa; el vampiro desciende hacia las llamas de forma espectacular.</p>"
+                },
+                "37TBl7Tk8oe64w36": {
+                    "name": "Convocar a Servidor de los Dioses Exteriores",
+                    "description": "<p>Un único Servidor llega entre inquietantes ecos de gaitas enloquecidas. Los puntos de magia determinan cuántos asaltos permanece bajo el control del lanzador.</p>"
+                }
+            }
+        },
+        "JZpcUGCDAtICSLP3": {
+            "name": "El pueblo del monolito",
+            "description": "<p>Un volumen de poemas de 4” × 6,75”, encuadernado en tela roja oscura por Erebus Press, Monmouth, Illinois, en una edición de 1.200 ejemplares. El poema que da título al libro está reconocido como la obra maestra de Geoffrey.</p>"
+        },
+        "tCgTmHPwPMWahrOO": {
+            "description": "<p>Cinco versiones manuscritas encuadernadas (copias parciales de una obra mayor, hoy perdida) de este libro están catalogadas en Europa y América. El volumen precursor aparente, los <em>Pnakotica</em>, fue escrito en griego clásico, y ese libro podría rastrear sus orígenes hasta los equinodermos prehumanos que sembraron la vida en la Tierra.</p>",
+            "spells": {
+                "g5ghTBIkcWXFFFAf": {
+                    "name": "Contactar con Cosa Ancestral",
+                    "description": "<p>Un cántico específico contacta con las Cosas Ancestrales. Los lugares más probables de éxito son las regiones antárticas o ruinas de sus antiguas ciudades.</p>"
+                }
+            }
+        },
+        "PZcx7drdSSz3Y7RH": {
+            "name": "Escrituras de Ponape (manuscrito)",
+            "description": "<p>Publicado póstumamente hacia 1795, en Boston, en formato en dieciseisavo, 4” × 6,75”, pero inferior en precisión y exhaustividad al manuscrito de Hoag, del que supuestamente aún existen copias. Detalla el culto de isleños del Pacífico Sur que veneran y se mezclan con los profundos.</p>",
+            "spells": {
+                "wx51f1k17BdfOWge": {
+                    "name": "Contactar con Hombre Marino",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar de agua salada. Para mejores resultados, debe realizarse a medianoche durante la marea alta.</p>"
+                },
+                "4XRz8ZuJUTzswq4S": {
+                    "name": "Contactar con la Deidad: Dagon",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar salado. Para mejores resultados a medianoche durante la marea alta.</p>"
+                },
+                "ohYvjiUbWZqXCvBo": {
+                    "name": "Contactar con la Deidad: Hydra",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar salado. Para mejores resultados a medianoche durante la marea alta, igual que el contacto con Dagon.</p>"
+                }
+            }
+        },
+        "MIMNdaKSeKuGGIef": {
+            "name": "Escrituras de Ponape (impreso)",
+            "description": "<p>Publicado póstumamente hacia 1795, en Boston, en formato en dieciseisavo, 4” × 6,75”, pero inferior en precisión y exhaustividad al manuscrito de Hoag, del que supuestamente aún existen copias. Detalla el culto de isleños del Pacífico Sur que veneran y se mezclan con los profundos.</p>"
+        },
+        "sYNT9fzocqTeS2VA": {
+            "name": "Texto de R’lyeh",
+            "description": "<p>Supuestamente las tablillas de arcilla originales han sido destruidas, pero se dice que existen copias en pergamino y traducciones recientes al inglés y al alemán. El texto trata aparentemente de Dagon, Hydra, la progenie estelar, Zoth-Ommog, Ghatanothoa y Cthulhu, y narra el hundimiento de Mu y R’lyeh.</p>",
+            "spells": {
+                "1WlRRTc7d4vTBnjh": {
+                    "name": "Convocar a Cyaegha",
+                    "description": "<p>Despierta a Cyaegha de su largo sueño. La deidad exige un sacrificio y puede decidir actuar en contra del lanzador si no está satisfecha con la ofrenda.</p>"
+                },
+                "O5lJR6hqS6Yx88M1": {
+                    "name": "Contactar con la Deidad: Cthulhu",
+                    "description": "<p>Puede realizarse en cualquier lugar. Normalmente se usa una representación del Gran Antiguo. Si tiene éxito, el lanzador entra en comunión telepática con la mente de Cthulhu.</p>"
+                },
+                "2Fa6zcU3H7vNhyDO": {
+                    "name": "Ola del Olvido",
+                    "description": "<p>Un poderoso hechizo que hace que una enorme ola de energía choque en el lugar que el lanzador designe. Todo lo que no supere la tirada correspondiente es barrido por la onda.</p>"
+                },
+                "4XRz8ZuJUTzswq4S": {
+                    "name": "Contactar con la Deidad: Dagon",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar salado. Para mejores resultados a medianoche durante la marea alta.</p>"
+                },
+                "ohYvjiUbWZqXCvBo": {
+                    "name": "Contactar con la Deidad: Hydra",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar salado. Para mejores resultados a medianoche durante la marea alta, igual que el contacto con Dagon.</p>"
+                },
+                "wx51f1k17BdfOWge": {
+                    "name": "Contactar con Hombre Marino",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar de agua salada. Para mejores resultados, debe realizarse a medianoche durante la marea alta.</p>"
+                }
+            }
+        },
+        "zU8LSK6znRjB281B": {
+            "name": "Revelaciones de Gla’aki",
+            "description": "<p>Nueve volúmenes en folio fueron publicados por suscripción, el último en 1865. Desde entonces, se dice que se han compuesto tres volúmenes más, distribuidos de forma privada. Los nueve volúmenes originales en folio se conservan en numerosas bibliotecas importantes. Cada volumen es obra de un cultista diferente y aborda un aspecto distinto de Gla’aki, las entidades asociadas y sus cultos. Esta versión del texto parece haber sido expurgada, pero gran parte de la información ha sobrevivido.</p>",
+            "spells": {
+                "vylkprpdnNcbV5RV": {
+                    "name": "Convocar a Azathoth",
+                    "description": "<p>Convocar a este dios es extremadamente peligroso y puede destruir toda vida en la zona. Requiere una hoguera, un silbato y los rituales correctos entonados durante horas.</p>"
+                },
+                "4UGrZ0h89S3CmaSG": {
+                    "name": "Convocar a Shub-Niggurath",
+                    "description": "<p>Convoca al Dios Exterior a un altar de piedra consagrado, que debe estar situado en oscuridad total al aire libre. El ritual requiere sacrificios y plegarias específicas.</p>"
+                },
+                "WM5m9knmrRBrXXp4": {
+                    "name": "Despedir a Azathoth",
+                    "description": "<p>Una deidad que no quiere abandonar la Tierra puede ser despedida. Todo hechizo de Despedir requiere que el lanzador gaste puntos de magia y supere una tirada de POD enfrentada.</p>"
+                },
+                "1M8tePfJm4xrFD1W": {
+                    "name": "Despedir a Shub-Niggurath",
+                    "description": "<p>Permite despedir a Shub-Niggurath cuando no desea marcharse. Requiere superar una tirada de POD enfrentada y gastar los puntos de magia adecuados.</p>"
+                },
+                "VKnYTAu2idkYiJ28": {
+                    "name": "Contactar con la Deidad: Eihort",
+                    "description": "<p>Similar a otros hechizos de Contactar con la Deidad pero el lanzador sacrifica 1 punto de magia en lugar de los habituales y el ritual puede realizarse en cualquier lugar subterráneo.</p>"
+                },
+                "fepSe7ddWLuM99zt": {
+                    "name": "Podredumbre Verde",
+                    "description": "<p>Una maldición que convierte a un individuo en un montón verde de moho. Debe dedicarse un día al ritual, que requiere una tirada de POD enfrentada para tener éxito.</p>"
+                },
+                "zuq9HJ5rnmSjD2eU": {
+                    "name": "Contactar con la Deidad: Glaaki",
+                    "description": "<p>Debe lanzarse en áreas de influencia de Glaaki, generalmente cerca del agua y próximas a ciertos asentamientos abandonados de la campiña inglesa.</p>"
+                },
+                "CuC1JlKpwSLqa6xo": {
+                    "name": "Convocar a Daoloth"
+                },
+                "BVG22tgO1C4HifDK": {
+                    "name": "Disipar a Daoloth"
+                }
+            }
+        },
+        "l8Vuy6YjoDzwjPu1": {
+            "name": "Los Siete Libros Crípticos de Hsan",
+            "description": "<p>Siete pergaminos, cada uno sobre un tema diferente. Se dice que existe una traducción al inglés titulada <em>Seven Cryptical Books of Earth</em>. Los libros tratan elementos del Mythos de especial importancia o interés para quienes habitan el Reino del Centro.</p>",
+            "spells": {
+                "qPNKoESBYcAk7AEG": {
+                    "name": "Contactar con el Ctnoniano",
+                    "description": "<p>Debe lanzarse en una ubicación con terremotos recientes o puntos calientes conocidos. Un Ctnoniano puede responder al conjuro si se dan las condiciones adecuadas.</p>"
+                },
+                "HuqM5PHeIRsfb0HU": {
+                    "name": "Contactar con la Deidad: Nyarlathotep",
+                    "description": "<p>Puede lanzarse desde cualquier lugar, pues Nyarlathotep es omnipresente. Tiene fama de responder cuando le parece interesante o útil para sus propios fines.</p>"
+                },
+                "9hRR1cpBo4MuGomh": {
+                    "name": "Contactar con el Ghoul",
+                    "description": "<p>El mejor lugar para lanzar este hechizo es en un cementerio o en las catacumbas, donde los Ghouls frecuentan en busca de sus macabros alimentos.</p>"
+                },
+                "ymZy6Qo6KuzWRYZ3": {
+                    "name": "Contactar con el Sabueso de Tindalos",
+                    "description": "<p>Se requiere un espacio con un ángulo no mayor de 120 grados. El lanzador entra en un estado de trance usando hashish para alcanzar ángulos del tiempo donde moran los Sabuesos.</p>"
+                },
+                "A5jpIOH2izKrGf3d": {
+                    "name": "Resurrección",
+                    "description": "<p>Reduce un cadáver a sus sales esenciales —un polvo gris-azulado— o invierte el proceso para reconstituir el cuerpo. Puede usarse para preservar y revivir a los muertos bajo ciertas condiciones.</p>"
+                },
+                "7y4QfL6JZXsNEEbJ": {
+                    "name": "Vincular a Byakhee",
+                    "description": "<p>Vincula a un Byakhee previamente convocado, obligándole a servir al lanzador. Un silbato encantado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "MVz2RGgHRFmb9opE": {
+                    "name": "Convocar a Byakhee",
+                    "description": "<p>Debe soplarse un silbato durante el cántico. Este hechizo solo es activo en noches en que Aldebarán está sobre el horizonte. Un Byakhee llega volando desde los espacios entre las estrellas.</p>"
+                },
+                "BAooLezXR42KpVqu": {
+                    "name": "Portal a Kadath"
+                }
+            }
+        },
+        "ZUV3uDMAoKIAvAEn": {
+            "name": "Manuscrito de Sussex",
+            "description": "<p>Una traducción confusa e incompleta del Necronomicón latino, impresa en Sussex, Inglaterra, en una edición en octavo. Se lo conoce oficialmente como el <em>Cultus Maleficarum</em>.</p>",
+            "spells": {
+                "vylkprpdnNcbV5RV": {
+                    "name": "Convocar a Azathoth",
+                    "description": "<p>Convocar a este dios es extremadamente peligroso y puede destruir toda vida en la zona. Requiere una hoguera, un silbato y los rituales correctos entonados durante horas.</p>"
+                },
+                "RYotgMGkfbsjLmOS": {
+                    "name": "Convocar a Cthugha",
+                    "description": "<p>Cthugha irrumpe a través de una llama sostenida por el lanzador. Su presencia destruye cualquier no muerto, demonio o criatura del Mito en la zona.</p>"
+                },
+                "wgJOrjkW2XL5QWBZ": {
+                    "name": "Convocar a Hastur",
+                    "description": "<p>Convoca a la deidad a nueve grandes bloques de piedra dispuestos en V. Solo puede lanzarse cuando el Rey Amarillo es visible en el firmamento.</p>"
+                },
+                "bVeDNjCVxa1UIEpt": {
+                    "name": "Convocar a Nyogtha",
+                    "description": "<p>Invoca el favor de Nyogtha, quien aparece para conceder una gracia al lanzador, si Nyogtha lo considera apropiado según sus criterios inescrutables.</p>"
+                },
+                "4UGrZ0h89S3CmaSG": {
+                    "name": "Convocar a Shub-Niggurath",
+                    "description": "<p>Convoca al Dios Exterior a un altar de piedra consagrado, que debe estar situado en oscuridad total al aire libre. El ritual requiere sacrificios y plegarias específicas.</p>"
+                },
+                "yvnqhwXUOWTS59Mm": {
+                    "name": "Convocar a Yog-Sothoth",
+                    "description": "<p>Convoca al Dios Exterior a una torre de piedra especialmente construida. La torre debe estar en pie y haberse usado en rituales previos durante al menos un año.</p>"
+                },
+                "WM5m9knmrRBrXXp4": {
+                    "name": "Despedir a Azathoth",
+                    "description": "<p>Una deidad que no quiere abandonar la Tierra puede ser despedida. Todo hechizo de Despedir requiere que el lanzador gaste puntos de magia y supere una tirada de POD enfrentada.</p>"
+                },
+                "XLfZ42TPc7uUiz47": {
+                    "name": "Despedir a Cthugha",
+                    "description": "<p>Permite despedir a Cthugha de su manifestación actual. Requiere superar una tirada de POD enfrentada y gastar los puntos de magia necesarios.</p>"
+                },
+                "HiWwd77lUBHUzjX9": {
+                    "name": "Despedir a Hastur",
+                    "description": "<p>Permite despedir a Hastur cuando no desea marcharse. Se requiere superar una tirada de POD enfrentada y el gasto adecuado de puntos de magia.</p>"
+                },
+                "CwUbSXFmrRXehG4l": {
+                    "name": "Despedir a Nyogtha",
+                    "description": "<p>Permite despedir a Nyogtha de su manifestación actual mediante una tirada de POD enfrentada y el gasto de los puntos de magia necesarios.</p>"
+                },
+                "1M8tePfJm4xrFD1W": {
+                    "name": "Despedir a Shub-Niggurath",
+                    "description": "<p>Permite despedir a Shub-Niggurath cuando no desea marcharse. Requiere superar una tirada de POD enfrentada y gastar los puntos de magia adecuados.</p>"
+                },
+                "hzUHvwik47w5cHBX": {
+                    "name": "Despedir a Yog-Sothoth",
+                    "description": "<p>Permite despedir a Yog-Sothoth de su manifestación. Todos los hechizos de Despedir requieren superar una tirada de POD enfrentada y gastar puntos de magia.</p>"
+                },
+                "Wdy0iuNn61QKWwuG": {
+                    "name": "Dominar",
+                    "description": "<p>Dobla la voluntad del objetivo a la del lanzador. Para que el hechizo tenga efecto, el lanzador debe ser capaz de hablar tranquilamente con el objetivo antes de lanzarlo.</p>"
+                },
+                "OBrqOTQgxqT8GMnL": {
+                    "name": "La Maldición del Terror de Azathoth",
+                    "description": "<p>El hechicero canaliza las energías del Dios Exterior para drenar directamente POD de una víctima. Mediante uso repetido puede drenar permanentemente la fuerza de voluntad del objetivo.</p>"
+                },
+                "Hn7yGIrCfGi2VVO2": {
+                    "name": "Polvo de Suleimán",
+                    "description": "<p>Crea un polvo gris-verdoso que daña a los seres sobrenaturales provenientes de otros planos de existencia, resultando inofensivo para los humanos pero devastador para entidades del Mito.</p>"
+                },
+                "tZbg6PqDxZHPrErp": {
+                    "name": "Marchitamiento",
+                    "description": "<p>Un poderoso hechizo ofensivo que causa daño físico a un objetivo. El lanzador invierte tantos puntos de magia como desee; cada punto causa un daño proporcional al objetivo.</p>"
+                },
+                "HuqM5PHeIRsfb0HU": {
+                    "name": "Contactar con la Deidad: Nyarlathotep",
+                    "description": "<p>Puede lanzarse desde cualquier lugar, pues Nyarlathotep es omnipresente. Tiene fama de responder cuando le parece interesante o útil para sus propios fines.</p>"
+                },
+                "9hRR1cpBo4MuGomh": {
+                    "name": "Contactar con el Ghoul",
+                    "description": "<p>El mejor lugar para lanzar este hechizo es en un cementerio o en las catacumbas, donde los Ghouls frecuentan en busca de sus macabros alimentos.</p>"
+                },
+                "TCYQ2CIhvp1cmqDH": {
+                    "name": "Contactar con el Morador de las Arenas",
+                    "description": "<p>Debe lanzarse en un desierto adecuado como el Sahara o el suroeste de Estados Unidos. Los Moradores de las Arenas responden en condiciones específicas.</p>"
+                },
+                "NEqInglbBu43yqtU": {
+                    "name": "Signo Primordial",
+                    "description": "<p>Un antiguo símbolo de poder que puede sellar puertas interdimensionales e impedir el paso de criaturas del Mito. Tallado o pintado en superficies, crea una barrera protectora duradera.</p>"
+                },
+                "dhTr45gVHlr0FZwT": {
+                    "name": "Polvo de Ibn-Ghazi",
+                    "description": "<p>Hace visibles las cosas mágicamente invisibles al soplar el polvo sobre o contra la cosa invisible. Especialmente útil para revelar la presencia de entidades que normalmente son imperceptibles.</p>"
+                },
+                "A5jpIOH2izKrGf3d": {
+                    "name": "Resurrección",
+                    "description": "<p>Reduce un cadáver a sus sales esenciales —un polvo gris-azulado— o invierte el proceso para reconstituir el cuerpo. Puede usarse para preservar y revivir a los muertos bajo ciertas condiciones.</p>"
+                },
+                "HcptXnjo3MrrQ5uv": {
+                    "name": "Signo de Voorish",
+                    "description": "<p>Un antiguo y poderoso gesto de mano usado por los magos que beneficia el lanzamiento de otros hechizos. Aumenta la potencia y la probabilidad de éxito de los hechizos lanzados inmediatamente después.</p>"
+                },
+                "7y4QfL6JZXsNEEbJ": {
+                    "name": "Vincular a Byakhee",
+                    "description": "<p>Vincula a un Byakhee previamente convocado, obligándole a servir al lanzador. Un silbato encantado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "LFMkHi0g1QjmiFIW": {
+                    "name": "Vincular a Vampiro de Fuego",
+                    "description": "<p>Vincula a un Vampiro de Fuego convocado. Si el lanzador está dentro de una hoguera al lanzar el hechizo, obtiene un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "1xtWUOdV8wUXL2BB": {
+                    "name": "Vincular a Servidor de los Dioses Exteriores",
+                    "description": "<p>Vincula a un Servidor de los Dioses Exteriores. Poseer una flauta encantada otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "MVz2RGgHRFmb9opE": {
+                    "name": "Convocar a Byakhee",
+                    "description": "<p>Debe soplarse un silbato durante el cántico. Este hechizo solo es activo en noches en que Aldebarán está sobre el horizonte. Un Byakhee llega volando desde los espacios entre las estrellas.</p>"
+                },
+                "kHxIDkE3wpvaQ4Vi": {
+                    "name": "Convocar a Vampiro de Fuego",
+                    "description": "<p>Provoca que un vampiro de fuego descienda del cielo como una estrella errante. Se requiere una hoguera activa; el vampiro desciende hacia las llamas de forma espectacular.</p>"
+                },
+                "37TBl7Tk8oe64w36": {
+                    "name": "Convocar a Servidor de los Dioses Exteriores",
+                    "description": "<p>Un único Servidor llega entre inquietantes ecos de gaitas enloquecidas. Los puntos de magia determinan cuántos asaltos permanece bajo el control del lanzador.</p>"
+                }
+            }
+        },
+        "Rm93ex82wIxNZBY5": {
+            "name": "Prodigios Taumatúrgicos en el Canán de Nueva Inglaterra",
+            "description": "<p>Publicado en dos ediciones, la segunda en Boston en 1801. Primitivo octavo americano en imitación de letra gótica. El interior de ambas ediciones es el mismo, salvo cambios en el impresor, el lugar de impresión y la fecha de la edición. Se encuentra habitualmente en las principales bibliotecas y en las bibliotecas de sociedades históricas de Nueva Inglaterra. Describe las blasfemias de brujas, hechiceros, chamanes y otros malhechores de la época colonial. Detalla los sucesos ocurridos en los bosques de Billington y sus alrededores.</p>"
+        },
+        "VufbA2yEUHkgwmfn": {
+            "name": "Prodigios Taumatúrgicos en el Canán de Nueva Inglaterra (copia personal de W. Phillips)",
+            "description": "<p>Publicado en dos ediciones, la segunda en Boston en 1801. Primitivo octavo americano en imitación de letra gótica. Describe las blasfemias de brujas, hechiceros, chamanes y otros malhechores de la época colonial. Las anotaciones en el ejemplar personal del Rev. Phillips revelan rituales adicionales y conexiones con entidades del Mythos.</p>",
+            "spells": {
+                "HuqM5PHeIRsfb0HU": {
+                    "name": "Contactar con la Deidad: Nyarlathotep",
+                    "description": "<p>Puede lanzarse desde cualquier lugar, pues Nyarlathotep es omnipresente. Tiene fama de responder cuando le parece interesante o útil para sus propios fines.</p>"
+                },
+                "MAcFg3rbuKpeMQGe": {
+                    "name": "Contactar con la Deidad: Tsathoggua",
+                    "description": "<p>Normalmente se realiza bajo tierra, idealmente en una caverna o gruta, o en un templo excavado en roca viva dedicado a Tsathoggua.</p>"
+                },
+                "NEqInglbBu43yqtU": {
+                    "name": "Signo Primordial",
+                    "description": "<p>Un antiguo símbolo de poder que puede sellar puertas interdimensionales e impedir el paso de criaturas del Mito. Tallado o pintado en superficies, crea una barrera protectora duradera.</p>"
+                },
+                "TyYWi2EvhAvupoXN": {
+                    "name": "Contactar con la Deidad: Yog-Sothoth",
+                    "description": "<p>Debe lanzarse en una torre de piedra especialmente construida de al menos 10 metros de altura, erigida con los rituales correctos.</p>"
+                },
+                "VLBWz2nWBvYOesDh": {
+                    "name": "Convocar a Ithaqua",
+                    "description": "<p>Dirige la atención de Ithaqua hacia el lanzador. Sin embargo, la presencia del Gran Antiguo puede ser peligrosa incluso para quien lo convoca.</p>"
+                },
+                "GEQQ2f4Cd4do05g6": {
+                    "name": "Despedir a Ithaqua",
+                    "description": "<p>Permite despedir a Ithaqua de su manifestación actual. Todos los hechizos de Despedir requieren superar una tirada de POD enfrentada y gastar puntos de magia.</p>"
+                }
+            }
+        },
+        "YGHreNNHqVeHeUA1": {
+            "name": "El Rey de Amarillo",
+            "description": "<p>El original es aparentemente en francés, pero esa edición fue confiscada y destruida por la Tercera República poco después de su publicación. La edición inglesa es un delgado volumen en octavo negro, en cuya cubierta aparece grabado en relieve un gran Signo Amarillo. Hasta que el libro ha sido leído, el Signo no tiene ningún efecto sobre el espectador, salvo infundirle una sensación de curiosidad. Tras leer el libro, contemplar el signo cuesta 0/1D6 puntos de Cordura. El texto es una obra de teatro ambigua y onírica que abre a los lectores a la locura. Quienes tengan inclinaciones artísticas se sentirán compelidos a releer la obra. Si el libro provoca la locura del lector, este deberá obsesionarse con Carcosa y el Rey de Amarillo.</p>"
+        },
+        "7ECwJBsSZg3xe7EE": {
+            "name": "Magia Verdadera",
+            "description": "<p>Un pequeño y quebradizo manuscrito encuadernado a mano, pero que puede describirse sin exageración como una auténtica enciclopedia del saber diabólico.</p>",
+            "spells": {
+                "7y4QfL6JZXsNEEbJ": {
+                    "name": "Vincular a Byakhee",
+                    "description": "<p>Vincula a un Byakhee previamente convocado, obligándole a servir al lanzador. Un silbato encantado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "1xtWUOdV8wUXL2BB": {
+                    "name": "Vincular a Servidor de los Dioses Exteriores",
+                    "description": "<p>Vincula a un Servidor de los Dioses Exteriores. Poseer una flauta encantada otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "XWHbxQXSfJ2p4Uch": {
+                    "name": "Vincular a Vampiro Estelar",
+                    "description": "<p>Vincula a un Vampiro Estelar convocado. Poseer un libro encantado con el hechizo inscrito otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "MVz2RGgHRFmb9opE": {
+                    "name": "Convocar a Byakhee",
+                    "description": "<p>Debe soplarse un silbato durante el cántico. Este hechizo solo es activo en noches en que Aldebarán está sobre el horizonte. Un Byakhee llega volando desde los espacios entre las estrellas.</p>"
+                },
+                "37TBl7Tk8oe64w36": {
+                    "name": "Convocar a Servidor de los Dioses Exteriores",
+                    "description": "<p>Un único Servidor llega entre inquietantes ecos de gaitas enloquecidas. Los puntos de magia determinan cuántos asaltos permanece bajo el control del lanzador.</p>"
+                },
+                "a8tQLFGOPOp6HwOO": {
+                    "name": "Convocar a Vampiro Estelar",
+                    "description": "<p>Se oyen curiosos sonidos de crujidos cuando esta cosa invisible merodea cerca. El lanzador corre el riesgo de ser atacado por la criatura que convoca si no la controla correctamente.</p>"
+                },
+                "Dqm8WERp7rL2VOgy": {
+                    "name": "Contactar con la Deidad: Nyogtha"
+                }
+            }
+        },
+        "8hWefnHgEU5VafVD": {
+            "description": "<p>Conocido correctamente como <em>Das Buch von den unaussprechlichen Kulten</em>. Un cuarto, posiblemente impreso en Hamburgo. Este volumen, conocido desde hace mucho como el Libro Negro, narra las conexiones de von Junzt con diversos cultos y sociedades secretas. Se rumorea la existencia de otras ediciones. Se sabe que seis ejemplares se encuentran en grandes bibliotecas de Europa y América. La edición original presume de los horrorosos grabados de Gunther Hasse.</p>",
+            "spells": {
+                "vylkprpdnNcbV5RV": {
+                    "name": "Convocar a Azathoth",
+                    "description": "<p>Convocar a este dios es extremadamente peligroso y puede destruir toda vida en la zona. Requiere una hoguera, un silbato y los rituales correctos entonados durante horas.</p>"
+                },
+                "1WlRRTc7d4vTBnjh": {
+                    "name": "Convocar a Cyaegha",
+                    "description": "<p>Despierta a Cyaegha de su largo sueño. La deidad exige un sacrificio y puede decidir actuar en contra del lanzador si no está satisfecha con la ofrenda.</p>"
+                },
+                "bVeDNjCVxa1UIEpt": {
+                    "name": "Convocar a Nyogtha",
+                    "description": "<p>Invoca el favor de Nyogtha, quien aparece para conceder una gracia al lanzador, si Nyogtha lo considera apropiado según sus criterios inescrutables.</p>"
+                },
+                "4UGrZ0h89S3CmaSG": {
+                    "name": "Convocar a Shub-Niggurath",
+                    "description": "<p>Convoca al Dios Exterior a un altar de piedra consagrado, que debe estar situado en oscuridad total al aire libre. El ritual requiere sacrificios y plegarias específicas.</p>"
+                },
+                "WM5m9knmrRBrXXp4": {
+                    "name": "Despedir a Azathoth",
+                    "description": "<p>Una deidad que no quiere abandonar la Tierra puede ser despedida. Todo hechizo de Despedir requiere que el lanzador gaste puntos de magia y supere una tirada de POD enfrentada.</p>"
+                },
+                "VRm78Az269hxIEdm": {
+                    "name": "Despedir a Cyaegha",
+                    "description": "<p>Permite despedir a Cyaegha cuando no desea marcharse. El proceso es idéntico a otros hechizos de Despedir, requiriendo POD enfrentado y puntos de magia.</p>"
+                },
+                "0tm42CLE9frRp00q": {
+                    "name": "Despedir a Nyarlathotep",
+                    "description": "<p>Permite despedir a Nyarlathotep, aunque esta entidad raramente se deja enviar de vuelta si tiene razones para quedarse.</p>"
+                },
+                "CwUbSXFmrRXehG4l": {
+                    "name": "Despedir a Nyogtha",
+                    "description": "<p>Permite despedir a Nyogtha de su manifestación actual mediante una tirada de POD enfrentada y el gasto de los puntos de magia necesarios.</p>"
+                },
+                "1M8tePfJm4xrFD1W": {
+                    "name": "Despedir a Shub-Niggurath",
+                    "description": "<p>Permite despedir a Shub-Niggurath cuando no desea marcharse. Requiere superar una tirada de POD enfrentada y gastar los puntos de magia adecuados.</p>"
+                },
+                "9hRR1cpBo4MuGomh": {
+                    "name": "Contactar con el Ghoul",
+                    "description": "<p>El mejor lugar para lanzar este hechizo es en un cementerio o en las catacumbas, donde los Ghouls frecuentan en busca de sus macabros alimentos.</p>"
+                },
+                "c4BcXyJLLTkQh3nd": {
+                    "name": "Contactar con el Mi-Go",
+                    "description": "<p>Debe lanzarse en la base o cima de una montaña alta, en una cordillera conocida por ser minada o frecuentada por los Mi-Go.</p>"
+                },
+                "TCz8UNqtPzkL1Uci": {
+                    "name": "Crear Barrera de Naach-Tith",
+                    "description": "<p>La barrera proporciona defensa tanto física como mágica. Cada participante en el ritual contribuye con puntos de magia que determinan la potencia y duración de la barrera.</p>"
+                },
+                "A5jpIOH2izKrGf3d": {
+                    "name": "Resurrección",
+                    "description": "<p>Reduce un cadáver a sus sales esenciales —un polvo gris-azulado— o invierte el proceso para reconstituir el cuerpo. Puede usarse para preservar y revivir a los muertos bajo ciertas condiciones.</p>"
+                },
+                "7y4QfL6JZXsNEEbJ": {
+                    "name": "Vincular a Byakhee",
+                    "description": "<p>Vincula a un Byakhee previamente convocado, obligándole a servir al lanzador. Un silbato encantado otorga un dado de bonificación a la tirada de POD enfrentada.</p>"
+                },
+                "7IH9zTiZOgoCNpwq": {
+                    "name": "Vincular a Retoño Oscuro",
+                    "description": "<p>Vincula a un Retoño Oscuro convocado, obligándole a obedecer al lanzador. Un cuchillo encantado usado en un sacrificio ritual proporciona un dado de bonificación.</p>"
+                },
+                "MVz2RGgHRFmb9opE": {
+                    "name": "Convocar a Byakhee",
+                    "description": "<p>Debe soplarse un silbato durante el cántico. Este hechizo solo es activo en noches en que Aldebarán está sobre el horizonte. Un Byakhee llega volando desde los espacios entre las estrellas.</p>"
+                },
+                "g2GzjiExcjGcnz7H": {
+                    "name": "Convocar a Retoño Oscuro",
+                    "description": "<p>Convoca a un Retoño Oscuro. Debe sacrificarse una bestia de al menos TAM 40. El Retoño Oscuro aparece de entre los árboles como una masa negra palpitante.</p>"
+                },
+                "NrTj6fuvG08knXs4": {
+                    "name": "Convocar al Hombre Cornudo (Avatar de Nyarlathotep)",
+                    "description": "<p>Convoca al Hombre Cornudo, un avatar de Nyarlathotep, generalmente invocado por covens de brujas que se reúnen en bosques remotos bajo la luna llena.</p>"
+                },
+                "siG17Xj2ZAaNVFfx": {
+                    "name": "Convocar a Ghatanothoa",
+                    "description": "<p>Convoca al Señor del Volcán. El hechizo supuestamente lo obliga a aparecer aunque se dice que puede actuar contra la voluntad del lanzador si no se dan las condiciones correctas.</p>"
+                },
+                "oq2JO6CMc5gYR7k7": {
+                    "name": "Despedir a Ghatanothoa",
+                    "description": "<p>Permite despedir a Ghatanothoa de su manifestación. Requiere superar una tirada de POD enfrentada con la entidad y el gasto de los puntos de magia correspondientes.</p>"
+                },
+                "wx51f1k17BdfOWge": {
+                    "name": "Contactar con Hombre Marino",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar de agua salada. Para mejores resultados, debe realizarse a medianoche durante la marea alta.</p>"
+                },
+                "4XRz8ZuJUTzswq4S": {
+                    "name": "Contactar con la Deidad: Dagon",
+                    "description": "<p>Debe lanzarse en la orilla de un océano o mar salado. Para mejores resultados a medianoche durante la marea alta.</p>"
+                }
+            }
+        },
+        "BQ0rMHLamoZC39Rd": {
+            "name": "Tablillas de Zanthu",
+            "description": "<p>Un folleto subtitulado «Una traducción conjetural» impreso en 400 ejemplares. Traduce las inscripciones halladas en tablillas de jade negro extraídas del océano Pacífico por pescadores. El autor afirma que las inscripciones están en naacal hierático, la lengua elevada de la antigua Mu. El folleto describe la adoración de Ghatanothoa, Shub-Niggurath y Cthulhu. El texto está parcialmente expurgado y no contiene hechizos.</p>"
+        },
+        "P9kIMIC1t6Kl2yyz": {
+            "name": "Tablillas de Zanthu (originales)",
+            "description": "<p>Un folleto subtitulado «Una traducción conjetural» impreso en 400 ejemplares. Traduce las inscripciones halladas en tablillas de jade negro extraídas del océano Pacífico por pescadores. El autor afirma que las inscripciones están en naacal hierático, la lengua elevada de la antigua Mu. El folleto describe la adoración de Ghatanothoa, Shub-Niggurath y Cthulhu. Las tablillas muvianas originales contienen además rituales de contacto con Cthulhu, Ghatanothoa, Lloigor, Yuggya y Zoth-Ommog.</p>",
+            "spells": {
+                "O5lJR6hqS6Yx88M1": {
+                    "name": "Contactar con la Deidad: Cthulhu",
+                    "description": "<p>Puede realizarse en cualquier lugar. Normalmente se usa una representación del Gran Antiguo. Si tiene éxito, el lanzador entra en comunión telepática con la mente de Cthulhu.</p>"
+                },
+                "5ccsVKpC1dCm5r1R": {
+                    "name": "Contactar con el Lloigor",
+                    "description": "<p>Permite al lanzador entrevistar a uno o más Lloigor durante el tiempo que estos decidan responder. Son criaturas caprichosas y potencialmente peligrosas.</p>"
+                },
+                "sfFEERtUXfqdXX1B": {
+                    "name": "Contactar con la Deidad: Ghatanothoa"
+                },
+                "GOMfnNHwFnUHnYhE": {
+                    "name": "Contactar con la Deidad: Yuggya"
+                },
+                "PGOe82zQKlCxArMS": {
+                    "name": "Contactar con la Deidad: Zoth-Ommog",
+                    "description": "<p>Requiere un ídolo del dios para funcionar. La infame Figurina de Ponape es el objeto ritual más conocido asociado con este conjuro.</p>"
+                }
+            }
+        }
+    }
+}

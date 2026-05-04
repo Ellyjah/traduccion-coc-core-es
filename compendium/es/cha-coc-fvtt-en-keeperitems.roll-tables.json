@@ -1,0 +1,138 @@
+{
+    "label": "Tablas Aleatorias",
+    "entries": {
+        "j2FPXCbglFoRjCX5": {
+            "name": "Nombres de época (años 20): Femeninos"
+        },
+        "uumChg1VzqNMIKca": {
+            "name": "Nombres de época (años 20): Femeninos con apellido"
+        },
+        "Eof4IEgdXStvdkZD": {
+            "name": "Nombres de época (años 20): Nombre completo"
+        },
+        "gA0GjlKp8HJ53LMm": {
+            "name": "Nombres de época (años 20): Masculinos"
+        },
+        "0phDTRCKp41raoKz": {
+            "name": "Nombres de época (años 20): Masculinos con apellido"
+        },
+        "Z3TNEyfsusJIlNFH": {
+            "name": "Nombres de época (años 20): Apellidos"
+        },
+        "IMphNKLoHLgrgYOh": {
+            "name": "Trasfondo"
+        },
+        "D4AV0dcJNvCxorS7": {
+            "name": "Trasfondo: Ideología/Creencias",
+            "results": {
+                "1-1": "Existe un poder superior que adoras y al que rezas (p. ej.: Vishnu, Jesucristo, Haile Selassie I).",
+                "2-2": "La humanidad puede arreglárselas perfectamente sin religiones (p. ej.: ateo convencido, humanista, laicista).",
+                "3-3": "La ciencia tiene todas las respuestas. Elige un aspecto concreto de interés (p. ej.: evolución, criónica, exploración espacial).",
+                "4-4": "Creencia en el destino (p. ej.: karma, el sistema de clases, la superstición).",
+                "5-5": "Miembro de una sociedad o sociedad secreta (p. ej.: masón, club de damas, Anonymous).",
+                "6-6": "Existe un mal en la sociedad que debe ser erradicado. ¿Cuál es ese mal? (p. ej.: las drogas, la violencia, el racismo).",
+                "7-7": "Lo oculto (p. ej.: astrología, espiritismo, tarot).",
+                "8-8": "La política (p. ej.: conservador, socialista, liberal).",
+                "9-9": "\"El dinero es poder, y voy a conseguir todo el que pueda\" (p. ej.: codicioso, emprendedor, despiadado).",
+                "10-10": "Activista/Militante (p. ej.: feminismo, igualdad de derechos, poder sindical)."
+            }
+        },
+        "bTD0LWf0Oj6JPXVv": {
+            "name": "Trasfondo: Lugares significativos",
+            "results": {
+                "1-1": "Tu lugar de aprendizaje (p. ej.: colegio, universidad, aprendizaje con un maestro).",
+                "2-2": "Tu ciudad natal (p. ej.: pueblo rural, ciudad de mercado, bulliciosa metrópoli).",
+                "3-3": "El lugar donde conociste a tu primer amor (p. ej.: un concierto, de vacaciones, un refugio antiaéreo).",
+                "4-4": "Un lugar para la contemplación tranquila (p. ej.: la biblioteca, paseos campestres por tu finca, pescar).",
+                "5-5": "Un lugar para socializar (p. ej.: club de caballeros, bar del barrio, casa de tu tío).",
+                "6-6": "Un lugar vinculado a tu ideología/creencia (p. ej.: la iglesia parroquial, La Meca, Stonehenge).",
+                "7-7": "La tumba de una persona significativa. ¿De quién? (p. ej.: un progenitor, un hijo, un amante).",
+                "8-8": "El hogar familiar (p. ej.: una finca rural, un piso de alquiler, el orfanato donde te criaste).",
+                "9-9": "El lugar donde fuiste más feliz en tu vida (p. ej.: el banco del parque donde te besaron por primera vez, tu universidad, la casa de tu abuela).",
+                "10-10": "Tu lugar de trabajo (p. ej.: la oficina, la biblioteca, el banco)."
+            }
+        },
+        "9hBm0ofOmLLpooNa": {
+            "name": "Trasfondo: Personas importantes"
+        },
+        "pg8q9jSEYo2kerZs": {
+            "name": "Trasfondo: Personas importantes ¿Quién?",
+            "results": {
+                "1-1": "Progenitor (p. ej.: madre, padre, madrastra).",
+                "2-2": "Abuelo/a (p. ej.: abuela materna, abuelo paterno).",
+                "3-3": "Hermano/a (p. ej.: hermano, hermanastro, hermanastra).",
+                "4-4": "Hijo/a (p. ej.: hijo o hija).",
+                "5-5": "Pareja (p. ej.: cónyuge, prometido/a, amante).",
+                "6-6": "La persona que te enseñó tu habilidad ocupacional más alta. Identifica la habilidad y piensa en quién te la enseñó (p. ej.: un maestro de escuela, la persona con quien hiciste el aprendizaje, tu padre).",
+                "7-7": "Amigo/a de la infancia (p. ej.: compañero/a de clase, vecino/a, amigo/a imaginario/a).",
+                "8-8": "Una persona famosa. Tu ídolo o héroe. Quizás nunca lo hayas conocido (p. ej.: estrella de cine, político, músico).",
+                "9-9": "Otro investigador de tu partida. Elige uno o determínalo al azar.",
+                "10-10": "Un personaje no jugador (PNJ) de la partida. Pide al Guardián que elija uno."
+            }
+        },
+        "CAPRbcjzDOCi6pOf": {
+            "name": "Trasfondo: Personas importantes ¿Por qué?",
+            "results": {
+                "1-1": "Le debes algo. ¿Cómo te ayudó? (p. ej.: económicamente, te protegió en tiempos difíciles, te consiguió tu primer trabajo).",
+                "2-2": "Te enseñó algo. ¿Qué? (p. ej.: una habilidad, a amar, a ser una buena persona).",
+                "3-3": "Le dan sentido a tu vida. ¿Cómo? (p. ej.: aspiras a ser como él/ella, buscas estar con él/ella, quieres hacerle feliz).",
+                "4-4": "Le hiciste daño y buscas reconciliación. ¿Qué hiciste? (p. ej.: robarle dinero, denunciarle a la policía, negarte a ayudarle cuando lo necesitaba desesperadamente).",
+                "5-5": "Una experiencia compartida. ¿Cuál? (p. ej.: atravesasteis juntos momentos difíciles, crecisteis juntos, servisteis juntos en la guerra).",
+                "6-6": "Quieres demostrarle algo. ¿Cómo? (p. ej.: consiguiendo un buen trabajo, encontrando buena pareja, obteniendo una buena formación).",
+                "7-7": "Lo idolatras (p. ej.: por su fama, su belleza, su trabajo).",
+                "8-8": "Un sentimiento de culpa o arrepentimiento (p. ej.: deberías haber muerto en su lugar, te alejaste por algo que dijiste, no diste un paso al frente para ayudarle cuando tuviste la oportunidad).",
+                "9-9": "Quieres demostrar que eres mejor que él/ella. ¿Cuál era su defecto? (p. ej.: vago, bebedor, incapaz de amar).",
+                "10-10": "Te traicionó y buscas venganza. ¿De qué le culpas? (p. ej.: la muerte de un ser querido, tu ruina económica, la ruptura de tu matrimonio)."
+            }
+        },
+        "SSrQ07XJ747rzASj": {
+            "name": "Trasfondo: Rasgos de personalidad",
+            "results": {
+                "1-1": "Generoso/a (p. ej.: propinas generosas, siempre ayuda al que lo necesita, filántropo/a).",
+                "2-2": "Bueno/a con los animales (p. ej.: adora los gatos, se crió en una granja, sabe tratar los caballos).",
+                "3-3": "Soñador/a (p. ej.: dado/a a fantasías, visionario/a, muy creativo/a).",
+                "4-4": "Hedonista (p. ej.: el alma de la fiesta, divertido/a cuando ha bebido, \"vive deprisa y muere joven\").",
+                "5-5": "Jugador/a y amante del riesgo (p. ej.: cara de póker, lo intenta todo al menos una vez, vive al límite).",
+                "6-6": "Buen/a cocinero/a (p. ej.: hace tartas maravillosas, puede preparar una comida con casi nada, paladar refinado).",
+                "7-7": "Seductor/a (p. ej.: elegante, voz cautivadora, ojos hipnóticos).",
+                "8-8": "Leal (p. ej.: siempre apoya a sus amigos, nunca rompe una promesa, moriría por sus convicciones).",
+                "9-9": "Buena reputación (p. ej.: el mejor orador de sobremesa del país, el hombre más devoto, intrépido/a ante el peligro).",
+                "10-10": "Ambicioso/a (p. ej.: para lograr un objetivo, para convertirse en el jefe, para tenerlo todo)."
+            }
+        },
+        "IaIjuh0WQW4ifd13": {
+            "name": "Trasfondo: Posesiones preciadas",
+            "results": {
+                "1-1": "Un objeto relacionado con tu habilidad más alta (p. ej.: traje caro, documentación falsa, puño americano).",
+                "2-2": "Un objeto imprescindible para tu ocupación (p. ej.: maletín médico, coche, ganzúas).",
+                "3-3": "Un recuerdo de la infancia (p. ej.: tebeos, navaja, moneda de la suerte).",
+                "4-4": "Un recuerdo de una persona fallecida (p. ej.: joyas, una fotografía en la cartera, una carta).",
+                "5-5": "Algo que te dio tu Persona Significativa (p. ej.: un anillo, un diario, un mapa).",
+                "6-6": "Tu colección. ¿Qué es? (p. ej.: billetes de autobús, animales de peluche, discos de vinilo).",
+                "7-7": "Algo que encontraste pero no sabes qué es —buscas respuestas (p. ej.: una carta hallada en un armario escrita en un idioma desconocido, una curiosa pipa de origen incierto entre los efectos de tu difunto padre, una extraña bola de plata que desenterraste en tu jardín).",
+                "8-8": "Un objeto deportivo (p. ej.: bate de críquet, una pelota de béisbol firmada, una caña de pescar).",
+                "9-9": "Un arma (p. ej.: revólver de servicio, tu viejo rifle de caza, el cuchillo oculto en tu bota).",
+                "10-10": "Una mascota (p. ej.: un perro, un gato, una tortuga)."
+            }
+        },
+        "AphFn2zxGYLs9aqV": {
+            "name": "Componente"
+        },
+        "M2uL76Q6IcwO1I37": {
+            "name": "Componente"
+        },
+        "fp2KNna2Ajcj1Zfh": {
+            "name": "Nombres de época — 1920"
+        },
+        "dGhFFslsBB9G0Cu0": {
+            "name": "Tabla IX: Fobias de muestra"
+        },
+        "mf55Ph3uZOUwZgzU": {
+            "name": "Tabla X: Manías de muestra"
+        }
+    },
+    "folders": {
+        "Component": "Componente",
+        "Backstory": "Trasfondo"
+    }
+}

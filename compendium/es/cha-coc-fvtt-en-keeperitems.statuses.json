@@ -1,0 +1,815 @@
+{
+    "label": "Estados (Manías y Fobias)",
+    "entries": {
+        "Y2vyQZRSRkLpNz9K": {
+            "name": "Ablutomanía",
+            "description": "<p>Compulsión por lavarse uno mismo.</p>"
+        },
+        "vV56OLZTtj0RCLDi": {
+            "name": "Ablutofobia",
+            "description": "<p>Miedo a lavarse o bañarse.</p>"
+        },
+        "uyVg8apB52UAAxMg": {
+            "name": "Abulomanía",
+            "description": "<p>Indecisión patológica.</p>"
+        },
+        "pu4JTiC5SpxiEsK7": {
+            "name": "Acluomanía",
+            "description": "<p>Gusto excesivo por la oscuridad.</p>"
+        },
+        "A9wftyJjwCMDzbbo": {
+            "name": "Acromanía (alturas)",
+            "description": "<p>Compulsión por los lugares elevados.</p>"
+        },
+        "88Gh7bcHx0PAWZlH": {
+            "name": "Acrofobia",
+            "description": "<p>Miedo a las alturas.</p>"
+        },
+        "4AbLVWgsEBBhjI8j": {
+            "name": "Aerofobia",
+            "description": "<p>Miedo a volar.</p>"
+        },
+        "rctlqOYIcUVkwHSO": {
+            "name": "Agatomanía",
+            "description": "<p>Amabilidad patológica.</p>"
+        },
+        "5aBNjtuBbdxwjIEW": {
+            "name": "Agorafobia",
+            "description": "<p>Miedo a los lugares abiertos, públicos o concurridos.</p>"
+        },
+        "jGmCS7Nzq7TWAWCz": {
+            "name": "Agromanía",
+            "description": "<p>Deseo intenso de estar en espacios abiertos.</p>"
+        },
+        "2RcBKNiIGpp3HNiP": {
+            "name": "Aicmomanía",
+            "description": "<p>Obsesión con objetos afilados o puntiagudos.</p>"
+        },
+        "8n9nkUqcXvtIf6dD": {
+            "name": "Ailuromanía",
+            "description": "<p>Apego anormal por los gatos.</p>"
+        },
+        "Ul85rO8RiYu1Zoz6": {
+            "name": "Alectorofobia",
+            "description": "<p>Miedo a las gallinas.</p>"
+        },
+        "YOsP9E8Qjb0w0XON": {
+            "name": "Algomanía",
+            "description": "<p>Obsesión con el dolor.</p>"
+        },
+        "h7BiDj2WLOVdFdvs": {
+            "name": "Alliomanía",
+            "description": "<p>Obsesión con el ajo.</p>"
+        },
+        "REcwDxk2WxZWh0KR": {
+            "name": "Alliumfobia",
+            "description": "<p>Miedo al ajo.</p>"
+        },
+        "nEclBbgDvf0qe7aD": {
+            "name": "Amaxomanía",
+            "description": "<p>Obsesión por estar en vehículos.</p>"
+        },
+        "uFXbtNcYG00OSKCG": {
+            "name": "Amaxofobia",
+            "description": "<p>Miedo a estar o viajar en vehículos.</p>"
+        },
+        "0CG0s5NxVuOODWi5": {
+            "name": "Amenomanía",
+            "description": "<p>Alegría irracional.</p>"
+        },
+        "c6r0wL9igLBhpAgd": {
+            "name": "Ancraofobia",
+            "description": "<p>Miedo al viento.</p>"
+        },
+        "DyxPiXzMdbwJ7Aza": {
+            "name": "Androfobia",
+            "description": "<p>Miedo a los hombres.</p>"
+        },
+        "w8R5Ar5z36xZIt5x": {
+            "name": "Anglofobia",
+            "description": "<p>Miedo a Inglaterra o la cultura inglesa.</p>"
+        },
+        "ke3RmuDEHsHjuiAl": {
+            "name": "Antomanía",
+            "description": "<p>Obsesión con las flores.</p>"
+        },
+        "qCCLohstN3GeAt8X": {
+            "name": "Antofobia",
+            "description": "<p>Miedo a las flores.</p>"
+        },
+        "VB7tuU2URCFudYPc": {
+            "name": "Apotemofobia",
+            "description": "<p>Miedo a las personas con amputaciones.</p>"
+        },
+        "PJRUhzRPU5kjPywf": {
+            "name": "Aracnofobia",
+            "description": "<p>Miedo a las arañas.</p>"
+        },
+        "RFRMdij1Yc2Ha3ii": {
+            "name": "Aritmomanía",
+            "description": "<p>Preocupación obsesiva con los números.</p>"
+        },
+        "nbsAH4BZRkfPlYG5": {
+            "name": "Asóticamanía",
+            "description": "<p>Gasto impulsivo o imprudente.</p>"
+        },
+        "JQBrBGy1KkSpE6h2": {
+            "name": "Astrafobia",
+            "description": "<p>Miedo a los rayos.</p>"
+        },
+        "3cRBzy28xwz03LoL": {
+            "name": "Atefobia",
+            "description": "<p>Miedo a las ruinas.</p>"
+        },
+        "K28hQED0kIiKrEBJ": {
+            "name": "Aulofobia",
+            "description": "<p>Miedo a las flautas.</p>"
+        },
+        "xt8vwPr5SVbytRFZ": {
+            "name": "Automanía",
+            "description": "<p>Gusto excesivo por la soledad.</p>"
+        },
+        "HljZ8Ay29nwnGNIL": {
+            "name": "Bacteriofobia",
+            "description": "<p>Miedo a las bacterias.</p>"
+        },
+        "B74z4s9daqAmertQ": {
+            "name": "Balletomanía",
+            "description": "<p>Afición anormal por el ballet.</p>"
+        },
+        "Xy14qOwktjNZUZI4": {
+            "name": "Ballistofobia",
+            "description": "<p>Miedo a los misiles o balas.</p>"
+        },
+        "pF6ZHRQQHSgNllRT": {
+            "name": "Basofobia",
+            "description": "<p>Miedo a caerse.</p>"
+        },
+        "BLOPyhmfXITg00SL": {
+            "name": "Bibliocleptomanía",
+            "description": "<p>Compulsión por robar libros.</p>"
+        },
+        "8a8MEBLGwKIZhc2R": {
+            "name": "Bibliomanía",
+            "description": "<p>Obsesión con los libros y/o la lectura.</p>"
+        },
+        "LvLrbBmJdei5m1G1": {
+            "name": "Bibliofobia",
+            "description": "<p>Miedo a los libros.</p>"
+        },
+        "PZzMvukiD1D4dgJJ": {
+            "name": "Botanofobia",
+            "description": "<p>Miedo a las plantas.</p>"
+        },
+        "Y9DMQvXykdhpjk0v": {
+            "name": "Bruxomanía",
+            "description": "<p>Compulsión por rechinar los dientes.</p>"
+        },
+        "toIDrSmNDNBZbUmr": {
+            "name": "Cacodemomanía",
+            "description": "<p>Creencia patológica de estar habitado por un espíritu maligno.</p>"
+        },
+        "6YyO7xs3MijTGSa9": {
+            "name": "Caligynefobia",
+            "description": "<p>Miedo a las mujeres bellas.</p>"
+        },
+        "h6PAF3vaWDQrxWZj": {
+            "name": "Callomanía",
+            "description": "<p>Obsesión con la propia belleza.</p>"
+        },
+        "D4Bz3rdFvdXp9fak": {
+            "name": "Cartacoetes",
+            "description": "<p>Compulsión incontrolable por ver mapas en todas partes.</p>"
+        },
+        "0jJbJEgszEQObagu": {
+            "name": "Catapedamanía",
+            "description": "<p>Obsesión con saltar desde lugares elevados.</p>"
+        },
+        "WuSJVnhTUfIQCVBd": {
+            "name": "Cheimafobia",
+            "description": "<p>Miedo al frío.</p>"
+        },
+        "PX1unQoO5srEnZld": {
+            "name": "Cheimatomanía",
+            "description": "<p>Deseo anormal por el frío y/o las cosas frías.</p>"
+        },
+        "rOfAeQOgGlf3he10": {
+            "name": "Coreomanía",
+            "description": "<p>Manía del baile o frenesí incontrolable.</p>"
+        },
+        "8Rbnko44CTeleeo4": {
+            "name": "Cronomentrófobia",
+            "description": "<p>Miedo a los relojes.</p>"
+        },
+        "SfbUHCDfONIePNaC": {
+            "name": "Claustrofobia",
+            "description": "<p>Miedo a los espacios cerrados.</p>"
+        },
+        "NjuVyolBDatIdt27": {
+            "name": "Clinomanía",
+            "description": "<p>Deseo excesivo de quedarse en la cama.</p>"
+        },
+        "bV6lEe7ypReROSRH": {
+            "name": "Coimeromanía",
+            "description": "<p>Obsesión con los cementerios.</p>"
+        },
+        "IiKtLYTpkaODT7Cr": {
+            "name": "Coloromanía",
+            "description": "<p>Obsesión con un color específico.</p>"
+        },
+        "PYnQ7lXsy3HM6Quf": {
+            "name": "Coulromanía",
+            "description": "<p>Obsesión con los payasos.</p>"
+        },
+        "VnZqDCzLknZVjmcJ": {
+            "name": "Coulrofobia",
+            "description": "<p>Miedo a los payasos.</p>"
+        },
+        "C40tlhctWKpjmzVP": {
+            "name": "Countermanía",
+            "description": "<p>Compulsión por experimentar situaciones aterradoras.</p>"
+        },
+        "JthyrLSpZMJja4AC": {
+            "name": "Cinofobia",
+            "description": "<p>Miedo a los perros.</p>"
+        },
+        "lClqBYzkrlpEjSc5": {
+            "name": "Dacnomanía",
+            "description": "<p>Obsesión con matar.</p>"
+        },
+        "oI8o6L7b5laZgDbm": {
+            "name": "Demonomanía",
+            "description": "<p>Creencia patológica de estar poseído por demonios.</p>"
+        },
+        "NERj3Q0ppRHw5qJO": {
+            "name": "Demonofobia",
+            "description": "<p>Miedo a los espíritus o demonios.</p>"
+        },
+        "REfq9qLwTE86e4rz": {
+            "name": "Demofobia",
+            "description": "<p>Miedo a las multitudes.</p>"
+        },
+        "X7U8dLIqky72Hrq6": {
+            "name": "Dentofobia",
+            "description": "<p>Miedo a los dentistas.</p>"
+        },
+        "cNClSKoQSgLnsISZ": {
+            "name": "Dermatillomanía",
+            "description": "<p>Compulsión por arrancarse la piel.</p>"
+        },
+        "TVCSyWH33tcKyAMa": {
+            "name": "Dikemanía",
+            "description": "<p>Obsesión por ver que se haga justicia.</p>"
+        },
+        "VSXKMg9F6n9F3QTs": {
+            "name": "Dipsomanía",
+            "description": "<p>Ansia anormal por el alcohol.</p>"
+        },
+        "SHEzdGVf3KuILFaP": {
+            "name": "Disposofobia",
+            "description": "<p>Miedo a tirar cosas (acumulación compulsiva).</p>"
+        },
+        "yMMPQ1amNQhkkZDI": {
+            "name": "Doromanía",
+            "description": "<p>Obsesión por poseer pieles.</p>"
+        },
+        "7lWOZCr4kkpughRu": {
+            "name": "Dorafobia",
+            "description": "<p>Miedo a las pieles.</p>"
+        },
+        "RwlPCQ9yMkDuEGYB": {
+            "name": "Doromanía (regalos)",
+            "description": "<p>Obsesión con hacer regalos.</p>"
+        },
+        "TQFrWjN59OZIWguV": {
+            "name": "Dromomanía",
+            "description": "<p>Compulsión por caminar errante.</p>"
+        },
+        "IqjKdALrUkKxkUAq": {
+            "name": "Dromofobia",
+            "description": "<p>Miedo a cruzar la calle.</p>"
+        },
+        "A1wHljjdMu6fj1bZ": {
+            "name": "Eclesiofobia",
+            "description": "<p>Miedo a la iglesia.</p>"
+        },
+        "gntNRfv75L4TBsq2": {
+            "name": "Ecdemiomanía",
+            "description": "<p>Compulsión por el vagabundeo.</p>"
+        },
+        "Ctd0wBR9O6xbU4mb": {
+            "name": "Egomanía",
+            "description": "<p>Actitud irracionalmente egocéntrica o adoración de uno mismo.</p>"
+        },
+        "EPJlMTnm7BVDlfYx": {
+            "name": "Eisoptrofobia",
+            "description": "<p>Miedo a los espejos.</p>"
+        },
+        "RTo9WXM1GvDjk783": {
+            "name": "Empleomanía",
+            "description": "<p>Deseo insaciable de ostentar cargos.</p>"
+        },
+        "ctwMknnMQp1PkfwA": {
+            "name": "Enetofobia",
+            "description": "<p>Miedo a las agujas o alfileres.</p>"
+        },
+        "QNggfabKd6EftfAw": {
+            "name": "Enosimanía",
+            "description": "<p>Creencia patológica de haber cometido un pecado.</p>"
+        },
+        "SbptYQoOkO1Iolak": {
+            "name": "Entomofobia",
+            "description": "<p>Miedo a los insectos.</p>"
+        },
+        "xnSWNTPBvSFrDDzA": {
+            "name": "Epistomomanía",
+            "description": "<p>Obsesión por adquirir conocimiento.</p>"
+        },
+        "0fAT5E6PCOAsl7SW": {
+            "name": "Eremiomanía",
+            "description": "<p>Compulsión por la quietud.</p>"
+        },
+        "Eq6ATUxFWl9VuThw": {
+            "name": "Éteromanía",
+            "description": "<p>Ansia por el éter.</p>"
+        },
+        "4lKW4qVHbcDaBRjV": {
+            "name": "Felinofobia",
+            "description": "<p>Miedo a los gatos.</p>"
+        },
+        "zAGNIscrJcaX6020": {
+            "name": "Gamomanía",
+            "description": "<p>Obsesión con hacer propuestas de matrimonio extravagantes.</p>"
+        },
+        "r8hQlr1pUu2hqMyU": {
+            "name": "Geliomanía",
+            "description": "<p>Compulsión incontrolable por reírse.</p>"
+        },
+        "72ZlctNQr7WWqGGJ": {
+            "name": "Gefirofobia",
+            "description": "<p>Miedo a cruzar puentes.</p>"
+        },
+        "VI7D7eVVD34pvhgi": {
+            "name": "Gerontofobia",
+            "description": "<p>Miedo a los ancianos o a envejecer.</p>"
+        },
+        "067jG6bs65YKV1Ec": {
+            "name": "Goetomanía",
+            "description": "<p>Obsesión con las brujas y la brujería.</p>"
+        },
+        "hEAOJEkoMBWw7vSk": {
+            "name": "Grafomanía",
+            "description": "<p>Obsesión con escribirlo todo.</p>"
+        },
+        "LUCsF13kAIgova0Z": {
+            "name": "Gimnomanía",
+            "description": "<p>Compulsión por la desnudez.</p>"
+        },
+        "ZYqLyivRZ5XpQWmK": {
+            "name": "Ginofobia",
+            "description": "<p>Miedo a las mujeres.</p>"
+        },
+        "ObHDBluGeiinQsQN": {
+            "name": "Habromanía",
+            "description": "<p>Tendencia anormal a crear delirios agradables (a pesar de la realidad).</p>"
+        },
+        "rt8wM27Rnyxuav4z": {
+            "name": "Hemafobia",
+            "description": "<p>Miedo a la sangre.</p>"
+        },
+        "jMrGjZyGxeaO7LXX": {
+            "name": "Hamartofobia",
+            "description": "<p>Miedo a pecar.</p>"
+        },
+        "xLpf0j8Llmzqi8sx": {
+            "name": "Hafofobia",
+            "description": "<p>Miedo al contacto físico.</p>"
+        },
+        "AAcL4xDt0js6oblX": {
+            "name": "Helmintomanía",
+            "description": "<p>Gusto excesivo por los gusanos.</p>"
+        },
+        "hacBNiSnkz16tk0e": {
+            "name": "Herpetofobia",
+            "description": "<p>Miedo a los reptiles.</p>"
+        },
+        "DZKKKXvd7zrcsWKO": {
+            "name": "Homichlofobia",
+            "description": "<p>Miedo a la niebla.</p>"
+        },
+        "uRYJBGGYNFlL31y6": {
+            "name": "Hoplomanía",
+            "description": "<p>Obsesión con las armas de fuego.</p>"
+        },
+        "bzzbaCwY3fL5FrgV": {
+            "name": "Hoplofobia",
+            "description": "<p>Miedo a las armas de fuego.</p>"
+        },
+        "x2LdbOXmIuCwZXZp": {
+            "name": "Hidromanía",
+            "description": "<p>Ansia irracional por el agua.</p>"
+        },
+        "OfBU7v4EIV1hMxik": {
+            "name": "Hidrofobia",
+            "description": "<p>Miedo al agua.</p>"
+        },
+        "zzQHddXqe54cl5Kg": {
+            "name": "Hipnofobia",
+            "description": "<p>Miedo al sueño o a ser hipnotizado.</p>"
+        },
+        "ENfg60KBodWe8Fqz": {
+            "name": "Iatrofobia",
+            "description": "<p>Miedo a los médicos.</p>"
+        },
+        "7VFmrubr9rF3EmBl": {
+            "name": "Ictiomanía",
+            "description": "<p>Obsesión con los peces.</p>"
+        },
+        "nIHtCCHl4jEdgt5x": {
+            "name": "Ictiofobia",
+            "description": "<p>Miedo a los peces.</p>"
+        },
+        "C2Wd3AiRIFAmzROX": {
+            "name": "Iconomanía",
+            "description": "<p>Obsesión con los iconos o retratos.</p>"
+        },
+        "qzXe68WKtYGeoqwn": {
+            "name": "Idolomanía",
+            "description": "<p>Obsesión o devoción por un ídolo.</p>"
+        },
+        "Wk0UT8CYGO0KAQAa": {
+            "name": "Infomanía",
+            "description": "<p>Devoción excesiva a acumular información.</p>"
+        },
+        "ZZ4uiPFc9tC4Gk7P": {
+            "name": "Katsaridafobia",
+            "description": "<p>Miedo a las cucarachas.</p>"
+        },
+        "gJ3vlanXfeIGthy9": {
+            "name": "Keraunofobia",
+            "description": "<p>Miedo al trueno.</p>"
+        },
+        "maLT88oBaI21290W": {
+            "name": "Klazomanía",
+            "description": "<p>Compulsión irracional por gritar.</p>"
+        },
+        "EgPnxF5BzQu6B2re": {
+            "name": "Cleptomanía",
+            "description": "<p>Compulsión irracional por robar.</p>"
+        },
+        "hqKEwI6Mtsz16BvZ": {
+            "name": "Lachanofobia",
+            "description": "<p>Miedo a las verduras.</p>"
+        },
+        "y95YQBgBP9OlY56f": {
+            "name": "Ligiromanía",
+            "description": "<p>Compulsión incontrolable por hacer ruidos fuertes o estridentes.</p>"
+        },
+        "LHU9MMY4mLv8Gj3J": {
+            "name": "Ligirofobia",
+            "description": "<p>Miedo a los ruidos fuertes.</p>"
+        },
+        "be5reeyA3Zgk786N": {
+            "name": "Limnofobia",
+            "description": "<p>Miedo a los lagos.</p>"
+        },
+        "UqQDEzVlNCxKRbmB": {
+            "name": "Linonomania",
+            "description": "<p>Obsesión con las cuerdas y los hilos.</p>"
+        },
+        "7txnKR6Q0GN6EqwX": {
+            "name": "Loteriomanía",
+            "description": "<p>Deseo extremo de participar en loterías.</p>"
+        },
+        "zwEx8Z5JO2hpEPkL": {
+            "name": "Lipemanía",
+            "description": "<p>Tendencia anormal hacia la melancolía profunda.</p>"
+        },
+        "S9nXnVY3u52GwN0T": {
+            "name": "Manías"
+        },
+        "SijDdv9Itz1H4d8Z": {
+            "name": "Mecanofobia",
+            "description": "<p>Miedo a las máquinas o la maquinaria.</p>"
+        },
+        "EtSC5sxAfAnpwj8N": {
+            "name": "Megalitomanía",
+            "description": "<p>Tendencia anormal a componer ideas extrañas en presencia de círculos de piedra.</p>"
+        },
+        "UWNhzWLvxK0sxmB7": {
+            "name": "Megalofobia",
+            "description": "<p>Miedo a las cosas grandes.</p>"
+        },
+        "pOVoBb0DPVejsLLq": {
+            "name": "Melomanía",
+            "description": "<p>Obsesión con la música o una melodía concreta.</p>"
+        },
+        "ZYJoe56vDmtAOEje": {
+            "name": "Merintofobia",
+            "description": "<p>Miedo a ser atado o inmovilizado.</p>"
+        },
+        "1PVaRHurjsvieY3Y": {
+            "name": "Meteorofobia",
+            "description": "<p>Miedo a los meteoritos.</p>"
+        },
+        "2ASJyRsqv46AdDKA": {
+            "name": "Metromanía",
+            "description": "<p>Deseo insaciable de escribir versos.</p>"
+        },
+        "I2pKlzXe6OGE1bxk": {
+            "name": "Misomanía",
+            "description": "<p>Odio hacia todo; obsesión por odiar algún tema o grupo.</p>"
+        },
+        "eRi8rdPsSrS6ubQ6": {
+            "name": "Monomanía",
+            "description": "<p>Obsesión anormal con un único pensamiento o idea.</p>"
+        },
+        "143LNnnBxF1ubxh1": {
+            "name": "Monofobia",
+            "description": "<p>Miedo a estar solo.</p>"
+        },
+        "7KrHGZcCRfBfnZw9": {
+            "name": "Misofobia",
+            "description": "<p>Miedo a la suciedad o la contaminación.</p>"
+        },
+        "djbvhp6INm6POcEF": {
+            "name": "Mitomanía",
+            "description": "<p>Mentir o exagerar de forma anormal.</p>"
+        },
+        "ri6FTdxD36F492iD": {
+            "name": "Mixofobia",
+            "description": "<p>Miedo al limo o las cosas viscosas.</p>"
+        },
+        "B8KvukNQyNztnvDU": {
+            "name": "Necrofobia",
+            "description": "<p>Miedo a los muertos.</p>"
+        },
+        "fuyug0OsfYrGkzDE": {
+            "name": "Nosomanía",
+            "description": "<p>Delirio de padecer una enfermedad imaginaria.</p>"
+        },
+        "67qoBQXTyGVT6l87": {
+            "name": "Notomanía",
+            "description": "<p>Compulsión por registrar todo (p. ej. fotografiar).</p>"
+        },
+        "EygVnbYygrjVnpwA": {
+            "name": "Octofobia",
+            "description": "<p>Miedo al número 8.</p>"
+        },
+        "jwY5Rkhuv6qcdRw9": {
+            "name": "Odontofobia",
+            "description": "<p>Miedo a los dientes.</p>"
+        },
+        "StyEgJzkztvePbWc": {
+            "name": "Oneirofobia",
+            "description": "<p>Miedo a los sueños.</p>"
+        },
+        "gyrozvZ3t7uOmonE": {
+            "name": "Onomamanía",
+            "description": "<p>Obsesión con los nombres (personas, lugares, cosas).</p>"
+        },
+        "9gPqzqehGdZ9AQUO": {
+            "name": "Onomatomanía",
+            "description": "<p>Deseo irresistible de repetir ciertas palabras.</p>"
+        },
+        "VJrO3eE4fJHD7rwL": {
+            "name": "Onomatofobia",
+            "description": "<p>Miedo a escuchar una palabra o palabras concretas.</p>"
+        },
+        "zHT288XbcdgSJHdU": {
+            "name": "Onicotillomanía",
+            "description": "<p>Compulsión por arrancarse las uñas.</p>"
+        },
+        "uMTrm4OCKWoKEwUy": {
+            "name": "Ofidiofobia",
+            "description": "<p>Miedo a las serpientes.</p>"
+        },
+        "vRKQC6L0WhY0Fh9Q": {
+            "name": "Opsomanía",
+            "description": "<p>Amor anormal por un tipo de comida.</p>"
+        },
+        "ZonrNGUxQSaqisLc": {
+            "name": "Ornitofobia",
+            "description": "<p>Miedo a las aves.</p>"
+        },
+        "BlKup2tnd7BZ5Ci7": {
+            "name": "Paramanía",
+            "description": "<p>Placer anormal en quejarse.</p>"
+        },
+        "4zsCD47ZylgwbQwz": {
+            "name": "Parasitofobia",
+            "description": "<p>Miedo a los parásitos.</p>"
+        },
+        "dxPl10eoLNQyZske": {
+            "name": "Pediofobia",
+            "description": "<p>Miedo a las muñecas.</p>"
+        },
+        "RLHC4XPEskbUblxf": {
+            "name": "Personamanía",
+            "description": "<p>Compulsión por llevar máscaras.</p>"
+        },
+        "jQNR5z3X3QhUx178": {
+            "name": "Fagofobia",
+            "description": "<p>Miedo a tragar, a comer o a ser comido.</p>"
+        },
+        "2AV8E0Hd9eiSs3Dn": {
+            "name": "Farmacofobia",
+            "description": "<p>Miedo a las drogas o medicamentos.</p>"
+        },
+        "kvOJOvqlOlIlj7L3": {
+            "name": "Fasmomanía",
+            "description": "<p>Obsesión con los fantasmas.</p>"
+        },
+        "lrhQqKtC08LZaTXl": {
+            "name": "Fasmofobia",
+            "description": "<p>Miedo a los fantasmas.</p>"
+        },
+        "XfQMz4u33Koi9we1": {
+            "name": "Fenogofobia",
+            "description": "<p>Miedo a la luz del día.</p>"
+        },
+        "P5nXnVY3u52GwN1X": {
+            "name": "Fobias"
+        },
+        "9CZZvo9ntugDCp8o": {
+            "name": "Fonomanía",
+            "description": "<p>Tendencia patológica al asesinato.</p>"
+        },
+        "WhHVohoMWka4uLtd": {
+            "name": "Fotomanía",
+            "description": "<p>Deseo patológico de luz.</p>"
+        },
+        "0nPIJAkvGgeE1S1u": {
+            "name": "Planomanía",
+            "description": "<p>Deseo anormal de desobedecer las normas sociales.</p>"
+        },
+        "qPcPWjRT6o8ppf0R": {
+            "name": "Plutomanía",
+            "description": "<p>Deseo obsesivo de riqueza.</p>"
+        },
+        "0waAf1UkPWhTwJNZ": {
+            "name": "Pogonofobia",
+            "description": "<p>Miedo a las barbas.</p>"
+        },
+        "kqaAptlP0dpA5WtF": {
+            "name": "Potamofobia",
+            "description": "<p>Miedo a los ríos.</p>"
+        },
+        "Pr1j1kAw3T3JcW0z": {
+            "name": "Potofobia",
+            "description": "<p>Miedo al alcohol o bebidas alcohólicas.</p>"
+        },
+        "xunsbrUvEceI1bYZ": {
+            "name": "Pseudomanía",
+            "description": "<p>Compulsión irracional por mentir.</p>"
+        },
+        "X0V6aJNl8EdMQI9g": {
+            "name": "Piromanía",
+            "description": "<p>Compulsión por provocar incendios.</p>"
+        },
+        "0VRaVqTkYcxkyYOM": {
+            "name": "Pirofobia",
+            "description": "<p>Miedo al fuego.</p>"
+        },
+        "XVKTYCYKHZxfqg8J": {
+            "name": "Manía de hacer preguntas",
+            "description": "<p>Impulso compulsivo de hacer preguntas.</p>"
+        },
+        "cLzT0T3dc1sSX55s": {
+            "name": "Rábdofobia",
+            "description": "<p>Miedo a la magia.</p>"
+        },
+        "pNtXkOv9h6fvqeYg": {
+            "name": "Rinotilexomanía",
+            "description": "<p>Compulsión por hurgarse la nariz.</p>"
+        },
+        "gNdxI5vl8kfeF9qI": {
+            "name": "Escotofobia",
+            "description": "<p>Miedo a la oscuridad o a la noche.</p>"
+        },
+        "39qwMQVLifAHDl3U": {
+            "name": "Garabatomanía",
+            "description": "<p>Obsesión por garabatear.</p>"
+        },
+        "Y2jHxYbsiH5qpte6": {
+            "name": "Selenofobia",
+            "description": "<p>Miedo a la luna.</p>"
+        },
+        "YylQvP0itZ1neYvH": {
+            "name": "Siderodromomanía",
+            "description": "<p>Fascinación intensa con los trenes y el viaje en ferrocarril.</p>"
+        },
+        "1oIPC0r5ZskOQQN4": {
+            "name": "Siderodromofobia",
+            "description": "<p>Miedo a viajar en tren.</p>"
+        },
+        "c3DCdHtcWiCOwaOr": {
+            "name": "Siderofobia",
+            "description": "<p>Miedo a las estrellas.</p>"
+        },
+        "w9ZZwVgYzk1GcnSJ": {
+            "name": "Sofomanía",
+            "description": "<p>El delirio de ser increíblemente inteligente.</p>"
+        },
+        "uJYL98U5BiPcGDDn": {
+            "name": "Estenofobia",
+            "description": "<p>Miedo a los lugares o cosas estrechos.</p>"
+        },
+        "6t0htRSY1fxGVlsn": {
+            "name": "Simetrofobia",
+            "description": "<p>Miedo a la simetría.</p>"
+        },
+        "fXl8DgDY5mMXoioN": {
+            "name": "Tafefobia",
+            "description": "<p>Miedo a ser enterrado vivo o a los cementerios.</p>"
+        },
+        "95wTtcImCpnEB7rS": {
+            "name": "Taurofobia",
+            "description": "<p>Miedo a los toros.</p>"
+        },
+        "HrMz23m8BSTEko0w": {
+            "name": "Tecnomanía",
+            "description": "<p>Obsesión con la nueva tecnología.</p>"
+        },
+        "Qvzlo1RfwhJUi6VM": {
+            "name": "Telefonofobia",
+            "description": "<p>Miedo a los teléfonos.</p>"
+        },
+        "8gfM6UsrNzGfu075": {
+            "name": "Teratofobia",
+            "description": "<p>Miedo a los monstruos.</p>"
+        },
+        "bSXMnqYSBJD2aSy7": {
+            "name": "Talasofobia",
+            "description": "<p>Miedo al mar.</p>"
+        },
+        "jYXU4fFUbE3tdURv": {
+            "name": "Tanatomanía",
+            "description": "<p>Creencia de estar maldito por magia de muerte.</p>"
+        },
+        "smAVnXF5dQzalmvh": {
+            "name": "Teomanía",
+            "description": "<p>Creencia de ser un dios.</p>"
+        },
+        "HQ3vBU6pFB3y6ok6": {
+            "name": "Titillomaníaco",
+            "description": "<p>Compulsión por rascarse a uno mismo.</p>"
+        },
+        "eGVoCnDFRqtujGmp": {
+            "name": "Tomomanía",
+            "description": "<p>Predilección irracional por realizar cirugías.</p>"
+        },
+        "Fi4niOOvKpZN0BYp": {
+            "name": "Tomofobia",
+            "description": "<p>Miedo a las operaciones quirúrgicas.</p>"
+        },
+        "8CCwPTp2Z9wJaCXK": {
+            "name": "Tricotillomanía",
+            "description": "<p>Ansia por arrancarse el propio cabello.</p>"
+        },
+        "74RKx801fTZoYajy": {
+            "name": "Triskadecafobia",
+            "description": "<p>Miedo al número 13.</p>"
+        },
+        "MW1SBAzWAbzE08zX": {
+            "name": "Tiflomanía",
+            "description": "<p>Ceguera patológica.</p>"
+        },
+        "dMrVjgIyjEG7aKp2": {
+            "name": "Vestifobia",
+            "description": "<p>Miedo a la ropa.</p>"
+        },
+        "CrCoUPx9dEcWEkVd": {
+            "name": "Wicafobia",
+            "description": "<p>Miedo a las brujas y la brujería.</p>"
+        },
+        "YT9WyFX1a8OhEoa4": {
+            "name": "Xantofobia",
+            "description": "<p>Miedo al color amarillo o a la palabra «amarillo».</p>"
+        },
+        "leNoyoH3V5lhYjkc": {
+            "name": "Xenoglosofobia",
+            "description": "<p>Miedo a los idiomas extranjeros.</p>"
+        },
+        "T4wHgBiFzpvCRLzs": {
+            "name": "Xenomanía",
+            "description": "<p>Obsesión con las cosas extranjeras.</p>"
+        },
+        "I5T42Or60vWb9Prq": {
+            "name": "Xenofobia",
+            "description": "<p>Miedo a los extraños o extranjeros.</p>"
+        },
+        "FrSeyZ94rKNcR1hI": {
+            "name": "Zoomanía",
+            "description": "<p>Afición desenfrenada por los animales.</p>"
+        },
+        "O3uK2EBUBdq2C2n1": {
+            "name": "Zoofobia",
+            "description": "<p>Miedo a los animales.</p>"
+        }
+    },
+    "folders": {
+        "Manias": "Manías",
+        "Phobias": "Fobias"
+    }
+}

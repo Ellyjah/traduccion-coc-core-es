@@ -1,0 +1,533 @@
+{
+    "label": "Ocupaciones",
+    "entries": {
+        "CUKLu8MKz4AMyTYh": {
+            "name": "Contable",
+            "description": "<p>Empleado en una empresa o trabajando como consultor independiente. Examina y analiza cuentas y datos financieros, garantizando el cumplimiento de la legislación fiscal y detectando irregularidades.</p>"
+        },
+        "t0VQojqo0PALTh9P": {
+            "name": "Acróbata",
+            "description": "<p>Los acróbatas pueden ser atletas aficionados que compiten en exhibiciones —quizás incluso en los Juegos Olímpicos— o profesionales del circo o del teatro. Su formación abarca volteretas, equilibrio y acrobacias de todo tipo.</p>"
+        },
+        "40yFTwOouLpxjNPq": {
+            "name": "Actor, Estrella de cine",
+            "description": "<p>Generalmente un actor de teatro o cine. Muchos actores tienen formación en los clásicos y pueden adoptar rápidamente una gran variedad de disfraces y personalidades convincentes.</p>"
+        },
+        "wEdlc9qlpmxjDigA": {
+            "name": "Actor, Teatro y radio",
+            "description": "<p>Generalmente un actor de teatro o radio. Muchos actores de teatro tienen formación en los clásicos y, dada la naturaleza de la profesión, pueden adoptar distintas personalidades con gran habilidad.</p>"
+        },
+        "ddT9PL1vgigY9oaU": {
+            "name": "Detective de agencia",
+            "description": "<p>Trabaja para una agencia de detectives privada. Las agencias de mayor renombre trabajan para empresas y particulares en asuntos de vigilancia, búsqueda de personas y recopilación de información.</p>"
+        },
+        "BaOovhsQLsCBtgw4": {
+            "name": "Alienista (Psiquiatra)",
+            "description": "<p>En los años 20, «alienista» es el término para los especialistas en enfermedades mentales —los primeros psiquiatras. Trata a pacientes con trastornos mentales y puede ser llamado como perito experto en juicios.</p>"
+        },
+        "gY6QuBTZjVLoE4NR": {
+            "name": "Domador de animales",
+            "description": "<p>Puede trabajar para estudios cinematográficos, un circo ambulante, una cuadra de caballos o de forma autónoma. Entrena animales para realizar tareas concretas y cuida de su bienestar.</p>"
+        },
+        "nve5IffcPRoxdWTY": {
+            "name": "Anticuario",
+            "description": "<p>Una persona que disfruta de la excelencia atemporal del diseño y la artesanía, y del poder de los objetos antiguos. Puede trabajar como tasador, comisario de exposiciones o simple coleccionista apasionado.</p>"
+        },
+        "3plgEEZVTl6AUqpB": {
+            "name": "Comerciante de antigüedades",
+            "description": "<p>Los anticuarios suelen tener su propia tienda, venden desde sus hogares o realizan viajes de compra extendidos. Su trabajo requiere un amplio conocimiento de historia, arte y tasación de objetos.</p>"
+        },
+        "T6AwBgvtmgbVwl2s": {
+            "name": "Arqueólogo",
+            "description": "<p>El estudio y exploración del pasado: identificación, examen y análisis de los restos materiales de civilizaciones anteriores. Implica la organización de excavaciones y el estudio de los objetos hallados.</p>"
+        },
+        "hmHms7HClPofdx7Q": {
+            "name": "Arquitecto",
+            "description": "<p>Los arquitectos están formados para diseñar y planificar edificios, desde pequeñas reformas en residencias privadas hasta grandes obras públicas. Combinan conocimientos técnicos con sensibilidad artística.</p>"
+        },
+        "5rydtjLXrW01DovD": {
+            "name": "Artista",
+            "description": "<p>Puede ser pintor, escultor, etc. Algunos están absortos en su propia visión, otros son más comerciales. El artista crea obras de valor estético y puede trabajar por encargo o de forma completamente independiente.</p>"
+        },
+        "KHouW3ryaoXrlzND": {
+            "name": "Asesino a sueldo",
+            "description": "<p>Los sicarios son los asesinos a sangre fría del mundo criminal. Por lo general los contratan desde fuera de la ciudad, realizan el trabajo y desaparecen. Son discretos, metódicos y mortalmente eficaces.</p>"
+        },
+        "a8xJTS2nTbp1vgEs": {
+            "name": "Auxiliar de manicomio",
+            "description": "<p>Aunque hay sanatorios privados para los pocos que pueden permitírselos, la gran mayoría de los enfermos mentales acaban en instituciones públicas. El auxiliar cuida a los pacientes y mantiene el orden.</p>"
+        },
+        "dRL4lxXdroPwqevW": {
+            "name": "Deportista",
+            "description": "<p>Probablemente juega en un equipo profesional de béisbol, fútbol americano, críquet o baloncesto. Puede ser un deportista de élite que participa en competiciones a nivel nacional o internacional.</p>"
+        },
+        "YyiJUnMMtLLjrlv0": {
+            "name": "Autor",
+            "description": "<p>A diferencia del periodista, el autor usa las palabras para definir y explorar la condición humana, escribiendo obras de ficción o ensayo. Puede especializarse en cualquier género literario.</p>"
+        },
+        "Kzm1Jc78RglxUYEU": {
+            "name": "Aviador",
+            "description": "<p>Un aviador puede ser un piloto acrobático que trabaja en carnavales u ofrece vuelos de placer. En la época actual, puede trabajar para compañías aéreas comerciales o en misiones de reconocimiento especiales.</p>"
+        },
+        "KN00PWmA5R28gJCm": {
+            "name": "Atracador de bancos",
+            "description": "<p>Los criminales son de todos los tamaños y grados. El atracador de bancos puede ser un oportunista improvisado o un profesional que planifica meticulosamente sus golpes, operando a menudo en grupo.</p>"
+        },
+        "u4OHtkDDRTHp3iUh": {
+            "name": "Camarero de bar",
+            "description": "<p>Normalmente no es el propietario del bar. Para algunos es una carrera o vocación; para otros, un medio de vida mientras persiguen otros sueños. Conoce todos los secretos del vecindario.</p>"
+        },
+        "1o37DgYCDz48Gtzz": {
+            "name": "Cazador de grandes piezas",
+            "description": "<p>Los cazadores de grandes piezas son rastreadores y cazadores habilidosos que generalmente se ganan la vida liderando safaris para clientes adinerados. Conocen bien la fauna silvestre y los entornos inhóspitos.</p>"
+        },
+        "H9mkKapAjshIRLZk": {
+            "name": "Librero",
+            "description": "<p>Un librero puede ser el propietario de una tienda o un servicio de venta por correo especializado en libros raros y de segunda mano. Posee amplios conocimientos bibliográficos e históricos.</p>"
+        },
+        "qIcJ6RxlcCMMGnxy": {
+            "name": "Contrabandista de alcohol",
+            "description": "<p>Ya sean contrabandistas de licor, distribuidores clandestinos o simples matones, son los soldados del crimen organizado. Distribuyen alcohol ilegal durante la Prohibición o mercancía de contrabando.</p>"
+        },
+        "hnqHxbMtWknmfdBU": {
+            "name": "Cazarrecompensas",
+            "description": "<p>Los cazarrecompensas rastrean y devuelven a la justicia a los fugitivos. Con frecuencia son autónomos contratados por las autoridades o por particulares para recuperar personas o bienes.</p>"
+        },
+        "W9TGuIhKQXynv1PF": {
+            "name": "Boxeador",
+            "description": "<p>Los boxeadores profesionales son gestionados por promotores, posiblemente respaldados por el crimen organizado. Entrenan intensamente y participan en combates regulares por dinero y gloria.</p>"
+        },
+        "ieqv6hi0WhB6cqkl": {
+            "name": "Ladrón",
+            "description": "<p>El ladrón se especializa en entrar en propiedades ajenas para robar, preferiblemente sin ser detectado. Trabaja solo o en pequeños grupos con técnicas y herramientas especializadas.</p>"
+        },
+        "bu1uzeiFdgHVCZIv": {
+            "name": "Mayordomo",
+            "description": "<p>Esta ocupación abarca a quienes están empleados en tareas domésticas: mayordomo, ayuda de cámara, ama de llaves, cocinero, jardinero, etc. El mayordomo dirige al resto del servicio doméstico.</p>"
+        },
+        "h0g3f3mTuOO8A83i": {
+            "name": "Carpintero",
+            "description": "<p>Esta ocupación incluye todos los tipos de oficios que requieren formación especializada y experiencia laboral. El carpintero trabaja la madera para construir, reparar o embellecer estructuras y muebles.</p>"
+        },
+        "3IL43VBWYnJQDKPa": {
+            "name": "Chófer",
+            "description": "<p>Un chófer está empleado directamente por un particular o empresa, o trabaja para una agencia de transportes privados. Es experto en el manejo de vehículos y discreto en el trato con sus empleadores.</p>"
+        },
+        "A7JFlHI0TrZNV4DG": {
+            "name": "Clérigo",
+            "description": "<p>La jerarquía de la Iglesia asigna a los clérigos a sus respectivas parroquias o los envía en misiones. El clérigo presta servicio espiritual a su comunidad y puede ejercer considerable influencia social.</p>"
+        },
+        "DIHmR7gxGL2NupGV": {
+            "name": "Programador informático",
+            "description": "<p>Diseña, escribe, prueba, depura y mantiene el código fuente de programas informáticos. Trabaja con lenguajes de programación y resuelve problemas técnicos complejos. Ocupación de la época actual.</p>"
+        },
+        "CWGogl1rwp2GOuhw": {
+            "name": "Técnico informático",
+            "description": "<p>Diseña, prueba y mantiene hardware y sistemas informáticos. Resuelve problemas técnicos e instala equipos en entornos corporativos o como autónomo. Ocupación de la época actual.</p>"
+        },
+        "RHm2D6WWraaFCXxC": {
+            "name": "Estafador",
+            "description": "<p>Los estafadores suelen ser grandes embaucadores. Trabajando solos o en equipo, se lanzan sobre sus víctimas con elaboradas mentiras y engaños. Requieren gran capacidad de persuasión e improvisación.</p>"
+        },
+        "L284EX0eSg4aWgFA": {
+            "name": "Falsificador de moneda",
+            "description": "<p>Los falsificadores son los artistas del mundo criminal, especializados en falsificar documentos oficiales, escrituras de propiedad y artículos de valor. Trabajan meticulosamente con materiales especializados.</p>"
+        },
+        "Rcq5pHnZXFpPhM1v": {
+            "name": "Vaquero/a",
+            "description": "<p>Los vaqueros trabajan en los ranchos y pastos del Oeste. Algunos son propietarios de sus propias tierras; la mayoría son jornaleros a sueldo. Dominan la equitación y el manejo del ganado.</p>"
+        },
+        "ckKPPU4gZlgVQXb6": {
+            "name": "Artesano",
+            "description": "<p>El artesano domina una técnica concreta —carpintería, herrería, alfarería, etc.— y produce objetos de valor mediante trabajo manual especializado adquirido tras años de aprendizaje y práctica.</p>"
+        },
+        "Vc9hf4vwjlcsX5T2": {
+            "name": "Criminal (autónomo/solitario)",
+            "description": "<p>El criminal autónomo planifica y ejecuta sus delitos sin la seguridad de la organización pero con total libertad de acción. Opera en solitario, asumiendo todos los riesgos y beneficios.</p>"
+        },
+        "XY7rHHnoN1rljvv5": {
+            "name": "Líder de culto",
+            "description": "<p>El líder de culto puede ser un visionario sincero o un manipulador calculador, pero en ambos casos ejerce una influencia desproporcionada sobre sus seguidores, quienes le son completamente devotos.</p>"
+        },
+        "B8XjZeoTpYLi3Rab": {
+            "name": "Desprogramador",
+            "description": "<p>La desprogramación es el acto de persuadir o forzar a una persona para que abandone sus creencias o lealtad a un culto. El desprogramador trabaja con familias preocupadas y expertos en manipulación mental.</p>"
+        },
+        "H4q5GLFNrAX7xZtl": {
+            "name": "Diseñador",
+            "description": "<p>Los diseñadores trabajan en muchos campos, desde la moda hasta el mobiliario. Combinan funcionalidad y estética para crear objetos y experiencias visualmente atractivos y funcionalmente eficaces.</p>"
+        },
+        "iKDCK4NXbgr2Lfz8": {
+            "name": "Diletante",
+            "description": "<p>Los diletantes se mantienen con una herencia, un fondo fiduciario u otra fuente de ingresos. Tienen tiempo libre para dedicarse a aficiones y actividades intelectuales sin preocuparse por el sustento diario.</p>"
+        },
+        "4rQ98UGnWnPJMcgn": {
+            "name": "Buceador",
+            "description": "<p>Los buceadores pueden trabajar en el ejército, las fuerzas del orden o en ocupaciones civiles como la pesca de esponjas, la construcción submarina o el salvamento marino.</p>"
+        },
+        "NQTPSCNC2YWJ3t3Y": {
+            "name": "Médico",
+            "description": "<p>Probablemente médico de cabecera, cirujano u otro especialista, como psiquiatra o forense. Diagnostica y trata enfermedades, lesiones y condiciones de salud diversas con formación universitaria completa.</p>"
+        },
+        "ELduxjfFGW7IrpRg": {
+            "name": "Vagabundo",
+            "description": "<p>A diferencia de alguien que vive en la pobreza, la vida errante del vagabundo es una elección, quizás motivada por el desencanto con las convenciones sociales. Viaja de un lugar a otro sin raíces fijas.</p>"
+        },
+        "BVNwHLo74JyCdGI4": {
+            "name": "Conductor",
+            "description": "<p>Los conductores profesionales pueden trabajar para una empresa, un particular o tener su propio taxi. Son expertos en el manejo de vehículos y conocen bien las rutas urbanas e interurbanas.</p>"
+        },
+        "ah64AhnSXu2EX0pv": {
+            "name": "Editor",
+            "description": "<p>Los editores asignan artículos a los periodistas, escriben editoriales, tratan con los anunciantes y supervisan el presupuesto. Trabajan en periódicos, revistas u otras publicaciones periódicas.</p>"
+        },
+        "kG69CxHfOCzPHaJ7": {
+            "name": "Cargo electo",
+            "description": "<p>Los cargos electos disfrutan de un prestigio acorde con su posición. Desde alcaldes de pequeñas ciudades hasta congresistas, ejercen poder real sobre sus comunidades y tienen obligaciones públicas.</p>"
+        },
+        "rLzlDvT77dj6z3OZ": {
+            "name": "Electricista",
+            "description": "<p>Esta ocupación incluye todos los tipos de oficios que requieren formación especializada. El electricista instala, mantiene y repara sistemas eléctricos en edificios e instalaciones industriales y domésticas.</p>"
+        },
+        "zGnZMkbZfteSbEpj": {
+            "name": "Ingeniero",
+            "description": "<p>Un especialista en dispositivos mecánicos o eléctricos, empleado en una empresa civil o en el ejército. Diseña, construye y mantiene maquinaria, estructuras e infraestructuras de todo tipo.</p>"
+        },
+        "Y9DyYVoWIqWI7AX9": {
+            "name": "Artista de espectáculos",
+            "description": "<p>Esta ocupación puede incluir payaso, cantante, bailarín, cómico, malabarista, músico o cualquier otro artista de espectáculos. Actúa ante el público en teatros, clubes o al aire libre.</p>"
+        },
+        "D1rRx20IVltnfpTi": {
+            "name": "Explorador",
+            "description": "<p>A principios del siglo XX aún quedan zonas inexploradas del mundo. El explorador se aventura en territorios desconocidos en busca de descubrimientos geográficos, arqueológicos y científicos.</p>"
+        },
+        "g2WGHUsK81KIcMbq": {
+            "name": "Granjero",
+            "description": "<p>Un trabajador agrícola que puede ser propietario de las tierras donde cultiva o cría ganado, o empleado en una explotación ajena. Conoce bien los ciclos de la naturaleza y las técnicas agrícolas.</p>"
+        },
+        "lmv1aAGhkQX2vqsK": {
+            "name": "Agente federal",
+            "description": "<p>Existen multitud de agencias de aplicación de la ley federal, desde agentes uniformados del servicio secreto hasta investigadores encubiertos. Son agentes de la ley con amplias facultades de actuación.</p>"
+        },
+        "VGmPaIIL0Fxr4Yqp": {
+            "name": "Perista",
+            "description": "<p>El perista trafica con bienes robados, adquiriendo mercancía sustraída para luego revenderla. Es el eslabón entre el ladrón y el comprador final, operando en las sombras del mundo criminal.</p>"
+        },
+        "esY058PrnAqWuI4r": {
+            "name": "Bombero",
+            "description": "<p>Los bomberos son funcionarios empleados por las comunidades a las que sirven. Trabajan en turnos continuos, durmiendo en las estaciones de bomberos cuando están de guardia y respondiendo a emergencias.</p>"
+        },
+        "gEv6ZEFEBEQMJ0UQ": {
+            "name": "Corresponsal extranjero",
+            "description": "<p>Los corresponsales extranjeros son la élite de los periodistas. Trabajan a sueldo con dietas generosas y viajan al extranjero para cubrir noticias de importancia internacional para sus publicaciones.</p>"
+        },
+        "qkhmfsgkk6sEa3M5": {
+            "name": "Médico forense",
+            "description": "<p>Una ocupación muy especializada. La mayoría de los médicos forenses están empleados por ciudades o estados para investigar muertes sospechosas, realizar autopsias e identificar pruebas médicas.</p>"
+        },
+        "1UfzGP90ax0HgK4J": {
+            "name": "Falsificador",
+            "description": "<p>Los falsificadores son los artistas del mundo criminal, especializados en falsificar documentos oficiales, escrituras de propiedad y artículos de valor. Son pacientes y extremadamente meticulosos.</p>"
+        },
+        "xtaV4xox0rJ7f64F": {
+            "name": "Jugador",
+            "description": "<p>Los jugadores son los dandis del mundo criminal. Bien vestidos, suelen poseer gran encanto personal y una notable habilidad para las matemáticas y la lectura del comportamiento humano.</p>"
+        },
+        "pBOuR3T47cyEkY7u": {
+            "name": "Gánster, Jefe",
+            "description": "<p>Un gánster puede ser el jefe de toda una ciudad o simplemente de un barrio. El jefe dirige las operaciones criminales, gestiona a sus subordinados y ejerce violencia cuando es necesario para mantener el control.</p>"
+        },
+        "ejkS1nvH9oR2EucL": {
+            "name": "Gánster, Subordinado",
+            "description": "<p>Un gánster subordinado ejecuta las órdenes del jefe, realizando las tareas del crimen organizado: cobrar deudas, vigilar territorios y llevar a cabo los trabajos que el jefe no quiere hacer personalmente.</p>"
+        },
+        "lyvIukgBuI5EfmrW": {
+            "name": "Caballero",
+            "description": "<p>Un hombre de buena educación, comportamiento cortés y buena conducta. Por lo general el término se aplica a quienes tienen un cierto nivel de riqueza y una posición social reconocida.</p>"
+        },
+        "fgWQKhzu3YRxIbOC": {
+            "name": "Moll (criminal femenina)",
+            "description": "<p>Una criminal profesional femenina. Mientras muchas son fieramente independientes, algunas están al servicio de un hombre poderoso en el mundo criminal. Son versátiles, valientes y peligrosas.</p>"
+        },
+        "ZCMFr3y00NGEaGoV": {
+            "name": "Pirata informático",
+            "description": "<p>El pirata informático usa ordenadores y redes como medio de protesta política o simplemente para demostrar su habilidad técnica. Es experto en penetrar sistemas de seguridad informática. Ocupación de la época actual.</p>"
+        },
+        "sCTWn4x8yFQZlQdi": {
+            "name": "Vagabundo sin hogar",
+            "description": "<p>Aunque siempre hay personas sin trabajo, el hobo auténtico ha elegido conscientemente una vida nómada, moviéndose de ciudad en ciudad en busca de trabajo temporal y nuevas experiencias.</p>"
+        },
+        "rb76RXfsPRvrFXO1": {
+            "name": "Auxiliar de hospital",
+            "description": "<p>El auxiliar de hospital se encarga de vaciar residuos, limpiar habitaciones, transportar pacientes y realizar otras tareas de mantenimiento bajo la supervisión del personal médico cualificado.</p>"
+        },
+        "4XLbUUHKB6UclBKq": {
+            "name": "Becario / Interno",
+            "description": "<p>Puede ser un estudiante matriculado en una universidad o el empleado de una empresa que recibe un salario mínimo a cambio de formación y experiencia laboral práctica en su campo.</p>"
+        },
+        "D6UbjBTGvK8Dl8b8": {
+            "name": "Periodista",
+            "description": "<p>Usa las palabras para informar y comentar temas e incidentes del día a día. Trabaja bajo presión constante de plazos de entrega, investigando historias y entrevistando fuentes diversas.</p>"
+        },
+        "F7JPY4yRzazWGyYc": {
+            "name": "Juez",
+            "description": "<p>Un funcionario que preside procedimientos legales ante los tribunales, solo o junto a un grupo de pares. Los jueces interpretan la ley y dictan sentencias en procesos civiles y penales.</p>"
+        },
+        "q8AtMRh4kvDswnim": {
+            "name": "Auxiliar de laboratorio",
+            "description": "<p>Trabajando en un entorno científico, el asistente de laboratorio realiza tareas administrativas y experimentales, apoyando al investigador principal en sus análisis y estudios científicos.</p>"
+        },
+        "YS2LGuTYPhSnSqOU": {
+            "name": "Jornalero",
+            "description": "<p>Los jornaleros incluyen trabajadores de fábricas, obreros de obras, estibadores, cuadrillas de carreteras y construcción en general. Realizan trabajo físico duro y a menudo peligroso.</p>"
+        },
+        "ZxBqa37sWpQGhowD": {
+            "name": "Dama",
+            "description": "<p>Una mujer de buena educación, comportamiento cortés y buena conducta. El término se aplica a quienes tienen un cierto nivel de riqueza y posición social reconocida en la sociedad de su tiempo.</p>"
+        },
+        "WeZ7niF5uQ7QHL0h": {
+            "name": "Abogado",
+            "description": "<p>Versado en el derecho del estado en el que ejerce, el abogado actúa como letrado, asesor o defensor en asuntos legales. Puede especializarse en derecho penal, civil, mercantil o internacional.</p>"
+        },
+        "mCoKJ2EUGqYqwAzy": {
+            "name": "Bibliotecario",
+            "description": "<p>Los bibliotecarios trabajan principalmente en instituciones públicas o universidades, responsables de catalogar y organizar los fondos y ayudar a los usuarios a encontrar información y documentación.</p>"
+        },
+        "dYOMhTkLbU2PSPwB": {
+            "name": "Leñador",
+            "description": "<p>El leñador trabaja en condiciones duras, talando árboles para la industria maderera con herramientas pesadas. Posee gran resistencia física y conocimiento práctico del entorno forestal.</p>"
+        },
+        "lPxtvmSB48xrM7ww": {
+            "name": "Criada",
+            "description": "<p>Esta ocupación abarca a quienes están empleados en tareas domésticas como limpieza, cocina y cuidado del hogar. La criada trabaja en casas particulares o establecimientos de hospedaje.</p>"
+        },
+        "HmiaVP0lI0gwaQMx": {
+            "name": "Infante de marina",
+            "description": "<p>Este término se refiere a los rangos de tropa de los Marines. El infante de marina está especialmente entrenado para operaciones anfibias y combate en terrenos difíciles bajo condiciones extremas.</p>"
+        },
+        "1RM9IIkax4j70VGa": {
+            "name": "Mecánico",
+            "description": "<p>Esta ocupación incluye todos los tipos de oficios que requieren formación especializada. El mecánico repara y mantiene motores, vehículos y maquinaria de todo tipo con gran destreza técnica.</p>"
+        },
+        "AIZ5BnKiu7D5786l": {
+            "name": "Oficial militar",
+            "description": "<p>Los oficiales tienen rango de mando y la mayoría de las comisiones exigen educación superior. Dirigen unidades militares y toman decisiones tácticas y estratégicas en tiempos de paz y de guerra.</p>"
+        },
+        "4Y4P0GoxDuzZ5Wf2": {
+            "name": "Montador de maquinaria",
+            "description": "<p>Esta ocupación incluye todos los tipos de oficios que requieren formación especializada. El montador de maquinaria instala y mantiene equipos industriales, molinos y maquinaria de producción.</p>"
+        },
+        "fiTXivNI3vjz2WN9": {
+            "name": "Minero",
+            "description": "<p>El minero extrae minerales y materiales del subsuelo, trabajando en condiciones a menudo peligrosas. Posee conocimientos especializados sobre geología y técnicas de extracción minera.</p>"
+        },
+        "BLKSswuqyvwem181": {
+            "name": "Misionero",
+            "description": "<p>Los misioneros visitan rincones remotos del mundo para difundir su fe. A menudo se convierten en expertos en culturas exóticas y pueden hablar varios idiomas además del propio.</p>"
+        },
+        "GDr2Ri6J2v8EIP7l": {
+            "name": "Alpinista",
+            "description": "<p>La escalada de montaña como deporte se popularizó en el siglo XIX. La mayoría de los escaladores son aficionados de fin de semana; algunos se convierten en guías de montaña profesionales.</p>"
+        },
+        "7Ljt0ZAXIfkoqQnT": {
+            "name": "Conservador de museo",
+            "description": "<p>Un conservador de museo puede ser responsable de una gran institución universitaria o de un pequeño museo privado. Gestiona colecciones de arte, historia o ciencia y organiza exposiciones.</p>"
+        },
+        "JxHvlxOSeqpyqbZs": {
+            "name": "Músico",
+            "description": "<p>Puede tocar en una orquesta, un grupo o en solitario, con cualquier instrumento imaginable. Ganar notoriedad en el negocio de la música es difícil; muchos combinan su arte con otros empleos.</p>"
+        },
+        "bPUQ7mMfHE6uxlQW": {
+            "name": "Enfermero/a",
+            "description": "<p>Los enfermeros son asistentes sanitarios formados que generalmente trabajan en hospitales, residencias o con médicos de cabecera. Administran medicamentos y cuidan a los pacientes con dedicación.</p>"
+        },
+        "W2ho5zKA40L7B6VS": {
+            "name": "Ocultista",
+            "description": "<p>Los ocultistas son estudiosos de los secretos esotéricos y la magia arcana. Creen plenamente en las habilidades paranormales y las investigan o practican, poseyendo bibliotecas de libros raros y controvertidos.</p>"
+        },
+        "5ceXHXRzu4JgP4vO": {
+            "name": "Hombre/mujer de campo",
+            "description": "<p>El entusiasta del aire libre pasa gran parte de su tiempo en la naturaleza, a menudo solo durante semanas enteras. Conoce perfectamente los peligros y recursos del entorno silvestre y natural.</p>"
+        },
+        "t95wO00Nx89b1pqU": {
+            "name": "Parapsicólogo",
+            "description": "<p>Los parapsicólogos no pretenden poseer poderes extraordinarios, sino que dedican sus esfuerzos a estudiar a quienes afirman tenerlos. Investigan fenómenos como la telepatía, la telequinesis y los espíritus.</p>"
+        },
+        "d4iBNk2pgL1h8R7q": {
+            "name": "Farmacéutico",
+            "description": "<p>Los farmacéuticos están sujetos a una regulación estricta y son licenciados por las autoridades sanitarias. Son responsables de la dispensación segura de medicamentos y el asesoramiento farmacológico.</p>"
+        },
+        "fRpyHuEOadDXGMP7": {
+            "name": "Fotógrafo",
+            "description": "<p>La fotografía como forma de arte lleva mucho tiempo entre nosotros. La mayoría de los fotógrafos trabajan como autónomos o en estudios de retrato, aunque algunos trabajan para publicaciones o agencias.</p>"
+        },
+        "v1MhBFORLYSI16ic": {
+            "name": "Fotoperiodista",
+            "description": "<p>Los fotoperiodistas trabajan generalmente como autónomos, documentando noticias y eventos para publicaciones de todo el mundo. Combinan habilidad fotográfica con instinto periodístico.</p>"
+        },
+        "RJxTX6eV7J5HFLi3": {
+            "name": "Piloto",
+            "description": "<p>Los aviadores profesionales pueden estar empleados por empresas de transporte aéreo o trabajar en misiones especiales. Son expertos en la navegación aérea y el manejo de distintos tipos de aeronaves.</p>"
+        },
+        "xwNKEKW2EdlgFWIK": {
+            "name": "Fontanero",
+            "description": "<p>Esta ocupación incluye todos los tipos de oficios que requieren formación especializada. El fontanero instala y repara sistemas de tuberías para agua, gas y drenaje en edificios y viviendas.</p>"
+        },
+        "d4Qw6O4KwtFmBfVN": {
+            "name": "Detective de policía",
+            "description": "<p>El detective de policía puede coordinar personal en investigaciones importantes, pero más a menudo trabaja sobre el terreno, recogiendo indicios e interrogando testigos y sospechosos.</p>"
+        },
+        "HeQnwFWlQvPO5AP4": {
+            "name": "Agente de policía",
+            "description": "<p>El agente de policía trabaja para ciudades, pueblos, condados o policías estatales. Mantiene el orden público, responde a llamadas de emergencia y hace cumplir las leyes locales y nacionales.</p>"
+        },
+        "Ovgy7sxsLCeJtJNu": {
+            "name": "Investigador privado",
+            "description": "<p>El detective privado actúa normalmente en situaciones no policiales, reuniendo información y pruebas para clientes privados. Suele especializarse en infidelidad, localización de personas o fraude corporativo.</p>"
+        },
+        "0xwPOtqNsc09lp1j": {
+            "name": "Profesor universitario",
+            "description": "<p>Los profesores universitarios están empleados por colegios y universidades. Imparten clases, realizan investigación y pueden ser contratados como consultores expertos en sus respectivas áreas de conocimiento.</p>"
+        },
+        "U7A8Zrfbw6ZvdCM9": {
+            "name": "Buscador de oro / Prospector",
+            "description": "<p>Aunque los días de la Fiebre del Oro ya pasaron, el buscador de oro independiente aún existe. Se gana la vida buscando minerales valiosos en lugares remotos, llevando una vida austera y aventurera.</p>"
+        },
+        "wqawmMG4NNh7uBBX": {
+            "name": "Prostituta",
+            "description": "<p>Dependiendo de las circunstancias y el trasfondo, puede ser una cara acompañante de alto nivel o trabajar en los márgenes más sórdidos de la sociedad. Posee habilidades sociales excepcionales.</p>"
+        },
+        "p5SgNatzmr1d1lSR": {
+            "name": "Psiquiatra",
+            "description": "<p>En la época moderna, un psiquiatra es un médico especializado en el diagnóstico y tratamiento de las enfermedades mentales. Puede prescribir medicamentos y tiene autoridad para internar pacientes.</p>"
+        },
+        "mjvM1XdqOi1f1YDi": {
+            "name": "Psicoanalista",
+            "description": "<p>El psicoanálisis es solo una rama de la psicología. El psicoanalista explora el inconsciente del paciente para tratar sus traumas y conflictos internos mediante sesiones regulares de terapia.</p>"
+        },
+        "QPxbhRttJtOGkg6W": {
+            "name": "Psicólogo",
+            "description": "<p>Comúnmente conocidos por la psicoterapia y el asesoramiento, los psicólogos estudian el comportamiento humano y pueden trabajar en clínicas, hospitales, universidades o empresas privadas.</p>"
+        },
+        "Dz1FUVOUASoal6E3": {
+            "name": "Reportero",
+            "description": "<p>Usa las palabras para informar y comentar temas e incidentes del día a día. El reportero investiga historias, entrevista fuentes y trabaja bajo la presión constante de los plazos de entrega.</p>"
+        },
+        "S8j0CHi3V4i0y88x": {
+            "name": "Investigador (académico)",
+            "description": "<p>El mundo académico financia investigación en astronomía, física, geología, química, historia y ciencias sociales. El investigador busca ampliar el conocimiento humano mediante el estudio sistemático.</p>"
+        },
+        "2cAoPPZEX9cgM65m": {
+            "name": "Marinero mercante",
+            "description": "<p>Los marineros mercantes pueden trabajar a bordo de barcos pesqueros, veleros o buques de carga. Conocen bien la navegación y los peligros del mar, así como los puertos de todo el mundo.</p>"
+        },
+        "tieIJ0IWeH6cXu8o": {
+            "name": "Marinero de guerra",
+            "description": "<p>Los marineros de guerra sirven en la armada nacional. Están sujetos a la disciplina militar y pueden ser enviados a cualquier rincón del mundo según las necesidades de la flota.</p>"
+        },
+        "24inapQXsT3t8smn": {
+            "name": "Vendedor",
+            "description": "<p>Una parte integral de muchas empresas. Los vendedores trabajan para promocionar y vender los bienes o servicios de su empleador, poseyendo gran capacidad de comunicación y persuasión.</p>"
+        },
+        "Swts3eAEun40QWK1": {
+            "name": "Científico",
+            "description": "<p>Filósofos naturales que exploran la realidad en busca de conocimiento. Donde la ciencia se aplica a la tecnología, el científico puede convertirse en inventor o innovador que transforma el mundo.</p>"
+        },
+        "Libfg6ZsE67OklvE": {
+            "name": "Secretario/a",
+            "description": "<p>Una posición que va desde el asistente ejecutivo altamente remunerado hasta el mecanógrafo. Las secretarias gestionan la correspondencia, organizan reuniones y apoyan a los directivos en su labor.</p>"
+        },
+        "MR4LMDEsNhsR7Lk1": {
+            "name": "Tendero",
+            "description": "<p>El propietario de una pequeña tienda, puesto de mercado o quizás un restaurante. Generalmente autónomo, conoce bien a su clientela habitual y los secretos del barrio donde trabaja.</p>"
+        },
+        "L7HRb7j1fhcS4pNe": {
+            "name": "Especialista a sueldo",
+            "description": "<p>Esta ocupación incluye todos los tipos de oficios que requieren formación especializada. El especialista a sueldo ofrece sus habilidades concretas al mejor postor, trabajando por proyectos o contratos.</p>"
+        },
+        "KGOOyOPcRji9847k": {
+            "name": "Contrabandista",
+            "description": "<p>El contrabando siempre ha sido un negocio lucrativo y de alto riesgo. El contrabandista suele tener una profesión pública que justifica sus viajes y sirve de tapadera para sus actividades ilícitas.</p>"
+        },
+        "A0UZrHNkrQ3xNFot": {
+            "name": "Soldado",
+            "description": "<p>Este término se refiere a los rangos de tropa del Ejército y los Marines. El soldado sigue órdenes, lucha en combate, mantiene equipos militares y acepta la disciplina castrense.</p>"
+        },
+        "RKq1shiWkTwK5d4m": {
+            "name": "Espía",
+            "description": "<p>Los espías trabajan para el servicio de inteligencia de un estado u organización. Pueden parecer perfectamente respetables en la vida cotidiana mientras recaban información secreta para sus empleadores.</p>"
+        },
+        "eqXC3bmDhp4KJEH3": {
+            "name": "Cantero",
+            "description": "<p>Esta ocupación incluye todos los tipos de oficios que requieren formación especializada. El cantero trabaja la piedra para construir y decorar edificios, monumentos y estructuras diversas.</p>"
+        },
+        "mf9EHucL84qCAJwK": {
+            "name": "Gamberro callejero",
+            "description": "<p>Los gamberros callejeros son típicamente jóvenes delincuentes que buscan la oportunidad de conectar con el crimen organizado. Viven en los márgenes de la sociedad urbana con pocas perspectivas de futuro.</p>"
+        },
+        "FP4zLAhtQCACxhsr": {
+            "name": "Estudiante",
+            "description": "<p>Puede ser un estudiante matriculado en una universidad o el empleado de una empresa que recibe formación. Busca ampliar sus conocimientos y prepararse para su futura carrera profesional.</p>"
+        },
+        "8bITsOfjH6qhA1h6": {
+            "name": "Especialista de cine (doble)",
+            "description": "<p>La industria del cine y la televisión emplea a especialistas para simular caídas desde edificios, persecuciones en coche y otras escenas peligrosas que los actores principales no pueden realizar.</p>"
+        },
+        "UNIAd5jVra1jicGq": {
+            "name": "Taxista",
+            "description": "<p>Los taxistas pueden trabajar para empresas o tener su propio taxi y licencia. Conocen bien la ciudad y sus habitantes, siendo testigos frecuentes de situaciones inusuales e interesantes.</p>"
+        },
+        "60C0q6oLr2l6P7XE": {
+            "name": "Matón",
+            "description": "<p>Ya sean matones, distribuidores callejeros o simples criminales de baja estofa, son los soldados del crimen organizado. Se ganan la vida mediante la violencia, la intimidación y el trabajo sucio.</p>"
+        },
+        "khul89aCMeVZIhJY": {
+            "name": "Miembro de tribu",
+            "description": "<p>En el sentido de la lealtad familiar, el tribalismo está en todas partes. En una tribu, la primacía del grupo sobre el individuo es absoluta. El miembro de tribu vive según sus costumbres ancestrales.</p>"
+        },
+        "uuOawyqsqdpJDtdN": {
+            "name": "Director de funeraria",
+            "description": "<p>Los directores de funeraria gestionan el negocio de los ritos funerarios: preparación de cadáveres, organización de servicios y apoyo emocional a las familias. Tienen acceso privilegiado a los fallecidos.</p>"
+        },
+        "TnQvMpMoUpK8F4Gt": {
+            "name": "Agente de policía uniformado",
+            "description": "<p>El agente de policía uniformado trabaja para ciudades, pueblos, condados y policías estatales. Patrulla las calles, responde a llamadas de emergencia y hace cumplir las leyes locales.</p>"
+        },
+        "vUzuVXCQD03Gzssg": {
+            "name": "Activista sindical",
+            "description": "<p>Los activistas sindicales trabajan incansablemente para mejorar las condiciones laborales y los derechos de los trabajadores. Organizan protestas, negocian convenios y movilizan a la clase trabajadora.</p>"
+        },
+        "RtroJUyuuCJRow9z": {
+            "name": "Ayuda de cámara",
+            "description": "<p>Esta ocupación abarca al servicio doméstico personal. El ayuda de cámara asiste a su empleador en el vestir, los viajes y otros aspectos de la vida cotidiana con discreción y eficiencia.</p>"
+        },
+        "8fbpkxBgJk1ocrVB": {
+            "name": "Camarero",
+            "description": "<p>Sirve a clientes en un hotel, bar u otro establecimiento de comidas o bebidas. Posee buenas dotes sociales, conoce el arte del servicio en mesa y escucha las conversaciones de sus mesas.</p>"
+        },
+        "kgsvcHE3aXioIhvw": {
+            "name": "Camarera",
+            "description": "<p>Sirve a clientes en un hotel, bar u otro establecimiento de comidas o bebidas. Posee buenas dotes sociales, conoce el arte del servicio en mesa y trata a los clientes con amabilidad.</p>"
+        },
+        "ykogllohmTctwDSI": {
+            "name": "Empleado de oficina, auxiliar/ejecutivo",
+            "description": "<p>Esto puede abarcar desde la posición de oficinista de nivel más bajo hasta un cargo directivo. El empleado de oficina gestiona documentación, comunicaciones y procesos administrativos.</p>"
+        },
+        "NpMJ9zt40pUSmNsU": {
+            "name": "Empleado de oficina, mando medio/superior",
+            "description": "<p>Puede ir desde el empleado de oficina de nivel básico hasta un directivo de nivel medio o superior. El mando coordina equipos y recursos para alcanzar los objetivos empresariales marcados.</p>"
+        },
+        "rctMk1bQ9VAmRkQE": {
+            "name": "Luchador",
+            "description": "<p>Los luchadores profesionales son gestionados por promotores, posiblemente respaldados por el crimen organizado. Entrenan intensamente para competir en combates sobre el ring regularmente.</p>"
+        },
+        "SI01D75ZAZsNUpTn": {
+            "name": "Fanático",
+            "description": "<p>Intenso y movido por una visión, el fanático se moviliza por causas que considera justas: políticas, religiosas o sociales. Su determinación lo lleva a sacrificar la comodidad personal por sus ideales.</p>"
+        },
+        "krc1hcrufkAEeoGm": {
+            "name": "Cuidador de zoológico",
+            "description": "<p>Los cuidadores de zoológico son responsables de la alimentación y cuidado de los animales a su cargo. Poseen amplios conocimientos sobre el comportamiento animal y las necesidades de distintas especies.</p>"
+        }
+    }
+}

@@ -3,31 +3,31 @@
     "entries": {
         "nZnYy82HORpUwf2B": {
             "name": "Médico",
-            "description": "<p>El investigador es un médico, enfermero o examinador forense con larga trayectoria.</p>"
+            "description": "<p>El investigador es un médico, enfermero o forense con muchos años de servicio.</p>"
         },
         "LzSy2AoW9pLSxxpX": {
             "name": "Mitos (Creyente)",
-            "description": "<p>El investigador tiene conocimiento de los Mitos de Cthulhu, ya sea de forma académica o a través de experiencias tangibles. Discrecional: el investigador cree en los Mitos.</p>"
+            "description": "<p>El investigador conoce los Mitos de Cthulhu, ya sea desde un punto de vista académico o por experiencia directa. Habla con el Guardián sobre cómo ha llegado a conocer los Mitos de Cthulhu —leyendo libros o por experiencia propia— y anótalo en su trasfondo. Si el conocimiento procede de los libros, decide si el investigador es «creyente» o no.</p>"
         },
         "D1wAII0GJUIFzIZG": {
             "name": "Mitos (No creyente)",
-            "description": "<p>El investigador tiene conocimiento de los Mitos de Cthulhu, ya sea de forma académica o a través de experiencias tangibles. Discrecional: el investigador no cree en los Mitos.</p>"
+            "description": "<p>El investigador conoce los Mitos de Cthulhu, ya sea desde un punto de vista académico o por experiencia directa. Habla con el Guardián sobre cómo ha llegado a conocer los Mitos de Cthulhu —leyendo libros o por experiencia propia— y anótalo en su trasfondo. Si el conocimiento procede de los libros, decide si el investigador es «creyente» o no.</p>"
         },
         "aCI9OTFhTisU9vLF": {
             "name": "Crimen organizado",
-            "description": "<p>El investigador ha pasado la mayor parte de su vida involucrado en el crimen organizado.</p>"
+            "description": "<p>El investigador ha pasado la mayor parte de su vida, si no toda, metido en el crimen organizado.</p>"
         },
         "TD6wqAagiDOYE3A3": {
             "name": "Policía",
-            "description": "<p>El investigador ha servido durante varios años en un cuerpo de policía o se ha retirado de esta profesión.</p>"
+            "description": "<p>El investigador ha servido durante varios años en un cuerpo de policía o se ha retirado de esa profesión.</p>"
         },
         "POltvZsMA8RRJiya": {
             "name": "Guerra (Oficial)",
-            "description": "<p>El investigador ha servido en una de las Fuerzas Armadas durante una guerra —probablemente la Gran Guerra de 1914 a 1918 para ambientaciones de los años 20.</p>"
+            "description": "<p>El investigador ha servido en las Fuerzas Armadas durante una guerra; en el caso de los investigadores de los años 20, probablemente en la Gran Guerra de 1914 a 1918. Se beneficia de esa experiencia, pero también arrastra sus cicatrices.</p>"
         },
         "sn8uVlcx7ITtdVB1": {
             "name": "Guerra (Soldado)",
-            "description": "<p>El investigador ha servido en una de las Fuerzas Armadas durante una guerra —probablemente la Gran Guerra de 1914 a 1918 para ambientaciones de los años 20.</p>"
+            "description": "<p>El investigador ha servido en las Fuerzas Armadas durante una guerra; en el caso de los investigadores de los años 20, probablemente en la Gran Guerra de 1914 a 1918. Se beneficia de esa experiencia, pero también arrastra sus cicatrices.</p>"
         }
     }
 }

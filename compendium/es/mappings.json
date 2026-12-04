@@ -1,6 +1,7 @@
 {
     "Actor": {
-        "description": "system.biography.personalDescription.value"
+        "description": "system.biography.personalDescription.value",
+        "keeper": "system.description.keeper"
     },
     "Item": {
         "specialDescription": "system.description.special",

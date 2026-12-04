@@ -2,6 +2,7 @@
     "label": "Monstruos, Bestias y Dioses Alienígenas",
     "entries": {
         "Va5N1MBO9UmMDMj9": {
+            "name": "Abhoth",
             "description": "<p>Aparentemente no es nativo de este planeta, la forma proteica y la mente cínica de Abhoth sugieren parentesco con Tsathoggua. Las oscuras cavernas donde habita, de las que nunca sale, podrían ser parte de N'Kai, un mundo subterráneo bajo Norteamérica. Algunos informes sitúan estas cavernas directamente bajo la aldea de Dunwich, en Nueva Inglaterra.</p><p>Monstruos obscenos se forman constantemente en la masa gris y se alejan de su progenitor. Los tentáculos de Abhoth atrapan muchos de sus engendros y los devuelve a la masa primordial, pero más consiguen escapar. Si alguien se acerca a Abhoth, los engendros que se desprenden continuamente de su cuerpo se vuelven más numerosos, y pueden hostigar o atacar a los investigadores.</p>",
             "items": {
                 "4xFLLsYM74LYRfO0": {
@@ -15,6 +16,7 @@
             }
         },
         "6Fb1nFtvHcVKBHNU": {
+            "name": "Atlach-Nacha",
             "description": "<p>Atlach-Nacha se asemeja superficialmente a una enorme y repulsiva araña negra peluda con un extraño rostro remotamente humano y pequeños ojos rojos orlados de pelos. Vive bajo tierra, eternamente tejiendo una fantástica red que tiende un puente sobre un abismo de profundidad inconmensurable con fines desconocidos. Los libros antiguos recogen la creencia de que cuando la red esté terminada, llegará el fin del mundo. En el pasado remoto, la morada de Atlach-Nacha estaba muy por debajo del continente de Hiperbórea —la actual Groenlandia—. Ahora puede morar bajo Sudamérica.</p><p>A veces los hechiceros invocan a Atlach-Nacha mediante antiguos conjuros, un enfoque peligroso, pues el dios-araña detesta abandonar su eterna labor de tejer. Los hijos de Atlach-Nacha en las Tierras de los Sueños —llamadas Arañas de Leng— le rinden culto.</p>",
             "items": {
                 "Mx5qMPGDFaT4j8T2": {
@@ -42,6 +44,7 @@
             }
         },
         "YzLKvuwMWiG07DQi": {
+            "name": "Azathoth",
             "description": "<p>Azathoth es el gobernante de los Dioses y ha existido desde el principio del universo. Mora más allá del espacio-tiempo normal, en el centro del universo, donde su cuerpo amorfo se retuerce sin cesar al monótono tañido de una flauta. Los dioses menores danzan inconscientemente alrededor de Azathoth al son de esa misma música. Azathoth es descrito como ciego e idiota, un «caótico monstruo nuclear». Los impulsos de Azathoth son inmediatamente satisfechos por Nyarlathotep.</p><p>Azathoth apenas es adorado, pues el dios no ofrece ni siquiera gratitud a cambio. Generalmente los humanos lo convocan por accidente, provocando así desastre y horror sin querer. Solo los criminalmente dementes adorarían conscientemente a semejante ser.</p>",
             "items": {
                 "R9JsMXsMIt4o2noc": {
@@ -58,6 +61,7 @@
             }
         },
         "yCP9JFgYT1JoKBhO": {
+            "name": "Bast",
             "description": "<p>Bast, la Diosa Gata, es representada como un gato o como una mujer con cabeza de gato. En el Antiguo Egipto se la mostraba a menudo con un sistro en la mano derecha, un escudo coronado con cabeza de leona en la izquierda y un pequeño bolso colgado del brazo izquierdo. También recibe los nombres de Bastet o Ubasti.</p><p>Diosa de la antigua Bubastis, en Egipto, el culto de Bast llegó finalmente a las principales ciudades romanas, incluida Pompeya. Cuando era activamente venerada, era tanto una deidad del hogar como una diosa guerrera leona. Su culto no parece haber sobrevivido entre los humanos, salvo en las Tierras de los Sueños, pero puede que a ella le importe poco. Todos los gatos la veneran en sus salvajes corazones.</p>",
             "items": {
                 "5IB8a3DUSLC7nMiI": {
@@ -74,6 +78,7 @@
             }
         },
         "H8H3ZIkkYhPMeV1L": {
+            "name": "Murciélago grande",
             "description": "<p>El enorme murciélago frugívoro de América Central se congrega por docenas o centenas. Los murciélagos más pequeños comunes en Estados Unidos se reúnen en enormes bandadas de hasta 50.000 individuos en sus cavernas. Los murciélagos de todo el mundo sufren un grave ataque medioambiental por parte de los humanos.</p>",
             "items": {
                 "CKM8YRmL1Eoso1bv": {
@@ -97,6 +102,7 @@
             }
         },
         "UbfIMOOnqSRdR53A": {
+            "name": "Oso",
             "description": "<p>El oso negro es con diferencia el tipo de oso más común en América del Norte. Es el único oso que probablemente se encuentre en el este de los Estados Unidos.</p>",
             "items": {
                 "RoJMNHL3AqhgadOK": {
@@ -133,6 +139,7 @@
             "name": "Bestias"
         },
         "KlDKeDkNYpiODJPI": {
+            "name": "Byakhee",
             "description": "<p>Esta raza interestelar sirve frecuentemente a Hastur el Innombrable y puede ser convocada para participar en rituales. Compuestos de materia convencional, son vulnerables a las armas ordinarias, como las pistolas. Viviendo en el espacio interestelar, los byakhee no tienen bases en la Tierra, pero pueden ser invocados para realizar actos o servir de monturas, transportando a los jinetes por el espacio interestelar.</p>",
             "items": {
                 "8yMyFJ6adXBXUJil": {
@@ -167,6 +174,7 @@
             }
         },
         "KCTduqCryFBtakaU": {
+            "name": "Chaugnar Faugn",
             "description": "<p>Chaugnar Faugn se halla agazapado en una cueva en las montañosas tierras de Asia, guardado día y noche por siervos subhumanos vagamente humanoides que celebran ritos tan horribles que nadie se atreve a describirlos. Generalmente Chaugnar Faugn permanece inmóvil sobre su pedestal, como una grotesca estatua. Las leyendas afirman que algún día llegará el «Acólito Blanco» para trasladar a Chaugnar Faugn a un nuevo territorio.</p><p>Chaugnar Faugn es venerado principalmente por el pueblo subhumano tcho-tcho de la meseta de Tsang. Además, tiene cultos dispersos entre los humanos de Asia Central. Algunos de estos han comenzado a expandirse, como The Blood, que emigró a Montreal, Canadá, en el siglo XVIII.</p>",
             "items": {
                 "LTID6CMAoD24MNxP": {
@@ -183,7 +191,7 @@
                     "specialization": "Combate"
                 },
                 "d2qbRCpCrxFPGYly": {
-                    "name": "Contactar con la Deidad: Chaugnar Faugn"
+                    "name": "Contactar con Chaugnar Faugn"
                 },
                 "fO3S2euLehWtifKG": {
                     "name": "Hipnotizar"
@@ -206,6 +214,7 @@
             }
         },
         "2aWXH4wgcStedERl": {
+            "name": "Chthonian (adulto)",
             "description": "<p>Estas criaturas son como inmensos calamares terrestres; sus cuerpos alargados y vermiformes están recubiertos de baba. Un sonido de cántico les acompaña. Estos poderosos excavadores viven más de mil años y son protectores de sus crías. El ctnoniano más importante es el gigantesco Shudde M'ell.</p><p>Todos los estadios de los ctnoníanos se comunican mediante telepatía y pueden así contactar con otro de su raza en cualquier parte del mundo. Solo los adultos pueden controlar telepáticamente a miembros de otras especies con este poder. Pueden perforar la roca como si fuera mantequilla y no necesitan respirar. Son extremadamente susceptibles al agua; su revestimiento de baba los protege de pequeñas cantidades, pero la inmersión total destruye a un ctnoniano.</p>",
             "items": {
                 "2uY5MEVB56HYKq0j": {
@@ -238,6 +247,7 @@
             }
         },
         "O21wuUAWwMVbMKJ2": {
+            "name": "Color surgido del espacio",
             "description": "<p>Un color es un organismo consciente que se manifiesta como color puro: no es gaseoso, sino incorpóreo. Cuando se mueve, es visible como una mancha amorfa y reluciente de color, rodando y brillando en tonos que no tienen equivalente en el espectro conocido. Cuando se alimenta, la piel y el rostro de su víctima brillan con ese color. Los contadores Geiger registran su presencia como una ráfaga distintiva de radiación.</p><p>Los colores llegan del espacio profundo. Como larva, se infiltra en el ecosistema provocando un crecimiento tremendo pero enfermizo. La fruta sabe amarga. Los insectos y animales nacen deformes. Por las noches, toda la vegetación brilla con el color. Al madurar, el color drena la fuerza vital del área. La luz brillante inhibe a un color; pasa las horas de luz del día en escondites oscuros y fríos, preferiblemente bajo el agua.</p>",
             "items": {
                 "CgJDLl1TmJ05Pkam": {
@@ -259,6 +269,7 @@
             }
         },
         "nAvofYQikhT8U5hh": {
+            "name": "Cóndor",
             "description": "<p>Pájaros comunes como la urraca, el cuervo y la grajilla no suponen normalmente ninguna amenaza para los humanos; sin embargo, en el género de terror estas criaturas a veces se convierten en enemigos. Las aves más grandes pueden suponer posibles amenazas. Solo las aves más grandes atacarán a los humanos, aunque los buitres atacarán a cualquier presa indefensa.</p>",
             "items": {
                 "Z3kNNpJdUjDAJhos": {
@@ -282,6 +293,7 @@
             }
         },
         "rtxbmb0XFeaflIp0": {
+            "name": "Reptante",
             "description": "<p>Un reptante está compuesto por miles de gusanos y larvas. Cada gusano está individualmente vivo y se mueve constantemente, aunque en general mantienen la forma de un cuerpo humano. La masa colectiva de criaturas retorciéndose posee la mente de un hechicero muerto desde hace mucho tiempo, devorado por el maggotoso hordas. La «voluntad» ingerida del mago conduce efectivamente a la masa a actuar colectivamente para realizar actos y acciones.</p>",
             "items": {
                 "El1WVw7mXLtlFOkg": {
@@ -308,6 +320,7 @@
             }
         },
         "FuvVAsB71lD7FwEZ": {
+            "name": "Cocodrilo",
             "description": "<p>El cocodrilo del Nilo, ahora raro en el Nilo inferior pero que todavía se encuentra en África central, Madagascar, Asia tropical y el norte y oeste de Australia. Donde hay agua puede haber cocodrilos. Los cocodrilos comen cualquier cosa que puedan atrapar y acuden en gran número a matar para alimentarse comunitariamente.</p>",
             "items": {
                 "HyeIjrWLjUAlsnYk": {
@@ -339,6 +352,7 @@
             }
         },
         "LMDkv3LwkXbrkOdA": {
+            "name": "Cthugha",
             "description": "<p>Cthugha se parece a una enorme masa ardiente, que varía continuamente de forma. Mora en la estrella Fomalhaut o cerca de ella, desde donde puede ser convocado. Es uno de los Grandes Antiguos más oscuros y remotos. Ningún culto parece estar conectado con Cthugha, aunque en el pasado han existido cultos de fuego dispersos, como la iglesia de Melkart en la antigua Roma. Es servido por entidades conocidas como vampiros de fuego.</p>",
             "items": {
                 "5Ira0osD78jQbFMF": {
@@ -363,6 +377,7 @@
             }
         },
         "9E1sF5UTVZEC4pcm": {
+            "name": "Cyaegha",
             "description": "<p>Cyaegha es una enorme masa negra con un único y descomunal ojo verde esférico. Es posible que la forma de Cyaegha sea simplemente la de ese enorme ojo rodeado de largos tentáculos. Cyaegha es venerado por los habitantes de un pequeño pueblo sobre su lugar de reposo en una remota zona del oeste de Alemania. El culto practica sacrificios humanos; sin embargo, a Cyaegha le importa poco el culto, solo el día de su liberación.</p>",
             "items": {
                 "3MuupDqImgPMZyxf": {
@@ -379,6 +394,7 @@
             }
         },
         "2K7rqwfgB0rh0jr2": {
+            "name": "Daoloth",
             "description": "<p>Un extraño ser geométrico, Daoloth no parece ser particularmente maligno. Vive en algún lugar más allá de nuestro universo, pero puede ser invocado a él. La presencia del dios causa desastre entre los humanos. Si no es cuidadosamente contenido dentro de alguna barrera mágica, su forma se expande y engloba a cualquiera cercano. Los englobados por Daoloth son enviados inmediatamente a mundos distantes y lúgubres o dimensiones alternativas, de las que raramente regresan.</p>",
             "items": {
                 "Vb92H2J78aTyRBA7": {
@@ -395,6 +411,7 @@
             }
         },
         "dM7MfBaWpioNgTfK": {
+            "name": "Retoño oscuro",
             "description": "<p>Estos seres son enormes masas retorciéndose, formadas de tentáculos negros y correosos. Por la superficie de estas cosas hay grandes bocas fruncidas que gotean baba verde. Bajo las criaturas, los tentáculos terminan en pezuñas negras sobre las que estampan. Los monstruos se asemejan vagamente a árboles en silueta —los troncos siendo las patas cortas y las copas representadas por los cuerpos que se ramifican. El conjunto de estas cosas huele a sepultura abierta. Los Retoños Oscuros miden entre 4 y 6 metros de altura.</p><p>Tales entidades son los «jóvenes» referidos en el epíteto de Shub-Niggurath, «Cabra Negra del Bosque con Mil Jóvenes». Actúan como intermediarios de Shub-Niggurath en la aceptación de sacrificios y la propagación de su fe.</p>",
             "items": {
                 "4vwsD6w4F7yJjGcs": {
@@ -432,7 +449,8 @@
             }
         },
         "5RMCNzQqGc4ALog0": {
-            "description": "<p>Los híbridos de Hombre Marino son la progenie del apareamiento entre hombres marinos y humanos. Aunque la descendencia de tales uniones suele nacer como humanos normales, los cambios en apariencia y fisiología tienden a ocurrir en la adolescencia tardía —comúnmente conocido como el «Aspecto de Innsmouth». En la madurez, la mayoría de los híbridos muestran alguna forma de deformidad grave y se retiran a la privacidad de sus hogares con persianas cerradas. En pocos años, el híbrido sufre la transformación final en un hombre marino.</p>",
+            "name": "Híbrido de profundo",
+            "description": "<p>Los híbridos de profundo son la progenie del apareamiento entre hombres marinos y humanos. Aunque la descendencia de tales uniones suele nacer como humanos normales, los cambios en apariencia y fisiología tienden a ocurrir en la adolescencia tardía —comúnmente conocido como el «Aspecto de Innsmouth». En la madurez, la mayoría de los híbridos muestran alguna forma de deformidad grave y se retiran a la privacidad de sus hogares con persianas cerradas. En pocos años, el híbrido sufre la transformación final en un hombre marino.</p>",
             "items": {
                 "5kGqc2tO21htLUYP": {
                     "name": "Combate (Combate)",
@@ -473,6 +491,7 @@
             }
         },
         "gqw0ahykcTmd5IFG": {
+            "name": "Profundo",
             "description": "<p>Los hombres marinos son una raza anfíbia que sirve principalmente a Cthulhu y a dos seres conocidos como el Padre Dagon y la Madre Hydra. Encerrados en las atemporales profundidades del mar, sus vidas alienígenas y arrogantes son fríamente bellas, increíblemente crueles y efectivamente inmortales. Son una raza marina, desconocida en entornos de agua dulce, y globalmente tienen muchas ciudades, todas sumergidas bajo las olas. Los hombres marinos pueden ser adorados por humanos con quienes se reproducen regularmente, pues son inmortales a menos que sean asesinados.</p>",
             "items": {
                 "Fk2S9P15PrC0GWzA": {
@@ -497,6 +516,7 @@
             }
         },
         "3ibxEojEtzDhdanl": {
+            "name": "Dhole",
             "description": "<p>Los Dholes son gigantescas horrores excavadores con forma de gusano. No son nativos de la Tierra y ninguno parece haber sido traído aquí más que por breves períodos, afortunadamente, pues parecen haber socavado y arrasado varios otros mundos. No les gusta la luz, aunque no les daña visiblemente. Solo raramente se ven a la luz del día, y entonces solo en planetas que han conquistado completamente. Pueden existir alguna relación desconocida entre los dholes y los ctnoníanos.</p>",
             "items": {
                 "0EOXNsrA2LQxF24E": {
@@ -531,7 +551,8 @@
             }
         },
         "f1b6jvkUHjpVbAKZ": {
-            "description": "<p>Los Vagabundos Dimensionales son seres horriblemente delgados y con garras que pueden arrastrarse a través de las dimensiones. Su aspecto es vagamente humanoide pero profundamente perturbador. Son capaces de transportar a otros seres consigo al viajar entre dimensiones, lo que los hace especialmente peligrosos si logran agarrar a una víctima. Suelen servir a hechiceros del Mythos que los han sometido mediante pactos oscuros.</p>",
+            "name": "Vagabundo dimensional",
+            "description": "<p>Los Vagabundos Dimensionales son seres horriblemente delgados y con garras que pueden arrastrarse a través de las dimensiones. Su aspecto es vagamente humanoide pero profundamente perturbador. Son capaces de transportar a otros seres consigo al viajar entre dimensiones, lo que los hace especialmente peligrosos si logran agarrar a una víctima. Suelen servir a hechiceros de los Mitos que los han sometido mediante pactos oscuros.</p>",
             "items": {
                 "0COMf8D0MXvTAp2g": {
                     "name": "40% de probabilidades de conocer 1D3 hechizos"
@@ -555,7 +576,8 @@
             }
         },
         "HhYvcg55ohWoq70Y": {
-            "description": "<p>Los perros domésticos son generalmente dóciles y no agresivos hacia los humanos salvo que sean criados o entrenados para la agresión, o se encuentren en circunstancias extremas. Los perros salvajes o asilvestrados pueden ser más peligrosos, especialmente en manadas. En las historias de horror, los perros a veces actúan bajo la influencia de fuerzas sobrenaturales o han sido corrompidos por el contacto con el Mythos.</p>",
+            "name": "Perro",
+            "description": "<p>Los perros domésticos son generalmente dóciles y no agresivos hacia los humanos salvo que sean criados o entrenados para la agresión, o se encuentren en circunstancias extremas. Los perros salvajes o asilvestrados pueden ser más peligrosos, especialmente en manadas. En las historias de horror, los perros a veces actúan bajo la influencia de fuerzas sobrenaturales o han sido corrompidos por el contacto con los Mitos.</p>",
             "items": {
                 "2oelAWfK1Eg3wg5i": {
                     "name": "Esquivar",
@@ -583,6 +605,7 @@
             }
         },
         "vC0o6TEGdwzLPnzX": {
+            "name": "Eihort",
             "description": "<p>Eihort es un dios pálido y ovalado que vive en los túneles subterráneos bajo Inglaterra. Es adorado por los habitantes de una ciudad debajo del campo inglés. A quienes entran en su presencia les ofrece un «trato»: convertirse en huésped de las crías de Eihort, que se incubarán en el cuerpo del huésped hasta que sean lo suficientemente grandes como para eclosionar, momento en el que el huésped muere. Si el trato es rechazado, Eihort ataca. Hay cultos en varias ciudades inglesas.</p>",
             "items": {
                 "30OcIAlI2t72wfyr": {
@@ -606,13 +629,13 @@
                     "name": "Mordisco"
                 },
                 "fo1NHp0FHrvExW20": {
-                    "name": "Crear Portal"
+                    "name": "Crear portal"
                 },
                 "iZhekrwp7b5gC7f5": {
-                    "name": "Invocar/Atar Ghoul"
+                    "name": "Invocar/Atar gul"
                 },
                 "jIgWbgbMPUnL3jz5": {
-                    "name": "Nublar la Memoria"
+                    "name": "Nublar la memoria"
                 },
                 "mcEXS7RZ1WgruR4Q": {
                     "name": "Combate (Aplastamiento)",
@@ -627,7 +650,8 @@
             }
         },
         "0V69zQyKMkD9fVr2": {
-            "description": "<p>Las Cosas Ancestrales son seres con forma de barril de unos 1,8 metros de altura. En cierto momento del pasado remoto de la Tierra, las Cosas Ancestrales establecieron una civilización en este planeta y crearon la vida en él, incluyendo a los shoggoths. Son altamente inteligentes, viviendo en ciudades subterráneas y submarinas. Lucharon guerras contra los Grandes Antiguos y contra otras razas. Su civilización fue destruida principalmente por los shoggoths, que se rebelaron contra ellos. Algunos pueden aún sobrevivir en las profundidades del océano Antártico.</p>",
+            "name": "Antiguo",
+            "description": "<p>Los antiguos son seres con forma de barril de unos 1,8 metros de altura. En cierto momento del pasado remoto de la Tierra, los antiguos establecieron una civilización en este planeta y crearon la vida en él, incluyendo a los shoggoths. Son altamente inteligentes, viviendo en ciudades subterráneas y submarinas. Lucharon guerras contra los Grandes Antiguos y contra otras razas. Su civilización fue destruida principalmente por los shoggoths, que se rebelaron contra ellos. Algunos pueden aún sobrevivir en las profundidades del océano Antártico.</p>",
             "items": {
                 "9GBIfgCjPEM8guEx": {
                     "name": "Combate (Combate)",
@@ -651,6 +675,7 @@
             }
         },
         "CBx3KgUz5bPOHXYD": {
+            "name": "Padre Dagón",
             "description": "<p>El Padre Dagon y la Madre Hydra son los señores de los hombres marinos. Son enormes, similares a los hombres marinos pero mucho mayores. Su tamaño y poder los hacen entidades casi divinas. Son venerados por los hombres marinos y por los humanos que han establecido lazos con esa raza. El Padre Dagon es convocado cerca del océano o mar salado, preferiblemente a medianoche durante la marea alta.</p>",
             "items": {
                 "48ULozxbvsuu3NM8": {
@@ -672,6 +697,7 @@
             }
         },
         "S9V1SyLkbITEgeu8": {
+            "name": "Vampiro de fuego",
             "description": "<p>Los vampiros de fuego son entidades de llama y electricidad que sirven a Cthugha. Son convocados junto con Cthugha o por separado. Aparecen como masas brillantes de llama o energía eléctrica. Son especialmente peligrosos en entornos inflamables o cerca de materiales combustibles. Atacan quemando y fulminando a sus víctimas. No tienen forma física en el sentido convencional y solo pueden ser dañados por magia o por ciertos métodos rituales.</p>",
             "items": {
                 "A81rmxrl6U8T7lU0": {
@@ -693,6 +719,7 @@
             }
         },
         "g39NbeEXV4e89hOS": {
+            "name": "Pólipo volante",
             "description": "<p>Los Polipos Voladores son seres parcialmente físicos y parcialmente incorpóreos que habitaron la Tierra antes de que los humanos llegaran. Fueron aplastados por la Gran Raza de Yith pero algunos sobreviven en cavernas profundas. Son invisibles la mayor parte del tiempo, aunque pueden hacerse visibles a voluntad. Producen potentes vientos y pueden controlar el clima. Son particularmente temibles porque atacan usando presión de viento invisible que puede aplastarte aunque no los veas.</p>",
             "items": {
                 "BgYuRA8UdZHwcMxM": {
@@ -725,6 +752,7 @@
             }
         },
         "B0UPm9geECG1ZTko": {
+            "name": "Semilla informe",
             "description": "<p>Los Engendros Sin Forma son siervos y guardianes de Tsathoggua. Son masas de oscuridad que pueden tomar cualquier forma imaginable. Sin forma definida, pueden convertirse en una mancha negra en el suelo, en una nube de oscuridad, o en una criatura reconocible. Son prácticamente imposibles de matar con medios físicos convencionales, pues su cuerpo se reforma continuamente. Se encuentran principalmente en templos y santuarios dedicados a Tsathoggua.</p>",
             "items": {
                 "ECAhYXLnzRsk8Ob9": {
@@ -757,7 +785,8 @@
             }
         },
         "TpvZYnyNpJU4V5Tg": {
-            "description": "<p>Los Ghasts son grandes criaturas que viven en los Reinos de los Sueños, específicamente en las Tierras del Crepúsculo. Se parecen vagamente a los ghouls pero son más grandes y más bestiales. Se mueven sobre dos patas delanteras cuando el terreno es irregular. Son absolutamente incapaces de tolerar la luz y se destruyen instantáneamente si son expuestos a ella. Los ghasts cazan manadas de zhorgs en los túneles bajo la Tierra de los Sueños y atacan a otros seres cuando tienen hambre.</p>",
+            "name": "Ghast",
+            "description": "<p>Los Ghasts son grandes criaturas que viven en los Reinos de los Sueños, específicamente en las Tierras del Crepúsculo. Se parecen vagamente a los gules pero son más grandes y más bestiales. Se mueven sobre dos patas delanteras cuando el terreno es irregular. Son absolutamente incapaces de tolerar la luz y se destruyen instantáneamente si son expuestos a ella. Los ghasts cazan manadas de zhorgs en los túneles bajo la Tierra de los Sueños y atacan a otros seres cuando tienen hambre.</p>",
             "items": {
                 "382IchAte4lM16W2": {
                     "name": "Esquivar",
@@ -780,6 +809,7 @@
             }
         },
         "B9j3jsOIq4eLIX2L": {
+            "name": "Ghatanothoa",
             "description": "<p>Ghatanothoa fue aprisionado bajo el volcán de Mu hace millones de años. Cualquiera que contemple directamente a Ghatanothoa es petrificado —el cuerpo se convierte en una cáscara rígida, aunque la mente permanece viva dentro durante siglos. Solo una imagen de Ghatanothoa puede proporcionar protección, aunque el proceso de crearla es tan peligroso como contemplar al ser mismo. Ghatanothoa es adorado por los descendientes de los habitantes de Mu.</p>",
             "items": {
                 "8zSsGQUFa1PKCKLU": {
@@ -796,6 +826,7 @@
             }
         },
         "aRNdfXgur1Q5Ei1j": {
+            "name": "Fantasma",
             "description": "<p>Cada fantasma debe ser elaborado por el Guardián para adaptarse a las circunstancias del escenario. Los fantasmas generalmente poseen solo INT y POD, apareciendo como formas tenues y neblinosas. Rondan ciertos lugares o personas específicas. Son los espíritus de los muertos que no han encontrado descanso, generalmente debido a algún trauma, crimen no resuelto, o vínculo fuerte con el mundo de los vivos. Sus capacidades varían enormemente según su naturaleza y el poder del hechicero que los creó.</p>",
             "items": {
                 "8wiJccRyqYrKzJus": {
@@ -809,7 +840,8 @@
             }
         },
         "Q76HXd9NdBzVOrOa": {
-            "description": "<p>Estas figuras raramente son completamente humanas, pero a menudo se aproximan a la humanidad en diferentes grados. La mayoría de los cuerpos, aunque aproximadamente bípedos, tienen una inclinación hacia adelante y un aspecto vagamente canino. La textura de la piel recuerda a la de los reptiles. Los ghouls viven en necrópolis, catacumbas y tumbas, alimentándose de cadáveres. Su mente es inquietante pero inteligente. Son criaturas del Mythos que alguna vez pudieron haber sido humanas.</p>",
+            "name": "Gul",
+            "description": "<p>Estas figuras raramente son completamente humanas, pero a menudo se aproximan a la humanidad en diferentes grados. La mayoría de los cuerpos, aunque aproximadamente bípedos, tienen una inclinación hacia adelante y un aspecto vagamente canino. La textura de la piel recuerda a la de los reptiles. Los gules viven en necrópolis, catacumbas y tumbas, alimentándose de cadáveres. Su mente es inquietante pero inteligente. Son criaturas de los Mitos que alguna vez pudieron haber sido humanas.</p>",
             "items": {
                 "3VeWSLVcMIqdCuyL": {
                     "name": "Sigilo",
@@ -875,6 +907,7 @@
             }
         },
         "ouIyeqJf8nzCEjPv": {
+            "name": "Gnoph-Keh",
             "description": "<p>Gnoph-Keh es la criatura mítica peluda de los hielos de Groenlandia, que camina a veces sobre dos patas, a veces sobre cuatro y a veces sobre seis. En épocas anteriores se decía que dormía bajo las dunas de nieve ártica. Los gnoph-keh son criaturas del Ártico y de regiones de hielo similares. Atacan a los humanos que se adentran en su territorio. Pueden invocar ventiscas y tormentas de nieve para dificultar las acciones de sus enemigos.</p>",
             "items": {
                 "0KSHTJp6hZiicWMW": {
@@ -914,13 +947,14 @@
             }
         },
         "eGHAHtcSeXGOQjnZ": {
+            "name": "Gran Cthulhu",
             "description": "<p>Un monstruo de contorno vagamente antropoide, pero con una cabeza como de pulpo cuyo rostro es una masa de tentáculos, un cuerpo escamoso y parecido al caucho, garras prodigiosas en las patas traseras y delanteras y alas largas y estrechas. Cthulhu yace muerto pero soñando en su casa de piedra en la ciudad sumergida de R'lyeh. Cuando las estrellas estén en la posición correcta, R'lyeh se alzará de los mares y Cthulhu se levantará para reclamar su reinado sobre la Tierra.</p><p>El culto de Cthulhu está difundido por todo el mundo, con devotos tanto entre humanos como entre hombres marinos. Sus seguidores esperan el regreso de su dios con devoción fanática. Cthulhu puede comunicarse telepáticamente con personas sensibles a través del espacio cósmico, especialmente durante el sueño.</p>",
             "items": {
                 "SuBPzY0QOsDZKhLt": {
                     "name": "Combate"
                 },
                 "evd2cmeAxenIg9gM": {
-                    "name": "Contactar con la Deidad: Cthulhu"
+                    "name": "Contactar con Cthulhu"
                 },
                 "fIjVI679Yjsxy9W0": {
                     "name": "Arrastrar (mnvr)"
@@ -931,14 +965,15 @@
                     "specialization": "Combate"
                 },
                 "uK44vP1hFuAH3rKK": {
-                    "name": "Contactar con Hombre Marino"
+                    "name": "Contactar con un profundo"
                 },
                 "zTKpoCyQgTkOtZ5S": {
-                    "name": "Conoce cientos de hechizos (excepto Invocar/Atar Nightgaunt y Contactar con Nodens)"
+                    "name": "Conoce cientos de hechizos (excepto Convocar/Atar a un ángel descarnado de la noche y Contactar con Nodens)"
                 }
             }
         },
         "ysElgyY80K69FRwY": {
+            "name": "Gran Raza de Yith",
             "description": "<p>Los Grandes de Yith son conos iridiscentes de unos tres metros de altura y tres metros de anchura en la base, compuestos de alguna materia acanalada, escamosa y semi-elástica. De sus vértices sobresalen cuatro miembros cilíndricos y flexibles, cada uno terminado en diferentes órganos. Son los maestros del tiempo, capaces de proyectar sus mentes hacia atrás y hacia adelante a través del tiempo y del espacio. Fueron los señores de la Tierra hace cientos de millones de años, antes de ser destruidos por los Polipos Voladores.</p>",
             "items": {
                 "1ohDZ8XeJXjK4rdz": {
@@ -988,6 +1023,7 @@
             }
         },
         "eIn8CPaaO4En0O39": {
+            "name": "Hastur el Innombrable",
             "description": "<p>Hastur el Innombrable es uno de los Grandes Antiguos más misteriosos. Se le asocia con el signo amarillo, con Carcosa y con el Rey de Amarillo. Sus manifestaciones son variadas e impredecibles. A veces es descrito como un ser acuático titánico; otras, como una entidad nebulosa de poder inconmensurable. Su nombre mismo es peligroso de pronunciar en voz alta. Los byakhee le sirven fielmente.</p>",
             "items": {
                 "QiyD6cg187djfa9R": {
@@ -1008,7 +1044,7 @@
                     "name": "Atar a Byakhee"
                 },
                 "stMkNes4TBi4KUit": {
-                    "name": "Elaborar Hidromiel Espacial"
+                    "name": "Fabricar hidromiel espacial"
                 },
                 "vhMvwR4clhRYwmXD": {
                     "name": "Todos los hechizos Convocar/Contactar"
@@ -1035,7 +1071,8 @@
             }
         },
         "MLN4FwlkVh3VVyMi": {
-            "description": "<p>Los Sabuesos de Tindalos son seres que existen en los ángulos del tiempo, en lugares donde el tiempo dobla y se pliega. Son delgados y hambrientos, con cuerpos angulosos y lenguas alargadas que secretan un líquido negro. Pueden detectar a cualquier ser humano que haya viajado mentalmente a través del tiempo y lo persiguen a través de los ángulos del espacio hasta el presente. No pueden existir en espacios curvos; solo a través de ángulos pueden manifestarse.</p>",
+            "name": "Perro de Tíndalos",
+            "description": "<p>Los perros de Tíndalos son seres que existen en los ángulos del tiempo, en lugares donde el tiempo dobla y se pliega. Son delgados y hambrientos, con cuerpos angulosos y lenguas alargadas que secretan un líquido negro. Pueden detectar a cualquier ser humano que haya viajado mentalmente a través del tiempo y lo persiguen a través de los ángulos del espacio hasta el presente. No pueden existir en espacios curvos; solo a través de ángulos pueden manifestarse.</p>",
             "items": {
                 "6HiC3tq5s4XCWSmV": {
                     "name": "Combate (Lengua)",
@@ -1064,7 +1101,8 @@
             }
         },
         "rIcT5dVQfYU6fuL3": {
-            "description": "<p>Los Horrores Cazadores son criaturas voladoras enormes de tipo víbora con cabezas curiosamente distorsionadas y apéndices grotescamente grandes con garras, que se sostienen con facilidad mediante sus alas negras y gomosas. Son siervos de Nyarlathotep y son convocados por aquellos que invocan a ese dios exterior. Atacan con sus poderosas garras y pueden llevarse a las víctimas en vuelo.</p>",
+            "name": "Horrendo cazador",
+            "description": "<p>Los horrendos cazadores son criaturas voladoras enormes de tipo víbora con cabezas curiosamente distorsionadas y apéndices grotescamente grandes con garras, que se sostienen con facilidad mediante sus alas negras y gomosas. Son siervos de Nyarlathotep y son convocados por aquellos que invocan a ese dios exterior. Atacan con sus poderosas garras y pueden llevarse a las víctimas en vuelo.</p>",
             "items": {
                 "5gEMOBSMoMQdSnT9": {
                     "name": "Sigilo",
@@ -1098,6 +1136,7 @@
             }
         },
         "vYAuJivMoUN5KTVM": {
+            "name": "Insecto de Shaggai",
             "description": "<p>Los Insectos de Shaggai son seres de aspecto insectoide que llegaron a la Tierra desde el planeta Shaggai, destruido por una catástrofe cósmica. Son diminutos pero increíblemente inteligentes. Pueden poseer mentes humanas y a veces utilizan a los humanos como huéspedes involuntarios. Tienen ojos enormes sin párpados que miran con odio, y zarcillos articulados. Su culto en la Tierra tiene algunos seguidores que los adoran como dioses.</p>",
             "items": {
                 "47YeUPedQrMjpn71": {
@@ -1106,7 +1145,7 @@
                     "specialization": "Combate"
                 },
                 "7KbK8Pa2fNPcQ4NS": {
-                    "name": "Convocar a Azathoth"
+                    "name": "Llamar a Azathoth"
                 },
                 "JBJAaeXqsWSOvdlx": {
                     "name": "Fusión"
@@ -1130,6 +1169,7 @@
             }
         },
         "ptQP2ixyKSguIJ2x": {
+            "name": "Ithaqua",
             "description": "<p>Ithaqua, el Que Camina con el Viento, es un ser colosal que parece vagamente humano pero inconmensurablemente mayor. Se lo ve en las noches de invierno ártico, caminando por las tormentas de nieve. Es uno de los Grandes Antiguos asociados con el frío y el hielo. Puede transportar a sus víctimas a través del viento a grandes distancias o llevarlas a mundos extraños y fríos. Tiene cultos entre las tribus árticas que lo temen y veneran.</p>",
             "items": {
                 "4XG9CMuaPd18JCyG": {
@@ -1183,6 +1223,7 @@
             }
         },
         "LmwslHoP8h6KNN3P": {
+            "name": "Lloigor",
             "description": "<p>Los Lloigor son seres invisibles que llegaron de las estrellas hace eones. Aunque invisibles para el ojo humano ordinario, pueden manifestarse en forma física cuando lo desean, generalmente como dragones o lagartos gigantes. Su presencia drena la fuerza vital de las personas y animales cercanos. Su culto existe en zonas remotas del País de Gales y en otros lugares del mundo. Son caprichosos y potencialmente peligrosos de contactar.</p>",
             "items": {
                 "5BzJRCjsWxLuT46d": {
@@ -1204,6 +1245,7 @@
             }
         },
         "rzPAFPwkWGQsNTb6": {
+            "name": "Mi-go",
             "description": "<p>Son criaturas rosadas de unos metro y medio de longitud; con cuerpos crustáceos que llevan enormes pares de aletas dorsales o alas membranosas y varios conjuntos de miembros articulados, y con una especie de cabeza ovalada y convoluta con muchos apéndices cortos. Los Mi-Go son la raza de Yuggoth (Plutón). Son altamente tecnológicos, con una civilización avanzada basada en la biotecnología. Minan la Tierra en busca de ciertos minerales raros. Pueden extraer cerebros humanos y preservarlos en cilindros metálicos.</p>",
             "items": {
                 "6Snz1aE8jsLC7Ffv": {
@@ -1228,6 +1270,7 @@
             }
         },
         "UkMcPJp3mnMv64ee": {
+            "name": "Madre Hidra",
             "description": "<p>La Madre Hydra y el Padre Dagon son los señores de los hombres marinos. Son enormes, similares a los hombres marinos pero mucho mayores. Forman junto con Dagon la trinidad divina de la raza de los hombres marinos. La Madre Hydra es especialmente asociada con la reproducción y la continuidad de la raza de los profundos. Debe ser convocada cerca del océano, preferiblemente a medianoche durante la marea alta.</p>",
             "items": {
                 "48ULozxbvsuu3NM8": {
@@ -1279,6 +1322,7 @@
             "name": "Monstruos de los Mitos"
         },
         "1fuBCHHLoF9pGisf": {
+            "name": "Ángel descarnado de la noche",
             "description": "<p>Criaturas negras impactantes e inelegantes con superficies lisas, aceitosas, como de ballena, cuernos desagradables que se curvaban el uno hacia el otro, alas de murciélago cuyo batir no hacía ningún ruido, garras prehensiles feas y una cola con gancho. Los nightgaunts no tienen rostro —donde debería estar hay solo una superficie lisa y negra. Son siervos de Nodens y llevan a los que los ofenden al vacío oscuro del espacio exterior.</p>",
             "items": {
                 "2ic0kl1DykaaU48n": {
@@ -1313,7 +1357,8 @@
             }
         },
         "McdaXeBamthjVNVU": {
-            "description": "<p>Nodens es una divinidad antigua del mar y la caza. Se lo asocia con el mar y con las mareas, y sus siervos incluyen los nightgaunts. A diferencia de los Grandes Antiguos, Nodens parece ser benigno hacia la humanidad o al menos indiferente. Aparece raramente y solo en lugares remotos y despoblados. Ocasionalmente ayuda a humanos que luchan contra el Mythos, aunque sus motivaciones son insondables. Responde raramente a las invocaciones y solo cuando le place.</p>",
+            "name": "Nodens",
+            "description": "<p>Nodens es una divinidad antigua del mar y la caza. Se lo asocia con el mar y con las mareas, y sus siervos incluyen los nightgaunts. A diferencia de los Grandes Antiguos, Nodens parece ser benigno hacia la humanidad o al menos indiferente. Aparece raramente y solo en lugares remotos y despoblados. Ocasionalmente ayuda a humanos que luchan contra los Mitos, aunque sus motivaciones son insondables. Responde raramente a las invocaciones y solo cuando le place.</p>",
             "items": {
                 "4tMvIhO91HGNB0gA": {
                     "name": "puede invocar a otros siervos a razón de uno por punto de magia gastado"
@@ -1330,8 +1375,8 @@
             }
         },
         "YGTyl0eQdv4RBY7t": {
-            "name": "Nyarlathotep (Forma Humana)",
-            "description": "<p>Nyarlathotep es el mensajero, corazón y alma de los Dioses. Es el único que tiene una verdadera personalidad, y afirma tener mil formas diferentes. Para él, causar locura e insanidad es más importante y placentero que la mera muerte o destrucción. En forma humana adopta la apariencia del Faraón Negro —una figura alta y esbelta con el joven rostro de un faraón antiguo, vistiendo ropas prismáticas y coronado con una corona pschent que brilla con luz inherente.</p><p>Nyarlathotep es conocido y temido por todas las especies del Mythos. En forma humana puede intentar corromper o engañar a sus enemigos apareciendo como un amigo, siendo generalmente reacio a revelar sus poderes sobrenaturales a menos que sea presionado.</p>",
+            "name": "Nyarlathotep (forma humana)",
+            "description": "<p>Nyarlathotep es el mensajero, corazón y alma de los Dioses. Es el único que tiene una verdadera personalidad, y afirma tener mil formas diferentes. Para él, causar locura e insanidad es más importante y placentero que la mera muerte o destrucción. En forma humana adopta la apariencia del Faraón Negro —una figura alta y esbelta con el joven rostro de un faraón antiguo, vistiendo ropas prismáticas y coronado con una corona pschent que brilla con luz inherente.</p><p>Nyarlathotep es conocido y temido por todas las especies de los Mitos. En forma humana puede intentar corromper o engañar a sus enemigos apareciendo como un amigo, siendo generalmente reacio a revelar sus poderes sobrenaturales a menos que sea presionado.</p>",
             "items": {
                 "1Tf5Mg9Pjq7X6UtJ": {
                     "name": "Combate"
@@ -1350,19 +1395,19 @@
                     "specialization": "Combate"
                 },
                 "RsA9gXk24ARc2ZNK": {
-                    "name": "conoce todos los hechizos del Mito"
+                    "name": "conoce todos los hechizos de los Mitos"
                 },
                 "lMF57MOiWxpDI07e": {
-                    "name": "puede invocar un shantak, un horror cazador o un servidor de los Dioses Exteriores al coste de un único punto de magia"
+                    "name": "puede invocar un shantak, un horror cazador o un servidor de los Otros Dioses al coste de un único punto de magia"
                 }
             }
         },
         "eySYA5S3TaOI8FPh": {
-            "name": "Nyarlathotep (Forma Monstruosa)",
+            "name": "Nyarlathotep (forma monstruosa)",
             "description": "<p>Nyarlathotep en forma monstruosa es una aberración de tentáculos y garras que desafía cualquier descripción coherente. Entre sus formas más conocidas se encuentran la Lengua Sangrienta —un monstruo enorme con apéndices con garras y un único tentáculo rojo sangre en lugar de rostro—, el Acechador en la Oscuridad —negro y alado, con un ojo rojizo de tres lóbulos, incapaz de soportar la luz—, y la Mujer Hinchada —una colosal mujer cuyo cuerpo se convulsiona con numerosos tentáculos.</p>",
             "items": {
                 "5ipF98N2vy91W66z": {
-                    "name": "conoce todos los hechizos del Mito"
+                    "name": "conoce todos los hechizos de los Mitos"
                 },
                 "8J6Wpco0NJ3FK0jS": {
                     "name": "Combate (Combate)",
@@ -1373,7 +1418,7 @@
                     "name": "Combate"
                 },
                 "LaKgvZDV5u4XnM55": {
-                    "name": "puede invocar un shantak, un horror cazador o un servidor de los Dioses Exteriores al coste de un único punto de magia"
+                    "name": "puede invocar un shantak, un horror cazador o un servidor de los Otros Dioses al coste de un único punto de magia"
                 },
                 "keXszecSyT6maOBh": {
                     "name": "puede invocar monstruos a razón de 1 punto de magia por cada 5 puntos de POD del monstruo"
@@ -1381,10 +1426,11 @@
             }
         },
         "Q4kFUTU9TKNQudM5": {
-            "description": "<p>Nyogtha es una deidad menor que supuestamente habita en cavernas subterráneas en la Tierra. Puede estar relacionado con Cthulhu. Nyogtha se parece a una mancha de oscuridad viviente que puede proyectar tentáculos o pseudópodos negros a voluntad. Tiene pocos adoradores, principalmente brujas y sus semejantes. A veces les enseña hechizos a cambio de sacrificios y POD. En las Tierras de los Sueños, Nyogtha es adorado por una banda de ghouls.</p>",
+            "name": "Nyogtha",
+            "description": "<p>Nyogtha es una deidad menor que supuestamente habita en cavernas subterráneas en la Tierra. Puede estar relacionado con Cthulhu. Nyogtha se parece a una mancha de oscuridad viviente que puede proyectar tentáculos o pseudópodos negros a voluntad. Tiene pocos adoradores, principalmente brujas y sus semejantes. A veces les enseña hechizos a cambio de sacrificios y POD. En las Tierras de los Sueños, Nyogtha es adorado por una banda de gules.</p>",
             "items": {
                 "AwiN1gtJcQfAdEjA": {
-                    "name": "Crear Portal"
+                    "name": "Crear portal"
                 },
                 "PVG4hsvlhqzKEGXu": {
                     "name": "Combate"
@@ -1422,7 +1468,7 @@
             }
         },
         "4vQEB6mJIc4GYdJH": {
-            "name": "Rata-Cosa",
+            "name": "Ser rata",
             "description": "<p>Se parecen a ratas ordinarias y pueden confundirse fácilmente con ellas a distancia. Sin embargo, de cerca, la cabeza de una rata-cosa es una caricatura malvada de una cabeza humana, y sus patas son como pequeñas manos humanas. Todas tienen dientes extremadamente fuertes y afilados. Estas criaturas antinaturales son posiblemente creadas por brujería maligna. A veces un siervo fiel puede ser transformado en una rata-cosa, continuando así sirviendo a su amo.</p>",
             "items": {
                 "0MbbhRUA3oadWkBx": {
@@ -1454,6 +1500,7 @@
             }
         },
         "mKEHo26ktpM6kmAP": {
+            "name": "Rhan-Tegoth",
             "description": "<p>Este dios menor gobernó lo que hoy es Alaska, alimentándose de delgados homínidos que corrían chillando ante su poder. Quizás tan tarde como el último ciclo glaciar, Rhan-Tegoth entró en una hibernación profunda de la que no podía o no quería despertar. Redescubierto por hombres modernos, la mayoría confunde al dios inmóvil con una horrible estatua. Requiere sacrificios de sangre diarios de al menos TAM 75. Para alimentarse, agarra a una víctima que grita y la introduce entre su masa de tentáculos.</p>",
             "items": {
                 "lYZRQkipntdkoDUp": {
@@ -1470,7 +1517,7 @@
             }
         },
         "GSpVIejEby3oH4Ug": {
-            "name": "Habitante de las Arenas",
+            "name": "Habitante de la arena",
             "description": "<p>Esta oscura raza parece estar incrustada de arena. Viven en cavernas en el interior de áreas desérticas y salen de noche para merodear y cazar presas. Se sabe que viven en el suroeste americano y pueden habitar también en otros desiertos del mundo. Se sabe que sirven a los Grandes Antiguos. Son de aspecto grotesco, con ojos y orejas grandes y un horrible parecido distorsionado con el oso koala en el rostro, aunque su cuerpo tiene aspecto de emaciación.</p>",
             "items": {
                 "D1tBpBMK6TInzXgM": {
@@ -1507,7 +1554,7 @@
             }
         },
         "pxHTeq9ijGpRPPbB": {
-            "name": "Hombre Serpiente",
+            "name": "Hombre serpiente",
             "description": "<p>Los hombres serpiente se parecen a serpientes erguidas con cabezas ofídeas y escamas, una cola, y dos brazos y piernas. Una raza refinada y culta, que a menudo se encuentra vestida con túnicas. Por encima de todos los dioses, los hombres serpiente veneran a Yig, pues es el padre de todas las serpientes. El primer reino de los hombres serpiente, Valusia, floreció antes incluso de que los dinosaurios caminaran por la Tierra, hace unos 275 millones de años. Fueron grandes hechiceros que dedicaron mucha energía a convocar demonios terribles y elaborar venenos potentes.</p>",
             "items": {
                 "7kU3IziM5jsoglJ3": {
@@ -1560,8 +1607,8 @@
             }
         },
         "TMQGKJRenIV1d3im": {
-            "name": "Siervo de Gla'aki",
-            "description": "<p>Los siervos de Gla'aki son seres no-muertos creados por sus espinas. Comparten los recuerdos de Gla'aki y se convierten casi en una parte del Gran Antiguo, aunque pueden realizar muchas acciones individuales. Al principio parecen suficientemente humanos, aunque rígidos y cadavéricos, pero con el tiempo se marchitan y parecen los monstruos no-muertos que son. Después de seis décadas de semi-muerte, los siervos de Gla'aki se vuelven susceptibles a la Podredumbre Verde si son expuestos a luz intensa.</p>",
+            "name": "Sirviente de Gla’aki",
+            "description": "<p>Los siervos de Gla'aki son seres no-muertos creados por sus espinas. Comparten los recuerdos de Gla'aki y se convierten casi en una parte del Gran Antiguo, aunque pueden realizar muchas acciones individuales. Al principio parecen suficientemente humanos, aunque rígidos y cadavéricos, pero con el tiempo se marchitan y parecen los monstruos no-muertos que son. Después de seis décadas de semi-muerte, los siervos de Gla'aki se vuelven susceptibles a la Descomposición verde si son expuestos a luz intensa.</p>",
             "items": {
                 "DOSsScWzsfy5Aq0x": {
                     "name": "Hoz"
@@ -1582,7 +1629,7 @@
             }
         },
         "J9w9l518riRCaxKF": {
-            "name": "Servidor de los Dioses Exteriores",
+            "name": "Servidor de los Otros Dioses",
             "description": "<p>Vagamente parecidos a las ranas, así como a los calamares u octópodos, estos seres amorfos avanzan rodando, deslizándose o tambaleándose. Sus formas en constante cambio son una blasfema contorsión. Los Servidores acompañan a sus amos según se requiera, aunque se los encuentra más comúnmente en la corte de Azathoth. Son los demoniácos flautistas que tocan la música de flauta para que sus amos dancen. El ruido se describe mejor como una especie de elegía de fondo que sube hasta una enloquecedora cacofonía de silbidos.</p>",
             "items": {
                 "EZeTFbpAGRkTgTq4": {
@@ -1604,7 +1651,8 @@
             }
         },
         "5CPYYiZEnylbVVUF": {
-            "description": "<p>Los Shantaks empollan en hoyos cavernosos y sus alas están incrustadas de escarcha y nitro. Son descritos siempre como repugnantes y abominables, y son utilizados a menudo como monturas por los siervos de los Dioses Exteriores. Tienen un miedo extremo a los nightgaunts y siempre huyen de ellos. Los Shantaks pueden volar a través del espacio y se sabe que han llevado a un jinete incauto directamente hasta el trono de Azathoth.</p>",
+            "name": "Shantak",
+            "description": "<p>Los Shantaks empollan en hoyos cavernosos y sus alas están incrustadas de escarcha y nitro. Son descritos siempre como repugnantes y abominables, y son utilizados a menudo como monturas por los siervos de los Otros Dioses. Tienen un miedo extremo a los nightgaunts y siempre huyen de ellos. Los Shantaks pueden volar a través del espacio y se sabe que han llevado a un jinete incauto directamente hasta el trono de Azathoth.</p>",
             "items": {
                 "4qYxsz2FFSbYosgI": {
                     "name": "Morder y Sujetar (mnvr)"
@@ -1652,7 +1700,7 @@
             }
         },
         "bzBthAIVhpKwCDkw": {
-            "name": "Señor Shoggoth (Forma Humana)",
+            "name": "Señor de los shoggoths (forma humana)",
             "description": "<p>Los Señores Shoggoth son descendientes más pequeños e inteligentes de sus primos monstruosos más grandes. A través de algún capricho de la evolución, un puñado de shoggoths han evolucionado hasta convertirse en criaturas inteligentes capaces de imitar a los humanos en apariencia y habla. Sin excepción, estas criaturas aparecen en forma humana como figuras grotescamente obesas y sin cabello. Son astutos y encantadores, y un tanto torpes en sus interacciones con los humanos.</p>",
             "items": {
                 "03oriWsfbo9Mzl84": {
@@ -1694,7 +1742,7 @@
             }
         },
         "Ctk8wFobOUOqKPDI": {
-            "name": "Señor Shoggoth (Forma Shoggoth)",
+            "name": "Señor de los shoggoths (forma de shoggoth)",
             "description": "<p>En su verdadera forma, los Señores Shoggoth revelan su naturaleza como enormes masas de protoplasma negro y gelatinoso. Su forma humana requiere gran concentración y control; si son sorprendidos, enfadados o distraídos, el Señor Shoggoth se derrite rápidamente revelando su horrible forma verdadera gelatinosa. Estas criaturas guardan bien sus secretos e identidades, viviendo y alimentándose solos en privado.</p>",
             "items": {
                 "03oriWsfbo9Mzl84": {
@@ -1736,7 +1784,8 @@
             }
         },
         "xOdCBczwMATOgaIv": {
-            "description": "<p>Los shoggoths se encuentran entre los monstruos más horribles y repugnantes del Mythos. Enormes sacos de protoplasma de unos cuatro metros y medio de diámetro, estas criaturas anfibias pueden formar miembros, ojos y otros apéndices a voluntad, imitar otras formas de vida y realizar grandes hazañas de fuerza. Originalmente creados por las Cosas Ancestrales como siervos, se rebelaron en una revuelta que prácticamente destruyó la civilización de sus creadores.</p>",
+            "name": "Shoggoth",
+            "description": "<p>Los shoggoths se encuentran entre los monstruos más horribles y repugnantes de los Mitos. Enormes sacos de protoplasma de unos cuatro metros y medio de diámetro, estas criaturas anfibias pueden formar miembros, ojos y otros apéndices a voluntad, imitar otras formas de vida y realizar grandes hazañas de fuerza. Originalmente creados por los antiguos como siervos, se rebelaron en una revuelta que prácticamente destruyó la civilización de sus creadores.</p>",
             "items": {
                 "A0c2U3shJibmmdBw": {
                     "name": "Combate"
@@ -1757,6 +1806,7 @@
             }
         },
         "DT24c6sKfDgzPvZY": {
+            "name": "Shub-Niggurath",
             "description": "<p>Shub-Niggurath es conocida como la «Cabra Negra del Bosque con Mil Jóvenes» y es un ser insondable. Es adorada en ritos nocturnos en bosques primitivos. Sus seguidores realizan sacrificios que incluyen la sangre humana. Sus vastagos, los Retoños Oscuros, actúan como intermediarios en su nombre. Es improbable que Shub-Niggurath en sí misma tome la forma de una cabra negra —su verdadera forma es mucho más terrible y difícil de describir.</p>",
             "items": {
                 "8BXVN1vUywwVpxQE": {
@@ -1788,7 +1838,7 @@
                     "name": "Signo Voorish"
                 },
                 "z8cDhLRy1ubmMwIL": {
-                    "name": "Crear Portal"
+                    "name": "Crear portal"
                 }
             }
         },
@@ -1840,7 +1890,7 @@
             }
         },
         "BXopE0OtoHSPAzkg": {
-            "name": "Serpiente (Constrictora)",
+            "name": "Serpiente (constrictora)",
             "description": "<p>Las serpientes se dividen en dos categorías generales: constrictoras y venenosas. Las primeras usan su ataque para agarrar y constreñir a su presa (usando las reglas de maniobra), las segundas usando su ataque para morder. Las serpientes constrictoras rodean a su presa con su cuerpo, causando daño aplastante cada asalto hasta que la víctima es inmovilizada o la serpiente es eliminada.</p>",
             "items": {
                 "71AUEDUC2p7bvvxT": {
@@ -1867,7 +1917,7 @@
             }
         },
         "MGIYbgbDMo4lXrtT": {
-            "name": "Serpiente (Venenosa)",
+            "name": "Serpiente (venenosa)",
             "description": "<p>Las serpientes venenosas inyectan toxinas potencialmente letales mediante su mordisco. La toxicidad del veneno de serpiente puede variar enormemente según la especie. Las víctimas deben realizar una tirada de CON Extrema para resistir el efecto completo del veneno. Sin antídoto o tratamiento médico adecuado, la víctima de una mordedura puede morir.</p>",
             "items": {
                 "0HJ53Gizq9dkuolo": {
@@ -1913,7 +1963,7 @@
             }
         },
         "HGGtYuw32IjeBdZ9": {
-            "name": "Calamar",
+            "name": "Calamar gigante",
             "description": "<p>El tamaño medio de la especie es un cuerpo de unos tres metros y medio de longitud, con tentáculos de hasta dieciocho metros adicionales. Los calamares son criaturas del océano profundo capaces de atacar barcos pequeños. Son peligrosos principalmente debido a sus tentáculos que agarran y su poderoso pico envenenado. Los calamares de gran tamaño —«haceluchasadores»— son criaturas legendariamente peligrosas.</p>",
             "items": {
                 "AOFQA3RyzKEn90iA": {
@@ -1943,7 +1993,7 @@
             }
         },
         "OLQOFRnwN2MAUm64": {
-            "name": "Prole Estelar de Cthulhu",
+            "name": "Semilla estelar de Cthulhu",
             "description": "<p>Las Proles Estelares de Cthulhu son criaturas creadas a imagen de Cthulhu mismo, aunque menores en tamaño y poder. Durmieron con él en R'lyeh y pueden despertar cuando las estrellas se alineen correctamente. Son veneradas junto a Cthulhu por su culto. Tienen forma similar a Cthulhu —vagamente humanoide con cabeza de tentáculos, cuerpo escamoso y grandes alas. Son extremadamente poderosas y difíciles de destruir.</p>",
             "items": {
                 "2ykvMwpULPI6S6RU": {
@@ -1965,6 +2015,7 @@
             }
         },
         "CCDcIIPiKw6oIcUm": {
+            "name": "Vampiro estelar",
             "description": "<p>Los Vampiros Estelares son normalmente invisibles. Solo cuando se están alimentando, al llenarse de sangre, se vuelven visibles como masas gelatinosas de color rojo pulsante. Los curiosos sonidos de crujido que hacen cuando merodean cerca son la única advertencia de su presencia. El lanzador corre el riesgo de ser atacado por la criatura que convoca si no la controla correctamente, pues el Vampiro Estelar es insaciable en su hambre de sangre.</p>",
             "items": {
                 "JbDXK9Nzso3sLi3a": {
@@ -1992,6 +2043,7 @@
             }
         },
         "SpBYCdcEgoCdTmyG": {
+            "name": "Tcho-Tcho",
             "description": "<p>Los Tcho-Tcho son una raza subhumana de pequeña estatura —el más alto de ellos no mide más de un metro veinte— con ojos singularmente pequeños fijados en cabezas cúpula sin cabello. Son adoradores de los Grandes Antiguos, especialmente de Lloigor, Zhar y Chaugnar Faugn. Se los encuentra en el Tíbet y el sudeste asiático. Son salvajes y despiadados, atacando a intrusos en manadas. A pesar de su tamaño, son adversarios formidables.</p>",
             "items": {
                 "KHuLPEXyUdu4I1g5": {
@@ -2036,7 +2088,8 @@
             }
         },
         "R2XHRGNzwHQb3UZX": {
-            "description": "<p>Llega el Rey Amarillo. Vestido de amarillo y majestuoso, se desliza sobre el suelo para tomar su trono en la perdida Carcosa, pues él es el Rey que fue y será. Sus dedos huesudos y con garras se alzan hacia los cielos mientras su capa amarilla ondeante se extiende ante él. El Rey de Amarillo es un avatar de Hastur el Innombrable que aparece en la ciudad de Carcosa. Su mera presencia causa pérdida de Cordura masiva, y los que lo contemplan raramente regresan cuerdos.</p>",
+            "name": "El Rey de amarillo",
+            "description": "<p>Llega el Rey Amarillo. Vestido de amarillo y majestuoso, se desliza sobre el suelo para tomar su trono en la perdida Carcosa, pues él es el Rey que fue y será. Sus dedos huesudos y con garras se alzan hacia los cielos mientras su capa amarilla ondeante se extiende ante él. El Rey de amarillo es un avatar de Hastur el Innombrable que aparece en la ciudad de Carcosa. Su mera presencia causa pérdida de Cordura masiva, y los que lo contemplan raramente regresan cuerdos.</p>",
             "items": {
                 "IryfPBwUFVFAZKC6": {
                     "name": "Mirada del Rey Amarillo"
@@ -2061,6 +2114,7 @@
             "name": "Horrores Tradicionales"
         },
         "X1nIUWhMG1WHskO5": {
+            "name": "Tsathoggua",
             "description": "<p>Tsathoggua es un dios dormido y perezoso que habita en cavernas oscuras bajo la Tierra. Se parece a un sapo enorme y peludo con cabeza aplastada. Originalmente era adorado en Hiperbórea y más tarde en la América precolombina. Sus siervos son los Engendros Sin Forma. Tsathoggua raramente actúa directamente —prefiere quedarse dormido en sus altares mientras sus seguidores realizan sacrificios en su honor. Es servido principalmente por los hombres serpiente degenerados y por los tcho-tcho.</p>",
             "items": {
                 "QjkWw6TEHte6cYx1": {
@@ -2075,7 +2129,7 @@
                     "specialization": "Combate"
                 },
                 "uPqmsgBY5Xtqxt6Q": {
-                    "name": "Crear Portal"
+                    "name": "Crear portal"
                 },
                 "wQlu7nhYL3LngisS": {
                     "name": "Sujetar y Alimentarse (mnvr)"
@@ -2083,7 +2137,8 @@
             }
         },
         "miMtgOjmasNZ3b4Q": {
-            "description": "<p>Tulzscha es el Gran Ser que danza en el centro de los aquelarres que adoran a Azathoth. Aparece como una columna de llama verde enfermiza que brota volcánicamente de profundidades profundas e inconceibles, sin arrojar sombras como debería hacer una llama sana. Cubre la piedra con un revestimiento asqueroso y venenoso. Es una manifestación de la energía de Azathoth y puede convocar a otros Dioses Exteriores. Su presencia es profundamente perturbadora para la cordura humana.</p>",
+            "name": "Tulzscha",
+            "description": "<p>Tulzscha es el Gran Ser que danza en el centro de los aquelarres que adoran a Azathoth. Aparece como una columna de llama verde enfermiza que brota volcánicamente de profundidades profundas e inconceibles, sin arrojar sombras como debería hacer una llama sana. Cubre la piedra con un revestimiento asqueroso y venenoso. Es una manifestación de la energía de Azathoth y puede convocar a otros de los Otros Dioses. Su presencia es profundamente perturbadora para la cordura humana.</p>",
             "items": {
                 "D6hzpCUkWsv2BVc4": {
                     "name": "Combate (Automático)",
@@ -2107,6 +2162,7 @@
             }
         },
         "lcxE2gd14JZohkYr": {
+            "name": "Ubbo-Sathla",
             "description": "<p>Ubbo-Sathla es la fuente de toda vida en la Tierra —una entidad primordial que existía antes de que cualquier otra forma de vida apareciera. Es una masa sin forma reposando en el barro y los vapores del mundo primitivo. Todos los seres vivos son, en cierto sentido, descendientes de Ubbo-Sathla. Es inmortal e indestructible, pues incluso si es destruido, puede regenerarse. En sus estanques primordiales se guardan las tablillas perdidas de los Antiguos que contienen todo el saber del universo.</p>",
             "items": {
                 "CBzC2wx5aMGwDqnu": {
@@ -2180,7 +2236,7 @@
             }
         },
         "8C7eoMGqfRoRX7KO": {
-            "name": "Enjambre de avispas y abejas",
+            "name": "Enjambre de avispas o abejas",
             "description": "<p>Una nube de insectos voladores equipados con aguijones ataca durante varios asaltos de combate antes de interrumpir su persecución. A menos que las víctimas estén completamente cubiertas (como con una red o encerradas en un automóvil), estas infestaciones son extremadamente peligrosas. Los enjambres son difíciles de combatir con armas convencionales ya que el daño individual infligido a pocas avispas tiene escaso efecto en el conjunto.</p>"
         },
         "kCKzZk3YPYpxM7vz": {
@@ -2214,7 +2270,7 @@
         },
         "aridUSlALmp4mc4e": {
             "name": "Lobo",
-            "description": "<p>Los lobos pueden cazar en manadas cuando siguen manadas de alces o caribúes; también cazan solos o en parejas familiares. Los lobos son normalmente tímidos y los ataques verificados a humanos sanos se dicen que son raros o inexistentes. Sin embargo, en las historias de terror pueden ser utilizados como presagios o sirvientes de fuerzas oscuras, o estar directamente bajo el control de vampiros u otros seres del Mythos.</p>",
+            "description": "<p>Los lobos pueden cazar en manadas cuando siguen manadas de alces o caribúes; también cazan solos o en parejas familiares. Los lobos son normalmente tímidos y los ataques verificados a humanos sanos se dicen que son raros o inexistentes. Sin embargo, en las historias de terror pueden ser utilizados como presagios o sirvientes de fuerzas oscuras, o estar directamente bajo el control de vampiros u otros seres de los Mitos.</p>",
             "items": {
                 "1npZvZwwN8GwGqiH": {
                     "name": "Detectar lo Oculto",
@@ -2272,16 +2328,17 @@
             }
         },
         "3HSsBTWvItEtiHk4": {
+            "name": "Yibb-Tstll",
             "description": "<p>Yibb-tstll es un Dios Exterior de aspecto grotesco. Su cuerpo negro y pulsante está rodeado de criaturas reptilianas aladas sin rostro que se aferran a sus innumerables senos negros y ondulantes. Los ojos de Yibb-tstll pueden proyectarse por todo el cuerpo a voluntad. Su sangre negra —la Oscuridad de Yibb-tstll— es mortal para cualquier ser que sea tocado por ella. Contactar a Yibb-tstll es especialmente peligroso para el lanzador.</p>",
             "items": {
                 "KL2HOxBIPFqczKBr": {
                     "name": "Todos los hechizos de Contacto y otros a discreción del Guardián"
                 },
                 "LmoYjeZoBFPWiojz": {
-                    "name": "Contactar con la Deidad: Yibb-Tstll"
+                    "name": "Contactar con Yibb-Tstll"
                 },
                 "O1NyCWMBCIBrXp0S": {
-                    "name": "Invocar Nightgaunt"
+                    "name": "Convocar a un ángel descarnado de la noche"
                 },
                 "Za33APfiGx9lCS3F": {
                     "name": "Toque"
@@ -2292,11 +2349,12 @@
                     "specialization": "Combate"
                 },
                 "pOTUa4ew3J6HL6El": {
-                    "name": "Atar a Nightgaunt"
+                    "name": "Atar a un ángel descarnado de la noche"
                 }
             }
         },
         "9A1obHqJWk3qH1P0": {
+            "name": "Yig",
             "description": "<p>Yig es el dios serpiente de las tribus de las llanuras centrales de América —presumiblemente la fuente primaria del más sureño Quetzalcóatl o Kukulcán. Es mitad humano, mitad serpiente. Yig es protector de todas las serpientes y puede maldecir a aquellos que las dañan. Sus víctimas malditas se transforman gradualmente en serpientes. Los hombres serpiente lo veneran por encima de todos los demás dioses. Tiene cultos entre los nativos americanos y en otras culturas que reverencian a las serpientes.</p>",
             "items": {
                 "aAgNqE10eAkAIDCR": {
@@ -2319,6 +2377,7 @@
             }
         },
         "cGh6IURZ5GbGMRA8": {
+            "name": "Yog-Sothoth",
             "description": "<p>Yog-Sothoth es coexistente con todo el espacio y el tiempo. Conoce todos los secretos del universo y es la llave y el guardián de la puerta. Sus manifestaciones incluyen globos iridiscentes de luz que se fusionan y se transforman. A diferencia de otros Grandes Antiguos, Yog-Sothoth puede ser contactado en cualquier época y lugar. Su poder es casi incomprensible. Las puertas interdimensionales son su dominio, y a través de ellas puede enviar su consciencia a cualquier parte del universo.</p>",
             "items": {
                 "0KARP5XwrW6RpyhQ": {
@@ -2357,6 +2416,7 @@
             }
         },
         "tbq1NYTZCyDcMf2G": {
+            "name": "Zoth-Ommog",
             "description": "<p>Zoth-Ommog tiene un cuerpo con forma de cono truncado de base ancha. Una cabeza plana, roma y vagamente reptiliana corona este torso cónico, y la cabeza está casi completamente oculta detrás de mechones arremolinados de tentáculos. Es uno de los vastagos de Cthulhu, y mora en las profundidades del océano Pacífico. Fue aprisionado bajo el suelo oceánico hace eones. Su culto se asocia con las antiguas civilizaciones de Mu y R'lyeh.</p>",
             "items": {
                 "CYSgrzdWl5wXkbVf": {
@@ -2374,9 +2434,9 @@
         }
     },
     "folders": {
-        "Mythos Deities": "Deidades del Mito",
+        "Mythos Deities": "Deidades de los Mitos",
         "Traditional Horrors": "Horrores Tradicionales",
         "Beasts": "Bestias",
-        "Mythos Monsters": "Monstruos del Mito"
+        "Mythos Monsters": "Monstruos de los Mitos"
     }
 }

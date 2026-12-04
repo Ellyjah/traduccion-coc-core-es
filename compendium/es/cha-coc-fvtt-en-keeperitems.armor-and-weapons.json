@@ -74,13 +74,13 @@
             "name": "Bergmann MP181/MP2811 (cargador 32)"
         },
         "hoDpfb8hCVnnsHRc": {
-            "name": "Porra (cachiporra)"
+            "name": "Cachiporra"
         },
         "xpyuGNKs40wnBtpM": {
             "name": "Detonador"
         },
         "n1Rm2tRfdIiGlHbt": {
-            "name": "Arco y Flechas"
+            "name": "Arco y flechas"
         },
         "jTH5Ndn3NrFuI9O7": {
             "name": "Puño americano"
@@ -92,7 +92,7 @@
             "name": "Ametralladora Bren (cargador 30)"
         },
         "h7mlnOi30vWnQw0F": {
-            "name": "Fusil Automático Browning M1918"
+            "name": "Fusil automático Browning M1918"
         },
         "GjRHjh7UMbclCRPK": {
             "name": "Látigo"
@@ -113,7 +113,7 @@
             "name": "Palo pequeño (porra)"
         },
         "5moGu7lHcqDAzBTw": {
-            "name": "Rifle de aire del Coronel Moran"
+            "name": "Fusil de aire comprimido del coronel Moran"
         },
         "mHZSq8JguMoqwO0Q": {
             "name": "Ballesta"
@@ -126,7 +126,7 @@
             "specialDescription": "<p>Cuando impacta, la descarga eléctrica actúa como un taser, provocando violentos espasmos musculares que inmovilizan a la víctima durante un número de rondas igual al daño infligido. El objetivo debe superar una tirada de CON o quedar inconsciente durante [[/r 1d6]] rondas; si se falla estrepitosamente, sufre un paro cardíaco y muere salvo que reciba atención médica inmediata.</p>"
         },
         "QzY6E5nNvxVCYOhp": {
-            "name": "Escopeta de elefante (2B)"
+            "name": "Fusil de caza de elefantes (2B)"
         },
         "esft52Qtl1ioIDdW": {
             "name": "Explosivos, Armas pesadas, Misc."
@@ -150,7 +150,7 @@
             "name": "Fusil de asalto Galil"
         },
         "IzG79KbtMeGYCQQp": {
-            "name": "Rifle Garand M1, M2"
+            "name": "Fusil Garand M1, M2"
         },
         "DPcVfId8MlsqE2Jp": {
             "name": "Garrote"
@@ -168,7 +168,7 @@
             "name": "Pistolas"
         },
         "mpMJDWAGD8N0NBnU": {
-            "name": "Hachuela/Hoz"
+            "name": "Destral/hoz"
         },
         "z6ppzNeIrplUZnHu": {
             "name": "Chaleco de kevlar pesado"
@@ -201,7 +201,7 @@
             "name": "Arma antitanque ligera"
         },
         "aR3hu0dtr0YJeBhB": {
-            "name": "Pistola de rayos",
+            "name": "Arma lanzarrayos",
             "specialDescription": "<p>Se pueden disparar varias cargas a la vez, aunque cada carga usada por encima de cuatro en el mismo turno otorga un 5 % de probabilidad acumulativa de quemar el arma. Cada carga hace [[/r 1d10]] puntos de daño al objetivo. El alcance base es de 100 metros. Por cada 100 metros adicionales, añade un dado de penalización a la tirada de ataque y reduce el resultado del daño en 3. A bocajarro, añade un dado de bonificación a la tirada de ataque.</p>"
         },
         "SIUT3kaVQzVA5IuX": {
@@ -232,7 +232,7 @@
             "name": "Armadura corporal militar"
         },
         "QftklCR72c6qUvSA": {
-            "name": "Miniún"
+            "name": "Minigun"
         },
         "kSOKErbQKmuQJOx3": {
             "name": "Proyector de niebla",
@@ -260,7 +260,7 @@
             "name": "Casco actual de EE.UU."
         },
         "BsQtN2gE51wopRya": {
-            "name": "Rifles"
+            "name": "Fusiles"
         },
         "GxXGRRZ2awUIREgY": {
             "name": "Roca lanzada"
@@ -332,10 +332,10 @@
             "name": "Bumerán de guerra"
         },
         "etCil4tKaIT4kMHe": {
-            "name": "Hacha de leña"
+            "name": "Hacha de leñador"
         },
         "NVsZIIGP1zcWry0Z": {
-            "name": "Rifle de cerrojo .22"
+            "name": "Fusil de cerrojo .22"
         },
         "Tlu8umpZHjg0Bg6h": {
             "name": "Pistola automática .22 Short"
@@ -347,10 +347,10 @@
             "name": "Lee-Enfield .303"
         },
         "xURBiZX1iyUC3WAo": {
-            "name": "Rifle de cerrojo .30-06"
+            "name": "Fusil de cerrojo .30-06"
         },
         "bwqZ8wmFwXhofUD7": {
-            "name": "Rifle semiautomático .30-06"
+            "name": "Fusil semiautomático .30-06"
         },
         "4IAyKQBaj0t74vRj": {
             "name": "Browning M1917A1 .30"
@@ -377,7 +377,7 @@
             "name": "Revólver .41"
         },
         "5cJoLIEkxEU8VVyX": {
-            "name": "Rifle Marlin .444"
+            "name": "Fusil Marlin .444"
         },
         "T7KUXXTAUaCK9f2Q": {
             "name": "Revólver .44 Magnum"
@@ -386,13 +386,13 @@
             "name": "Automática .45"
         },
         "fQ6ZsCYyrPunNLfX": {
-            "name": "Rifle Martini-Henry .45"
+            "name": "Fusil Martini-Henry .45"
         },
         "2w2kExELz198ReV4": {
             "name": "Revólver .45"
         },
         "PtIgzGfsloUjzoqs": {
-            "name": "Mosquete-rifle Springfield .58"
+            "name": "Mosquete Springfield .58"
         }
     },
     "folders": {

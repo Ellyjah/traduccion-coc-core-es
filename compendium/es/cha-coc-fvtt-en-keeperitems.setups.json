@@ -1,0 +1,13 @@
+{
+    "label": "Configuraciones",
+    "entries": {
+        "BiJ6noJwsZd2sCh8": {
+            "name": "Configuración de los años 20",
+            "description": "<p>Configuración predeterminada para un personaje de los años 20.</p>"
+        },
+        "OjDuWTdO82hveInI": {
+            "name": "Configuración moderna",
+            "description": "<p>Configuración predeterminada para un personaje de la época actual.</p>"
+        }
+    }
+}

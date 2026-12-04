@@ -5,7 +5,7 @@
             "name": "Artefactos y Dispositivos Alienígenas"
         },
         "II4cpsSeffxIiege": {
-            "name": "Armadura de Bio-Red",
+            "name": "Bioarmadura de telaraña",
             "description": "<p><strong>Utilizada por:</strong> Mi-Go</p><p>Una armadura orgánica creada por los Mi-Go a partir de sus propios tejidos biológicos. Forma una red protectora alrededor del portador que absorbe el impacto de los ataques físicos.</p>"
         },
         "eDZx0wvI3kruBZxW": {
@@ -17,12 +17,12 @@
             "description": "<p><strong>Utilizado por:</strong> Mi-Go</p><p>Un dispositivo cilíndrico de metal diseñado para contener un cerebro humano vivo, extirpado quirúrgicamente. El cerebro puede seguir experimentando e incluso comunicarse mediante electrodos especiales conectados al cilindro.</p>"
         },
         "igqVDzOS5JBXwvaU": {
-            "name": "Toxina Carotídea",
+            "name": "Toxina de la carótida",
             "description": "<p><strong>Utilizada por:</strong> Mi-Go</p><p>Una toxina especializada desarrollada por los Mi-Go que, cuando se inyecta en la arteria carótida, actúa rápidamente sobre el sistema nervioso central paralizando o matando a la víctima.</p>"
         },
         "xR6CBwuv2ucUbtPw": {
-            "name": "Cristal de las Cosas Ancestrales",
-            "description": "<p><strong>Utilizado por:</strong> Cosas Ancestrales</p><p>Un cristal de origen desconocido utilizado por las antiguas Cosas Ancestrales. Emite una luz peculiar y puede usarse para operaciones de energía que la ciencia humana no comprende todavía.</p>"
+            "name": "Cristal de los antiguos",
+            "description": "<p><strong>Utilizado por:</strong> Antiguos</p><p>Un cristal de origen desconocido utilizado por los antiguos. Emite una luz peculiar y puede usarse para operaciones de energía que la ciencia humana no comprende todavía.</p>"
         },
         "3FugjqrEPzhFT5bf": {
             "name": "Cristalizador de Sueños",
@@ -33,7 +33,7 @@
             "description": "<p><strong>Utilizado por:</strong> Mi-Go</p><p>Un suero creado por los Mi-Go que, cuando se inyecta en un ser humano, lo hace susceptible a las sugestiones mentales y órdenes directas, convirtiéndolo en un agente dócil y obediente.</p>"
         },
         "xKsmQa1PazgazhKu": {
-            "name": "Máquina Minera de Terremotos",
+            "name": "Máquina sísmica de explotación minera",
             "description": "<p><strong>Utilizada por:</strong> Mi-Go</p><p>Una máquina de origen Mi-Go que genera vibraciones sísmicas controladas, utilizada principalmente para operaciones mineras subterráneas de precisión sin necesidad de excavación manual.</p>"
         },
         "RW1Lw5xPqJbdaBfx": {
@@ -41,7 +41,7 @@
             "description": "<p><strong>Utilizada por:</strong> Mi-Go</p><p>Un arma alienígena que dispara descargas de energía eléctrica. Es el arma estándar de los Mi-Go y puede aturdir, paralizar o matar a sus objetivos dependiendo de la intensidad de la descarga eléctrica.</p>"
         },
         "Xk3JKfLCGPhHDlsl": {
-            "name": "Vidrio de Leng",
+            "name": "Cristal de Leng",
             "description": "<p><strong>Utilizado por:</strong> Cualquiera</p><p>Un gran vidrio redondo de aspecto nublado que funciona como espejo mágico. Permite al observador contemplar escenas de otros tiempos, lugares o dimensiones, aunque las imágenes pueden ser perturbadoras para la cordura.</p>"
         },
         "MRbBohVRqdUNfcI5": {
@@ -49,7 +49,7 @@
             "description": "<p><strong>Utilizada por:</strong> Cualquiera</p><p>Una antigua lámpara de aspecto inusual que, cuando se enciende, ilumina no solo el espacio físico sino también las verdades ocultas y las realidades invisibles, revelando lo que normalmente está escondido de la vista humana.</p>"
         },
         "lDWQPtqhzD6uYlvI": {
-            "name": "Pistola de Rayos",
+            "name": "Arma lanzarrayos",
             "description": "<p><strong>Utilizada por:</strong> Yithianos</p><p>Un arma de los Grandes de Yith que dispara poderosos rayos de energía eléctrica. Mucho más potente que la pistola eléctrica Mi-Go, puede desintegrar objetos y causar daño masivo en un área extensa.</p>"
         },
         "RGDRBpM0Qqfa0GWH": {
@@ -57,23 +57,23 @@
             "description": "<p><strong>Utilizado por:</strong> Mi-Go</p><p>Un dispositivo Mi-Go que genera una niebla densa y opaca en un área determinada, útil para operaciones de camuflaje o para crear confusión en el campo de batalla.</p>"
         },
         "yMNinf6x3qfGBu3n": {
-            "name": "Droga Plutoniana",
+            "name": "Droga plutónica",
             "description": "<p><strong>Utilizada por:</strong> Cualquiera</p><p>Las pastillas de la droga Liao, utilizadas por adeptos chinos durante milenios, permiten al consumidor proyectar su mente hacia atrás en el tiempo, experimentando las vidas de sus antepasados en cuerpos prestados.</p>"
         },
         "Z5Tu1SPfU71gF7f1": {
-            "name": "Trapezoedro Brillante",
+            "name": "Trapezoedro resplandeciente",
             "description": "<p><strong>Utilizado por:</strong> Cultistas de Nyarlathotep</p><p>Un poliedro casi negro con estrías rojas que actúa como ventana a otros tiempos y lugares. Cuando se ilumina en oscuridad total, convoca a un Acechador en la Oscuridad —un avatar de Nyarlathotep.</p>"
         },
         "MsrJeo6DLmXUMumX": {
             "name": "Piedras Estelares de Mnar",
-            "description": "<p><strong>Utilizadas por:</strong> Cualquiera</p><p>Generalmente encontradas cerca de supuestas tumbas de seres malignos ancestrales, estas piedras con marcas estelares repelen y dañan a los Grandes Antiguos y a las criaturas del Mito de gran poder.</p>"
+            "description": "<p><strong>Utilizadas por:</strong> Cualquiera</p><p>Generalmente encontradas cerca de supuestas tumbas de seres malignos ancestrales, estas piedras con marcas estelares repelen y dañan a los Grandes Antiguos y a las criaturas de los Mitos de gran poder.</p>"
         },
         "XmiOe0x8pVewyPbZ": {
             "name": "Cubo de Estasis",
             "description": "<p><strong>Utilizado por:</strong> Yithianos</p><p>Un dispositivo de los Grandes de Yith que puede congelar el tiempo para un objeto o ser en su interior. El contenido queda suspendido en el tiempo, sin envejecer ni deteriorarse, hasta que el cubo es abierto.</p>"
         },
         "qQ8fNRuFQeKqeedz": {
-            "name": "Dispositivo de Tabula Rasa",
+            "name": "Aparato de tabula rasa",
             "description": "<p><strong>Utilizado por:</strong> Yithianos</p><p>Un dispositivo mental Yithiano que borra selectivamente los recuerdos de su objetivo. Los Grandes de Yith lo usan para eliminar los recuerdos de quienes han sido poseídos temporalmente por sus mentes viajeras.</p>"
         },
         "ESU4LM3Ds4qGwZY0": {
@@ -82,7 +82,7 @@
         },
         "N7Tfu5sYqjqc1w6f": {
             "name": "El Gran Espacio Blanco",
-            "description": "<p><strong>Utilizado por:</strong> Cosas Ancestrales</p><p>Un artefacto relacionado con el Gran Espacio Blanco —una dimensión o entidad de poder inmenso y naturaleza incomprensible para la mente humana. Su uso puede abrir portales a realidades que desafían toda comprensión.</p>"
+            "description": "<p><strong>Utilizado por:</strong> Antiguos</p><p>Un artefacto relacionado con el Gran Espacio Blanco —una dimensión o entidad de poder inmenso y naturaleza incomprensible para la mente humana. Su uso puede abrir portales a realidades que desafían toda comprensión.</p>"
         }
     },
     "folders": {

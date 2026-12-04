@@ -188,8 +188,8 @@
             "description": "<p>Cualquier tipo de hoja de más de 60 cm de largo.</p>"
         },
         "TLFVLJ7054vPSLPh": {
-            "name": "Combatir (Lanzar)",
-            "skillName": "Combatir (Lanzar)",
+            "name": "Lanzar",
+            "skillName": "Lanzar",
             "specialization": "",
             "description": "<p>Para impactar un objetivo con un objeto lanzado, o impactar un objetivo con la parte correcta del objeto lanzado (como la hoja de un cuchillo arrojadizo).</p>"
         },
@@ -284,69 +284,69 @@
             "description": "<p>Con un éxito, el investigador puede saltar hacia arriba o hacia abajo verticalmente, o saltar horizontalmente desde parado o en carrera. La distancia que puede saltar depende del grado de éxito.</p>"
         },
         "QiyvG1WGgd91x2ll": {
-            "name": "Lengua (Checo)",
+            "name": "Otras lenguas (Checo)",
             "skillName": "Checo",
-            "specialization": "Lengua",
+            "specialization": "Otras lenguas",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "UDA0QQZiZYoM4Ygq": {
-            "name": "Lengua (Holandés)",
+            "name": "Otras lenguas (Holandés)",
             "skillName": "Holandés",
-            "specialization": "Lengua",
+            "specialization": "Otras lenguas",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "vN3UnBH13YTvw2CC": {
-            "name": "Lengua (Inglés)",
+            "name": "Otras lenguas (Inglés)",
             "skillName": "Inglés",
-            "specialization": "Lengua",
+            "specialization": "Otras lenguas",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "CQ2MolB7FqpKFAyY": {
-            "name": "Lengua (Alemán)",
+            "name": "Otras lenguas (Alemán)",
             "skillName": "Alemán",
-            "specialization": "Lengua",
+            "specialization": "Otras lenguas",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "TFwiqXNmo55bOoBK": {
-            "name": "Lengua (Otra)",
-            "skillName": "Otra",
-            "specialization": "Lengua",
+            "name": "Otras lenguas (Cualquiera)",
+            "skillName": "Cualquiera",
+            "specialization": "Otras lenguas",
             "description": "<p>Al escoger esta habilidad, se debe especificar el idioma exacto y anotarlo junto a la habilidad. Un individuo puede conocer varios idiomas, pero cada uno requerirá una inversión de puntos de habilidad.</p>"
         },
         "bLREcyXP11sbPOiv": {
-            "name": "Lengua Propia",
-            "skillName": "Lengua Propia",
+            "name": "Lengua propia",
+            "skillName": "Lengua propia",
             "specialization": "",
             "description": "<p>La lengua materna de un personaje. El valor inicial es igual a la puntuación Normal de EDU del personaje. Al escoger esta habilidad, se debe especificar el idioma exacto y anotarlo junto a la habilidad.</p>"
         },
         "Ifs8b6yyX9EJBUTA": {
-            "name": "Lengua (Polaco)",
+            "name": "Otras lenguas (Polaco)",
             "skillName": "Polaco",
-            "specialization": "Lengua",
+            "specialization": "Otras lenguas",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "XD3BVS0ZlcbW3vQG": {
-            "name": "Lengua (Ruso)",
+            "name": "Otras lenguas (Ruso)",
             "skillName": "Ruso",
-            "specialization": "Lengua",
+            "specialization": "Otras lenguas",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "3l5QfWwh0RqDhRD2": {
-            "name": "Lengua (Suajili)",
+            "name": "Otras lenguas (Suajili)",
             "skillName": "Suajili",
-            "specialization": "Lengua",
+            "specialization": "Otras lenguas",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "AHvTw8X14vEPwKTM": {
-            "name": "Lengua (Yoruba)",
+            "name": "Otras lenguas (Yoruba)",
             "skillName": "Yoruba",
-            "specialization": "Lengua",
+            "specialization": "Otras lenguas",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "mgL5qsMSLolwosWA": {
-            "name": "Lengua (Zulú)",
+            "name": "Otras lenguas (Zulú)",
             "skillName": "Zulú",
-            "specialization": "Lengua",
+            "specialization": "Otras lenguas",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "EyKlgxrBhFUZsEJR": {
@@ -612,6 +612,12 @@
             "skillName": "Seguir rastros",
             "specialization": "",
             "description": "<p>Con Seguir rastros, un investigador puede seguir el rastro de una persona, vehículo o animal sobre tierra y plantas/hojas. Factores como el tiempo transcurrido y las condiciones climáticas pueden aumentar la dificultad.</p>"
+        },
+        "w3dlLaQHBk3SXHvj": {
+            "name": "Arte/Artesanía (Dibujo técnico)",
+            "skillName": "Dibujo técnico",
+            "specialization": "Arte/Artesanía",
+            "description": "<p>La hoja de investigador tiene espacios en blanco para las especialidades de esta habilidad, por ejemplo:</p><p>@UUID[Compendium.cha-coc-fvtt-en-keeperitems.skills.Item.UHTm6l1GLWzVN629]{Arte/Artesanía (Interpretación)}</p><p>@UUID[Compendium.cha-coc-fvtt-en-keeperitems.skills.Item.FhAwuSoZJ71y526r]{Arte/Artesanía (Pintura)}</p><p>@UUID[Compendium.cha-coc-fvtt-en-keeperitems.skills.Item.RUrEnBACTrX7aoLn]{Arte/Artesanía (Falsificación)}</p><p>@UUID[Compendium.cha-coc-fvtt-en-keeperitems.skills.Item.HJKciW0qz9Rmg02u]{Arte/Artesanía (Fotografía)}</p>"
         }
     }
 }

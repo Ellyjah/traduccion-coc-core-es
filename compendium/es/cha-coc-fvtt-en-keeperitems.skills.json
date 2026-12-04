@@ -3,410 +3,614 @@
     "entries": {
         "lRK6YCgq66s6cnNg": {
             "name": "Contabilidad",
+            "skillName": "Contabilidad",
+            "specialization": "",
             "description": "<p>Permite comprender los procedimientos contables y también sirve para revelar la situación financiera de una persona o un negocio. Al inspeccionar los libros, se puede detectar si hay empleados a los que se está estafando, fondos desviados o pagos de sobornos y chantajes, y si la situación financiera es mejor o peor de lo que se afirma.</p>"
         },
         "9Iay1CA39o3PMl2C": {
             "name": "Trato con animales",
+            "skillName": "Trato con animales",
+            "specialization": "",
             "description": "<p>Permite comandar y entrenar a animales domesticados para que realicen tareas sencillas. La habilidad se aplica más comúnmente a perros y caballos de trabajo, así como a animales de granja o de compañía.</p>"
         },
         "JOEZ0bwCqBjwMyIt": {
             "name": "Antropología",
+            "skillName": "Antropología",
+            "specialization": "",
             "description": "<p>Permite identificar y comprender el modo de vida y el comportamiento de un individuo a través de la observación. Si el usuario observa una cultura diferente durante algún tiempo, o trabaja a partir de informes precisos acerca de una ya desaparecida, será capaz de llevar a cabo predicciones sencillas acerca de sus costumbres y sus valores morales.</p>"
         },
         "2NksWiCwIl2KAU9w": {
             "name": "Tasación",
+            "skillName": "Tasación",
+            "specialization": "",
             "description": "<p>Permite estimar el valor de un objeto concreto, incluyendo su calidad, el material empleado y el nivel artesanal. En caso pertinente, también sirve para detectar falsificaciones.</p>"
         },
         "hx5NeWAMbaTJG7Ed": {
             "name": "Arqueología",
+            "skillName": "Arqueología",
+            "specialization": "",
             "description": "<p>Permite datar e identificar los objetos pertenecientes a culturas del pasado, así como detectar falsificaciones. Proporciona la capacidad de organizar la excavación de un yacimiento. Tras inspeccionar un yacimiento, el usuario es capaz de deducir cuál era su propósito, así como el modo de vida de los que dejaron los restos.</p>"
         },
         "UHTm6l1GLWzVN629": {
             "name": "Arte/Artesanía (Interpretación)",
+            "skillName": "Interpretación",
+            "specialization": "Arte/Artesanía",
             "description": "<p>El intérprete ha recibido formación teatral y/o cinematográfica, es capaz de adoptar otra personalidad, memorizar guiones y utilizar maquillaje teatral/cinematográfico para modificar su aspecto.</p>"
         },
         "BtdK68MeHyjd6Fp8": {
             "name": "Arte/Artesanía (Cualquiera)",
+            "skillName": "Cualquiera",
+            "specialization": "Arte/Artesanía",
             "description": "<p>La hoja de personaje dispone de espacios en blanco para las especialidades de esta habilidad. Permite fabricar o reparar un objeto. También se puede utilizar una habilidad de arte o artesanía para falsificar un objeto o hacer un duplicado.</p>"
         },
         "FhAwuSoZJ71y526r": {
             "name": "Arte/Artesanía (Pintura)",
+            "skillName": "Pintura",
+            "specialization": "Arte/Artesanía",
             "description": "<p>El artista está versado en el arte de la pintura (óleos, acrílicos, acuarela), así como en el dibujo con lápices de colores o pasteles. Esta habilidad también denota cierta familiaridad con el mundo del arte, y el artista podrá ser capaz de identificar la obra de un artista determinado, su escuela y su historia conocida.</p>"
         },
         "RUrEnBACTrX7aoLn": {
             "name": "Arte/Artesanía (Falsificación)",
+            "skillName": "Falsificación",
+            "specialization": "Arte/Artesanía",
             "description": "<p>El usuario, experto en los pequeños detalles, es capaz de producir documentos falsos de gran calidad, ya se trate de la caligrafía de una persona, un formulario burocrático o el duplicado de un tomo. El falsificador deberá contar con los materiales necesarios y con un ejemplar original del que hacer la copia.</p>"
         },
         "HJKciW0qz9Rmg02u": {
             "name": "Arte/Artesanía (Fotografía)",
+            "skillName": "Fotografía",
+            "specialization": "Arte/Artesanía",
             "description": "<p>Abarca tanto la fotografía fija como la cinematografía. Permite tomar fotos claras, revelarlas adecuadamente y, quizá, ampliar detalles parcialmente ocultos.</p>"
         },
         "Vvjn6cRIfsA9fMCh": {
             "name": "Encanto",
+            "skillName": "Encanto",
+            "specialization": "",
             "description": "<p>El Encanto adopta muchas formas, como la atracción física, la seducción, la adulación o la simple amabilidad. Se puede utilizar Encanto para hacer que alguien actúe de una forma determinada, siempre que no sea totalmente contraria al comportamiento habitual de esa persona. Las habilidades opuestas a Encanto son Encanto o Psicología.</p>"
         },
         "V9OVMkz4xQNHz9vP": {
             "name": "Trepar",
+            "skillName": "Trepar",
+            "specialization": "",
             "description": "<p>Permite a un personaje escalar árboles, paredes y otras superficies verticales con o sin cuerdas ni equipo de escalada.</p>"
         },
         "HPdYF2vbon0ykzgv": {
             "name": "Informática",
+            "skillName": "Informática",
+            "specialization": "",
             "description": "<p>Permite al investigador programar en varios lenguajes informáticos, recuperar y analizar datos oscuros, e irrumpir en sistemas informáticos de seguridad. Esta es una habilidad de la época actual.</p>"
         },
         "S7o329b25Xcd3rof": {
             "name": "Crédito",
+            "skillName": "Crédito",
+            "specialization": "",
             "description": "<p>Representa la prosperidad del investigador o la confianza que parece tener en su situación financiera. El dinero abre muchas puertas. El Crédito no es tanto una habilidad como un baremo de riqueza financiera, y nunca se le deberá poner una marca como se hace con otras habilidades.</p>"
         },
         "sUiF72ivkBRtCPWD": {
             "name": "Mitos de Cthulhu",
+            "skillName": "Mitos de Cthulhu",
+            "specialization": "",
             "description": "<p>Ningún investigador inicial puede destinar puntos a los Mitos de Cthulhu (a menos que se acuerde con el Guardián). Refleja la comprensión de los inhumanos Mitos de Cthulhu; no se basa en la acumulación de conocimientos, sino en la apertura y sintonización de la mente humana con los Mitos. La exposición a los Mitos socava la cordura humana.</p>"
         },
         "3hdWa8QPpDo9GhYr": {
             "name": "Demolición",
+            "skillName": "Demolición",
+            "specialization": "",
             "description": "<p>Aquellos versados en esta habilidad están familiarizados con la práctica segura de demoliciones, incluyendo la colocación y desactivación de cargas explosivas. Con el tiempo y recursos suficientes, podrán plantar cargas para demoler un edificio o despejar un túnel bloqueado.</p>"
         },
         "wkezUa6HM87zjHdn": {
             "name": "Disfrazarse",
+            "skillName": "Disfrazarse",
+            "specialization": "",
             "description": "<p>Se utiliza cada vez que se pretende parecer otra persona. El usuario efectúa un cambio en su actitud, su indumentaria y/o su voz para parecerse a otra persona o tipo de persona. El maquillaje teatral puede servir de ayuda, así como una identificación falsa.</p>"
         },
         "ZZSK8sKBCNivdELW": {
             "name": "Bucear",
+            "skillName": "Bucear",
+            "specialization": "",
             "description": "<p>El usuario está entrenado en el uso y el mantenimiento del equipo de buceo para practicar submarinismo, incluyendo la orientación subacuática, el cálculo del lastre adecuado y los procedimientos de emergencia.</p>"
         },
         "rr03lSoRaKi0vF5o": {
             "name": "Esquivar",
+            "skillName": "Esquivar",
+            "specialization": "",
             "description": "<p>Permite a un investigador esquivar instintivamente golpes, proyectiles lanzados y similares. Un personaje puede intentar utilizar Esquivar hasta que agote su turno de acción.</p>"
         },
         "nCpRDZLGbth7jSm0": {
             "name": "Conducir automóvil",
+            "skillName": "Conducir automóvil",
+            "specialization": "",
             "description": "<p>Cualquiera que posea esta habilidad es capaz de conducir un automóvil o un camión ligero, ejecutar las maniobras habituales y hacerse cargo de los problemas corrientes del vehículo. Si el investigador desea perder a un perseguidor o seguir a alguien, tendrá que hacer una tirada.</p>"
         },
         "P5kEcIG4HfTVyBB9": {
             "name": "Electricidad",
+            "skillName": "Electricidad",
+            "specialization": "",
             "description": "<p>Permite al investigador reparar y modificar equipos eléctricos, como el alternador de un coche, un motor eléctrico, una caja de fusibles o una alarma anti-robo. En la época actual, esta habilidad tiene poco que ver con la Electrónica.</p>"
         },
         "fq4XOIB5VG4rnNfp": {
             "name": "Electrónica",
+            "skillName": "Electrónica",
+            "specialization": "",
             "description": "<p>Para reparar y solucionar problemas de aparatos electrónicos. Permite fabricar artefactos electrónicos sencillos. Esta es una habilidad de la época actual; utiliza Física y Electricidad para los sistemas electrónicos de los años 20.</p>"
         },
         "NSC5Gg9zqtElL3sI": {
             "name": "Charlatanería",
+            "skillName": "Charlatanería",
+            "specialization": "",
             "description": "<p>Charlatanería está expresamente limitada a las artimañas, engaños y distracciones verbales. Las habilidades opuestas a Charlatanería son Charlatanería o Psicología. Al cabo de un breve periodo de tiempo el objetivo se dará cuenta de que ha sido engañado. El efecto de la Charlatanería siempre es transitorio.</p>"
         },
         "3YqZnacWDBBfb1Mk": {
             "name": "Combatir (Cualquiera)",
+            "skillName": "Cualquiera",
+            "specialization": "Combatir",
             "description": "<p>Combatir indica la pericia de un personaje en el combate cuerpo a cuerpo. Puedes invertir puntos de habilidad para adquirir cualquier especialidad. No es posible invertir puntos en la habilidad genérica «Combatir».</p>"
         },
         "GSf76ZJRa4lmxYD8": {
             "name": "Combatir (Hacha)",
+            "skillName": "Hacha",
+            "specialization": "Combatir",
             "description": "<p>Esta habilidad contempla el uso de hachas de leñador de gran tamaño. Una hachuela pequeña se puede utilizar con la habilidad de Pelea básica. Si se lanza, utiliza la habilidad Lanzar.</p>"
         },
         "umeP4DdLNKKtROcP": {
             "name": "Combatir (Pelea)",
+            "skillName": "Pelea",
+            "specialization": "Combatir",
             "description": "<p>Incluye toda forma de combate sin armas o con armas básicas que cualquiera podría agarrar y utilizar, tales como palos (incluyendo palos de críquet o bates de béisbol), cuchillos y armas improvisadas, como una botella o la pata de una silla.</p>"
         },
         "qFxeKEYCM0G7J0st": {
             "name": "Combatir (Motosierra)",
+            "skillName": "Motosierra",
+            "specialization": "Combatir",
             "description": "<p>La primera motosierra a gasolina producida en serie apareció en 1927; sin embargo, existen versiones más antiguas.</p>"
         },
         "SzKEXtIh502TK8je": {
             "name": "Combatir (Mayal)",
+            "skillName": "Mayal",
+            "specialization": "Combatir",
             "description": "<p>Nunchakus, manguales y otras armas medievales similares.</p>"
         },
         "9UwGoXOotrq2UuQ0": {
             "name": "Combatir (Cable)",
+            "skillName": "Cable",
+            "specialization": "Combatir",
             "description": "<p>Un cabo de cualquier material que se utiliza para estrangular. La víctima deberá superar una Maniobra de combate para poder escapar o sufrirá 1D6 puntos de daño cada asalto.</p>"
         },
         "g6Yj4UPySfrE1PRN": {
             "name": "Combatir (Lanza)",
+            "skillName": "Lanza",
+            "specialization": "Combatir",
             "description": "<p>Lanzas y jabalinas. Si se lanza, utiliza la habilidad Lanzar.</p>"
         },
         "jd4P0NO2GL80I9V6": {
             "name": "Combatir (Espada)",
+            "skillName": "Espada",
+            "specialization": "Combatir",
             "description": "<p>Cualquier tipo de hoja de más de 60 cm de largo.</p>"
         },
         "TLFVLJ7054vPSLPh": {
             "name": "Combatir (Lanzar)",
+            "skillName": "Combatir (Lanzar)",
+            "specialization": "",
             "description": "<p>Para impactar un objetivo con un objeto lanzado, o impactar un objetivo con la parte correcta del objeto lanzado (como la hoja de un cuchillo arrojadizo).</p>"
         },
         "3LSXdduWm4m3zFvL": {
             "name": "Combatir (Látigo)",
+            "skillName": "Látigo",
+            "specialization": "Combatir",
             "description": "<p>Látigos y boleadoras.</p>"
         },
         "lQvteecCBlEOmiG9": {
             "name": "Armas de fuego (Cualquiera)",
+            "skillName": "Cualquiera",
+            "specialization": "Armas de fuego",
             "description": "<p>Abarca todo tipo de armas de fuego, así como arcos y ballestas. Puedes invertir puntos de habilidad para adquirir cualquier especialidad. No es posible invertir puntos en la habilidad genérica «Armas de fuego».</p>"
         },
         "hKNkDq0Aef62ELnD": {
             "name": "Artillería",
+            "skillName": "Artillería",
+            "specialization": "",
             "description": "<p>Esta habilidad implica algún tipo de entrenamiento o experiencia militar. El usuario tiene experiencia manejando piezas de artillería en un conflicto armado. Muchas armas de este tipo son demasiado grandes para que las pueda manejar una sola persona.</p>"
         },
         "Qn7frdacZnzJP1QY": {
             "name": "Armas de fuego (Arco)",
+            "skillName": "Arco",
+            "specialization": "Armas de fuego",
             "description": "<p>Empleo de arcos y ballestas, desde los arcos largos medievales hasta los actuales arcos compuestos de gran potencia.</p>"
         },
         "D6IyfCLJdauxw2wR": {
             "name": "Armas de fuego (Lanzallamas)",
+            "skillName": "Lanzallamas",
+            "specialization": "Armas de fuego",
             "description": "<p>Armas que proyectan un chorro ardiente de líquido o gas inflamable. El operador puede cargar con él o se puede montar sobre un vehículo.</p>"
         },
         "LSj6hSaTqqS0AN5P": {
             "name": "Armas de fuego (Arma corta)",
+            "skillName": "Arma corta",
+            "specialization": "Armas de fuego",
             "description": "<p>Se utiliza para disparar pistolas de repetición. En el caso de pistolas ametralladoras en juegos ambientados en la época actual, utiliza la especialidad de Subfusil cuando se disparen ráfagas.</p>"
         },
         "qmWp0SifJJQYmMdt": {
             "name": "Armas de fuego (Armamento pesado)",
+            "skillName": "Armamento pesado",
+            "specialization": "Armas de fuego",
             "description": "<p>Para utilizar lanzagranadas, cohetes anti-tanque, etc.</p>"
         },
         "LTpZ5LPm3VXy5GPa": {
             "name": "Armas de fuego (Ametralladora)",
+            "skillName": "Ametralladora",
+            "specialization": "Armas de fuego",
             "description": "<p>Armas montadas sobre un bípode o trípode que disparan ráfagas. Si se hacen disparos individuales utilizando un bípode, utiliza la especialidad de Fusil.</p>"
         },
         "n2t8DoHOdQCbu4PN": {
             "name": "Armas de fuego (Fusil/Escopeta)",
+            "skillName": "Fusil/Escopeta",
+            "specialization": "Armas de fuego",
             "description": "<p>Con esta habilidad se puede disparar cualquier tipo de fusil (ya sea de cerrojo, de acción de palanca o semiautomático) o escopeta de perdigones. Usa esta especialidad cuando se utilice un fusil de asalto para efectuar un solo disparo.</p>"
         },
         "scx7sojGWZZ6dAud": {
             "name": "Armas de fuego (Subfusil)",
+            "skillName": "Subfusil",
+            "specialization": "Armas de fuego",
             "description": "<p>Utiliza esta habilidad para disparar cualquier tipo de pistola ametralladora o metralleta; también para rifles de asalto en modo ráfaga.</p>"
         },
         "LETQHjlX2DMNgfwH": {
             "name": "Primeros auxilios",
+            "skillName": "Primeros auxilios",
+            "specialization": "",
             "description": "<p>El usuario es capaz de proporcionar asistencia médica de urgencia: aplicar un torniquete, suturar heridas superficiales, estabilizar a un herido grave, tratar a alguien que ha sufrido envenenamiento o una descarga eléctrica, etc.</p>"
         },
         "W224e1hgGlfdPZV5": {
             "name": "Historia",
+            "skillName": "Historia",
+            "specialization": "",
             "description": "<p>Permite a un investigador recordar la importancia de un país, ciudad, región o persona, en la medida en que sea pertinente. Un éxito puede proporcionar información de fondo sobre una determinada localidad, su historia política, la historia popular o los hechos de importancia.</p>"
         },
         "OmJRX92EodgGHf75": {
             "name": "Hipnosis",
+            "skillName": "Hipnosis",
+            "specialization": "",
             "description": "<p>El usuario es capaz de inducir un estado de trance en un objetivo dispuesto, que experimenta una mayor sugestionabilidad, relajación y concentración. El hipnotizador puede intentar recordar al sujeto sucesos olvidados o suprimidos.</p>"
         },
         "zqlNs7cqzgR7OLay": {
             "name": "Intimidar",
+            "skillName": "Intimidar",
+            "specialization": "",
             "description": "<p>La intimidación puede adoptar muchas formas, incluyendo la fuerza física, la manipulación psicológica y las amenazas. Se utiliza para atemorizar a alguien hasta conseguir que actúe de una forma determinada o revele información. Las habilidades opuestas son Intimidar o Psicología.</p>"
         },
         "9Npk5LUBkkAc74E2": {
             "name": "Saltar",
+            "skillName": "Saltar",
+            "specialization": "",
             "description": "<p>Con un éxito, el investigador puede saltar hacia arriba o hacia abajo verticalmente, o saltar horizontalmente desde parado o en carrera. La distancia que puede saltar depende del grado de éxito.</p>"
         },
         "QiyvG1WGgd91x2ll": {
             "name": "Lengua (Checo)",
+            "skillName": "Checo",
+            "specialization": "Lengua",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "UDA0QQZiZYoM4Ygq": {
             "name": "Lengua (Holandés)",
+            "skillName": "Holandés",
+            "specialization": "Lengua",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "vN3UnBH13YTvw2CC": {
             "name": "Lengua (Inglés)",
+            "skillName": "Inglés",
+            "specialization": "Lengua",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "CQ2MolB7FqpKFAyY": {
             "name": "Lengua (Alemán)",
+            "skillName": "Alemán",
+            "specialization": "Lengua",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "TFwiqXNmo55bOoBK": {
             "name": "Lengua (Otra)",
+            "skillName": "Otra",
+            "specialization": "Lengua",
             "description": "<p>Al escoger esta habilidad, se debe especificar el idioma exacto y anotarlo junto a la habilidad. Un individuo puede conocer varios idiomas, pero cada uno requerirá una inversión de puntos de habilidad.</p>"
         },
         "bLREcyXP11sbPOiv": {
             "name": "Lengua Propia",
+            "skillName": "Lengua Propia",
+            "specialization": "",
             "description": "<p>La lengua materna de un personaje. El valor inicial es igual a la puntuación Normal de EDU del personaje. Al escoger esta habilidad, se debe especificar el idioma exacto y anotarlo junto a la habilidad.</p>"
         },
         "Ifs8b6yyX9EJBUTA": {
             "name": "Lengua (Polaco)",
+            "skillName": "Polaco",
+            "specialization": "Lengua",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "XD3BVS0ZlcbW3vQG": {
             "name": "Lengua (Ruso)",
+            "skillName": "Ruso",
+            "specialization": "Lengua",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "3l5QfWwh0RqDhRD2": {
             "name": "Lengua (Suajili)",
+            "skillName": "Suajili",
+            "specialization": "Lengua",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "AHvTw8X14vEPwKTM": {
             "name": "Lengua (Yoruba)",
+            "skillName": "Yoruba",
+            "specialization": "Lengua",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "mgL5qsMSLolwosWA": {
             "name": "Lengua (Zulú)",
+            "skillName": "Zulú",
+            "specialization": "Lengua",
             "description": "<p>Véase Lengua Propia si se aprendió en la infancia como idioma materno.</p>"
         },
         "EyKlgxrBhFUZsEJR": {
             "name": "Derecho",
+            "skillName": "Derecho",
+            "specialization": "",
             "description": "<p>Representa la probabilidad de conocer una determinada ley, precedente judicial, maniobra legal o procedimiento jurídico. Cuando se utiliza esta habilidad en un país extranjero, el nivel de dificultad puede aumentar.</p>"
         },
         "f6cC3pKfbHfUQr31": {
             "name": "Buscar libros",
+            "skillName": "Buscar libros",
+            "specialization": "",
             "description": "<p>Buscar libros sirve para que el investigador encuentre una fuente documental, como un libro, un periódico o una referencia concreta dentro de una biblioteca, una base de datos o un conjunto de documentos, siempre y cuando se encuentre allí lo que busca. El empleo de esta habilidad requiere varias horas de búsqueda ininterrumpida.</p>"
         },
         "TjRJDTBlFtx08yOT": {
             "name": "Escuchar",
+            "skillName": "Escuchar",
+            "specialization": "",
             "description": "<p>Mide la capacidad del investigador para interpretar y comprender sonidos, incluyendo conversaciones oídas al azar, murmullos tras una puerta cerrada y palabras susurradas en una cafetería.</p>"
         },
         "3wOOmwru7IJoVSEa": {
             "name": "Cerrajería",
+            "skillName": "Cerrajería",
+            "specialization": "",
             "description": "<p>Un cerrajero es capaz de abrir la puerta de un coche, hacerle un puente, desbloquear la ventana de una biblioteca, resolver cajas rompecabezas y vulnerar los sistemas de alarma comerciales habituales. El usuario puede hacer llaves y reparar o forzar cerraduras utilizando ganzúas u otras herramientas.</p>"
         },
         "j4n7mooT4Y0NWQHw": {
             "name": "Conocimiento (Cualquiera)",
+            "skillName": "Cualquiera",
+            "specialization": "Conocimiento",
             "description": "<p>Esta habilidad representa la comprensión experta de un personaje sobre una materia que se sale de los límites normales del conocimiento humano. Las especialidades de Conocimiento deberán ser específicas y poco frecuentes.</p>"
         },
         "ySzVwKOtmlKTl2IF": {
             "name": "Mecánica",
+            "skillName": "Mecánica",
+            "specialization": "",
             "description": "<p>Permite al investigador reparar una máquina averiada o crear una nueva. Se pueden realizar trabajos básicos de carpintería y fontanería, además de construir objetos (como un sistema de poleas) y reparar artículos (como una bomba de vapor).</p>"
         },
         "J3T3udUgUenlApDh": {
             "name": "Medicina",
+            "skillName": "Medicina",
+            "specialization": "",
             "description": "<p>El usuario diagnostica y trata accidentes, lesiones, enfermedades, envenenamientos, etc., y hace recomendaciones de salud pública. Esta habilidad puede ser utilizada para curar a los investigadores que hayan sufrido daño.</p>"
         },
         "AOytQjrLm54TbetT": {
             "name": "Naturaleza",
+            "skillName": "Naturaleza",
+            "specialization": "",
             "description": "<p>Originalmente el estudio de la vida vegetal y animal en su entorno. Por el siglo XIX este estudio se había separado en ramas especializadas. Permite identificar plantas y animales, sus propiedades y comportamiento.</p>"
         },
         "Dt7rNCAINeRtJ3oZ": {
             "name": "Orientarse",
+            "skillName": "Orientarse",
+            "specialization": "",
             "description": "<p>Permite al usuario encontrar su camino en condiciones de tormenta o buen tiempo, de día o de noche. Los de mayor habilidad están familiarizados con la navegación por las estrellas.</p>"
         },
         "3NYhwfhkFgLva5Hu": {
             "name": "Ciencias ocultas",
+            "skillName": "Ciencias ocultas",
+            "specialization": "",
             "description": "<p>El usuario es capaz de reconocer las palabras, conceptos, tradiciones populares y parafernalia ocultista, así como identificar grimorios de magia y códigos de ocultismo. Esta habilidad no se aplica a los hechizos y la magia de los Mitos de Cthulhu.</p>"
         },
         "vKgJnvBN8HekdVuC": {
             "name": "Conducir maquinaria",
+            "skillName": "Conducir maquinaria",
+            "specialization": "",
             "description": "<p>Necesaria para conducir y operar un tanque, un buldócer, una excavadora o cualquier otra máquina de construcción a gran escala. Dependiendo del tipo de maquinaria, el Guardián podrá elevar el nivel de dificultad.</p>"
         },
         "maCSb7i5dgpLuyWm": {
             "name": "Persuasión",
+            "skillName": "Persuasión",
+            "specialization": "",
             "description": "<p>Usar Persuasión para convencer a un objetivo sobre una idea, concepto o creencia concretos mediante argumentos razonados, debate y discusión. A diferencia de Encanto y Charlatanería, Persuasión puede usarse para convencer a alguien mediante el debate prolongado.</p>"
         },
         "ItX5uAZpi3Vhct2M": {
             "name": "Pilotar (Aeronave)",
+            "skillName": "Aeronave",
+            "specialization": "Pilotar",
             "description": "<p>Comprende y es cada vez más competente con una clase general de aeronaves. En cualquier aterrizaje, incluso en condiciones de emergencia, será necesaria una tirada de Pilotar.</p>"
         },
         "NyaK92bFsoDqJa0P": {
             "name": "Pilotar (Cualquiera)",
+            "skillName": "Cualquiera",
+            "specialization": "Pilotar",
             "description": "<p>El equivalente aéreo o náutico de Conducir automóvil; esta es la habilidad de maniobra para artilugios voladores o flotantes. Elige una especialización al adquirir esta habilidad.</p>"
         },
         "1sACBt2JVCE3A7Aq": {
             "name": "Pilotar (Embarcación)",
+            "skillName": "Embarcación",
+            "specialization": "Pilotar",
             "description": "<p>Comprende el comportamiento de embarcaciones pequeñas a motor y a vela en viento, tormentas y mareas, y puede leer la acción de las olas y el viento.</p>"
         },
         "TTKV5w5Hhzdj4NRV": {
             "name": "Psicoanálisis",
+            "skillName": "Psicoanálisis",
+            "specialization": "",
             "description": "<p>La habilidad se refiere a toda la gama de terapias emocionales, no solo a los procedimientos freudianos. Se puede utilizar para restaurar la Cordura perdida. La terapia formal suele requerir sesiones continuas a lo largo del tiempo.</p>"
         },
         "JchiW0I3ovhWi1XQ": {
             "name": "Psicología",
+            "skillName": "Psicología",
+            "specialization": "",
             "description": "<p>Habilidad de percepción común a todos los humanos; permite al usuario estudiar a un individuo y formarse una idea de su personalidad, motivaciones o sinceridad. También puede usarse para detectar si alguien está mintiendo.</p>"
         },
         "NsKI3nCDSwJJqvBr": {
             "name": "Lectura de labios",
+            "skillName": "Lectura de labios",
+            "specialization": "",
             "description": "<p>Esta habilidad permite al investigador 'escuchar' una conversación sin necesitar escuchar las palabras, siempre que pueda ver los labios del hablante con claridad.</p>"
         },
         "AFT9AreCy9usPVFt": {
             "name": "Equitación",
+            "skillName": "Equitación",
+            "specialization": "",
             "description": "<p>Esta habilidad se aplica a caballos de silla, burros y mulas, y otorga conocimiento del cuidado básico del animal de montura y el equipo de montar. En caso de que el corcel se encabrite, las posibilidades de mantenerse montado equivalen a la habilidad de Equitación.</p>"
         },
         "rLWCxomxG1VUpw7m": {
             "name": "Ciencia (Cualquiera)",
+            "skillName": "Cualquiera",
+            "specialization": "Ciencia",
             "description": "<p>La aptitud teórica y práctica con una especialidad científica debería indicar cierto grado de educación y experiencia formalizadas. Las especialidades incluyen Astronomía, Biología, Botánica, Química, Criptografía, Geología, Farmacología, Física, Zoología, etc.</p>"
         },
         "H94tfiCLGNcm0UWY": {
             "name": "Ciencia (Astronomía)",
+            "skillName": "Astronomía",
+            "specialization": "Ciencia",
             "description": "<p>El usuario es capaz de determinar qué estrellas y planetas hay en el firmamento en un día o momento determinado, cuándo ocurrirá un eclipse o una lluvia de meteoritos, y el nombre de las estrellas más importantes.</p>"
         },
         "AXIhIEqTLrxOQSpl": {
             "name": "Ciencia (Biología)",
+            "skillName": "Biología",
+            "specialization": "Ciencia",
             "description": "<p>El estudio de la vida y los organismos vivos, incluyendo la citología, ecología, genética, histología, microbiología y fisiología. Con esta habilidad se puede desarrollar una vacuna contra una espantosa bacteria de los Mitos.</p>"
         },
         "s1GRdnk9OvsizMhb": {
             "name": "Ciencia (Botánica)",
+            "skillName": "Botánica",
+            "specialization": "Ciencia",
             "description": "<p>El estudio de la vida vegetal, incluyendo la clasificación de especies, su estructura, crecimiento, reproducción, propiedades químicas y microscopía. Permite identificar las propiedades de una planta concreta.</p>"
         },
         "Lxz1gc7mgrBJaCpH": {
             "name": "Ciencia (Química)",
+            "skillName": "Química",
+            "specialization": "Ciencia",
             "description": "<p>Estudia la composición de las sustancias, los efectos de la temperatura, la energía y la presión sobre ellas, así como la forma en que interactúan entre ellas. Con Química se pueden crear o extraer compuestos químicos complejos, incluyendo explosivos sencillos, venenos, gases y ácidos.</p>"
         },
         "E3ba7u1t7OZMluIC": {
             "name": "Ciencia (Criptografía)",
+            "skillName": "Criptografía",
+            "specialization": "Ciencia",
             "description": "<p>El estudio de códigos y lenguajes secretos. Permite identificar, crear y/o descifrar un código. Descifrar un código puede ser un trabajo muy meticuloso que requiere un extenso periodo de investigación.</p>"
         },
         "9oZFhjMbs8EenCzg": {
             "name": "Ciencia (Ingeniería)",
+            "skillName": "Ingeniería",
+            "specialization": "Ciencia",
             "description": "<p>Aunque técnicamente no es una ciencia, toma los hallazgos científicos y los utiliza para producir aplicaciones prácticas, tales como máquinas, estructuras y materiales.</p>"
         },
         "AfuFmd4JBJSYAQ2V": {
             "name": "Ciencia (Medicina forense)",
+            "skillName": "Medicina forense",
+            "specialization": "Ciencia",
             "description": "<p>El análisis e identificación de pruebas. Normalmente asociado a la investigación de la escena de un crimen: examen de huellas dactilares, ADN, pelo y fluidos corporales.</p>"
         },
         "QWwBtkPT0RhP5uki": {
             "name": "Ciencia (Geología)",
+            "skillName": "Geología",
+            "specialization": "Ciencia",
             "description": "<p>Se utiliza para determinar la edad aproximada de un estrato rocoso, reconocer tipos de fósiles, distinguir minerales y cristales, localizar prometedores yacimientos petroleros o mineros.</p>"
         },
         "qcmta9i0zjHadghV": {
             "name": "Ciencia (Matemáticas)",
+            "skillName": "Matemáticas",
+            "specialization": "Ciencia",
             "description": "<p>El estudio de los números y la lógica. Esta habilidad permite la identificación de geometrías no-euclidianas, la resolución de fórmulas enigmáticas, y el desencriptado de patrones o códigos complejos.</p>"
         },
         "uXbRHCLCZnGx0ysV": {
             "name": "Ciencia (Meteorología)",
+            "skillName": "Meteorología",
+            "specialization": "Ciencia",
             "description": "<p>El estudio científico de la atmósfera, incluyendo sistemas y patrones meteorológicos y fenómenos atmosféricos. Permite determinar patrones climáticos y anticipar fenómenos como la lluvia, la nieve y la niebla.</p>"
         },
         "Fak4CC0IY1tCVLrO": {
             "name": "Ciencia (Farmacología)",
+            "skillName": "Farmacología",
+            "specialization": "Ciencia",
             "description": "<p>El estudio de compuestos químicos y su efecto en organismos vivos. Incluye la formulación, creación y administración de medicamentos. La aplicación de esta habilidad garantiza la seguridad y efectividad del empleo de medicamentos farmacéuticos.</p>"
         },
         "GqsZ1EXZq9jFU86U": {
             "name": "Ciencia (Física)",
+            "skillName": "Física",
+            "specialization": "Ciencia",
             "description": "<p>Proporciona una comprensión teórica de la presión, los materiales, el movimiento, el magnetismo, la electricidad, la óptica, la radioactividad y sus fenómenos relacionados.</p>"
         },
         "wSJUubq8AOk07mkM": {
             "name": "Ciencia (Zoología)",
+            "skillName": "Zoología",
+            "specialization": "Ciencia",
             "description": "<p>El estudio de la biología relacionada específicamente con el reino animal, incluyendo la estructura, evolución, clasificación y hábitos de comportamiento de los animales, tanto vivos como extintos.</p>"
         },
         "wW2JwjBoFdtZmVFy": {
             "name": "Juego de manos",
+            "skillName": "Juego de manos",
+            "specialization": "",
             "description": "<p>Permite ocultar o enmascarar visualmente un objeto o varios objetos, quizás con escombros, tela u otras interrupciones en el campo de visión del objetivo. También sirve para hacer trucos de manos.</p>"
         },
         "vEjTaE4yLL3R3No0": {
             "name": "Descubrir",
+            "skillName": "Descubrir",
+            "specialization": "",
             "description": "<p>Permite al usuario encontrar una puerta o compartimento secretos, detectar a un intruso escondido, dar con una pista apenas visible, reconocer un automóvil que se ha vuelto a pintar, o descubrir a un grupo preparado para una emboscada.</p>"
         },
         "jeZixExzr8y2s02A": {
             "name": "Sigilo",
+            "skillName": "Sigilo",
+            "specialization": "",
             "description": "<p>El arte de moverse silenciosamente y/o ocultarse, sin alertar a quienes podrían oír o ver al investigador. Cuando se intenta evitar la detección, el nivel de dificultad puede basarse en la habilidad de Descubrir del oponente.</p>"
         },
         "5cY4EZT0BEvc451N": {
             "name": "Supervivencia (Montaña)",
+            "skillName": "Montaña",
+            "specialization": "Supervivencia",
             "description": "<p>Véase Supervivencia (Cualquiera) para más detalles. Especialidad para entornos alpinos y de montaña.</p>"
         },
         "d9PfOGTOMewjVLaI": {
             "name": "Supervivencia (Cualquiera)",
+            "skillName": "Cualquiera",
+            "specialization": "Supervivencia",
             "description": "<p>El conocimiento de esta habilidad proporciona la experiencia necesaria para sobrevivir en entornos extremos, como el desierto o el ártico. Incluye el conocimiento de cómo encontrar comida y agua, construir refugios y evitar peligros naturales.</p>"
         },
         "Qcn8J2tDv0hSpmlG": {
             "name": "Supervivencia (Ártico)",
+            "skillName": "Ártico",
+            "specialization": "Supervivencia",
             "description": "<p>Véase Supervivencia (Cualquiera) para más detalles. Especialidad para entornos árticos y polares.</p>"
         },
         "tMzayLwHtShtzB8v": {
             "name": "Supervivencia (Desierto)",
+            "skillName": "Desierto",
+            "specialization": "Supervivencia",
             "description": "<p>Véase Supervivencia (Cualquiera) para más detalles. Especialidad para entornos desérticos.</p>"
         },
         "R4nmMxE2M2UJtfsf": {
             "name": "Supervivencia (Mar)",
+            "skillName": "Mar",
+            "specialization": "Supervivencia",
             "description": "<p>Véase Supervivencia (Cualquiera) para más detalles. Especialidad para entornos marinos y costeros.</p>"
         },
         "8pj9Xp5q6NaTZoRr": {
             "name": "Supervivencia (Bosque)",
+            "skillName": "Bosque",
+            "specialization": "Supervivencia",
             "description": "<p>Véase Supervivencia (Cualquiera) para más detalles. Especialidad para entornos boscosos y selváticos.</p>"
         },
         "Gfe9SNdK7GdDLYBD": {
             "name": "Nadar",
+            "skillName": "Nadar",
+            "specialization": "",
             "description": "<p>La capacidad de flotar y moverse a través del agua u otro líquido. Solo se tira por Nadar en momentos de crisis o peligro, o cuando el investigador lleve a cabo una tarea difícil en el agua.</p>"
         },
         "z3ZBKreyGONlISvy": {
             "name": "Seguir rastros",
+            "skillName": "Seguir rastros",
+            "specialization": "",
             "description": "<p>Con Seguir rastros, un investigador puede seguir el rastro de una persona, vehículo o animal sobre tierra y plantas/hojas. Factores como el tiempo transcurrido y las condiciones climáticas pueden aumentar la dificultad.</p>"
         }
     }

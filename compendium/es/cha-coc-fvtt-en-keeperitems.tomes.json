@@ -1,5 +1,11 @@
 {
     "label": "Tomos",
+    "mapping": {
+        "spells": {
+            "path": "system.itemDocuments",
+            "converter": "tomeSpells"
+        }
+    },
     "entries": {
         "iNa1OARnrjQlC3x6": {
             "description": "<p>La forma original es desconocida, pero numerosas versiones manuscritas circularon durante largo tiempo entre los eruditos medievales. Ya en el siglo XII esta versión se daba por perdida. Es un inmenso compendio que abarca casi todos los aspectos del Mythos, y una referencia competente sobre la mayoría de los temas, incluidos gráficos y mapas estelares.</p>",

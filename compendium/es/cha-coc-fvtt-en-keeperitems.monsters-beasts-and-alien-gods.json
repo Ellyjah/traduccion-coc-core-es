@@ -5,7 +5,9 @@
             "description": "<p>Aparentemente no es nativo de este planeta, la forma proteica y la mente cínica de Abhoth sugieren parentesco con Tsathoggua. Las oscuras cavernas donde habita, de las que nunca sale, podrían ser parte de N'Kai, un mundo subterráneo bajo Norteamérica. Algunos informes sitúan estas cavernas directamente bajo la aldea de Dunwich, en Nueva Inglaterra.</p><p>Monstruos obscenos se forman constantemente en la masa gris y se alejan de su progenitor. Los tentáculos de Abhoth atrapan muchos de sus engendros y los devuelve a la masa primordial, pero más consiguen escapar. Si alguien se acerca a Abhoth, los engendros que se desprenden continuamente de su cuerpo se vuelven más numerosos, y pueden hostigar o atacar a los investigadores.</p>",
             "items": {
                 "4xFLLsYM74LYRfO0": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "ILhX1CheOEJfvTsl": {
                     "name": "Combate"
@@ -19,13 +21,17 @@
                     "name": "Lanzar Red"
                 },
                 "RwWw9N2GFxYw7x6T": {
-                    "name": "Combate (Lanzar Red)"
+                    "name": "Combate (Lanzar Red)",
+                    "skillName": "Lanzar Red",
+                    "specialization": "Combate"
                 },
                 "Wr71SBtP3siz2RWD": {
                     "name": "Combate"
                 },
                 "aRaqvFyGplguGNqd": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "krWmQ5tWW6L1qGBS": {
                     "name": "Mordisco"
@@ -39,7 +45,9 @@
             "description": "<p>Azathoth es el gobernante de los Dioses y ha existido desde el principio del universo. Mora más allá del espacio-tiempo normal, en el centro del universo, donde su cuerpo amorfo se retuerce sin cesar al monótono tañido de una flauta. Los dioses menores danzan inconscientemente alrededor de Azathoth al son de esa misma música. Azathoth es descrito como ciego e idiota, un «caótico monstruo nuclear». Los impulsos de Azathoth son inmediatamente satisfechos por Nyarlathotep.</p><p>Azathoth apenas es adorado, pues el dios no ofrece ni siquiera gratitud a cambio. Generalmente los humanos lo convocan por accidente, provocando así desastre y horror sin querer. Solo los criminalmente dementes adorarían conscientemente a semejante ser.</p>",
             "items": {
                 "R9JsMXsMIt4o2noc": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "jmiwEjnA16rkChAd": {
                     "name": "Domina a todos los Dioses Menores y gran parte del universo; afortunadamente tiene 0 INT."
@@ -59,7 +67,9 @@
                     "name": "Combate"
                 },
                 "qW4vIhS72YSVSL34": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -70,13 +80,19 @@
                     "name": "Combate"
                 },
                 "MbfOMQB056VGX0uG": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "kw9eRLZH6i5NUM7q": {
-                    "name": "Detectar lo Oculto [ecolocalización]"
+                    "name": "Detectar lo Oculto [ecolocalización]",
+                    "skillName": "Detectar lo Oculto [ecolocalización]",
+                    "specialization": ""
                 },
                 "u40Xk4BYIGbun2en": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -84,22 +100,32 @@
             "description": "<p>El oso negro es con diferencia el tipo de oso más común en América del Norte. Es el único oso que probablemente se encuentre en el este de los Estados Unidos.</p>",
             "items": {
                 "RoJMNHL3AqhgadOK": {
-                    "name": "Trepar"
+                    "name": "Trepar",
+                    "skillName": "Trepar",
+                    "specialization": ""
                 },
                 "U7rR983dLEB5RaL6": {
                     "name": "Combate"
                 },
                 "WZwHvwhDmGWVjIIr": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "gwdpl6r0eCCyVMHN": {
-                    "name": "Escuchar"
+                    "name": "Escuchar",
+                    "skillName": "Escuchar",
+                    "specialization": ""
                 },
                 "xJEPmxVpkdAuYyun": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "zTKnVwUvRxFHRC43": {
-                    "name": "Olfatear Presa"
+                    "name": "Olfatear Presa",
+                    "skillName": "Olfatear Presa",
+                    "specialization": ""
                 }
             }
         },
@@ -110,7 +136,9 @@
             "description": "<p>Esta raza interestelar sirve frecuentemente a Hastur el Innombrable y puede ser convocada para participar en rituales. Compuestos de materia convencional, son vulnerables a las armas ordinarias, como las pistolas. Viviendo en el espacio interestelar, los byakhee no tienen bases en la Tierra, pero pueden ser invocados para realizar actos o servir de monturas, transportando a los jinetes por el espacio interestelar.</p>",
             "items": {
                 "8yMyFJ6adXBXUJil": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "AriA7iYnJgNELDVo": {
                     "name": "Morder y Sujetar (mnvr)"
@@ -122,13 +150,19 @@
                     "name": "40% de probabilidades de conocer 1D4 hechizos (puede estar relacionado con Hastur y seres asociados)"
                 },
                 "QeRov5JgCigpahA3": {
-                    "name": "Escuchar"
+                    "name": "Escuchar",
+                    "skillName": "Escuchar",
+                    "specialization": ""
                 },
                 "Uw1Ze3PJ83tqvfdw": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "Z0StPzgdILXfzr0f": {
-                    "name": "Detectar lo Oculto"
+                    "name": "Detectar lo Oculto",
+                    "skillName": "Detectar lo Oculto",
+                    "specialization": ""
                 }
             }
         },
@@ -136,13 +170,17 @@
             "description": "<p>Chaugnar Faugn se halla agazapado en una cueva en las montañosas tierras de Asia, guardado día y noche por siervos subhumanos vagamente humanoides que celebran ritos tan horribles que nadie se atreve a describirlos. Generalmente Chaugnar Faugn permanece inmóvil sobre su pedestal, como una grotesca estatua. Las leyendas afirman que algún día llegará el «Acólito Blanco» para trasladar a Chaugnar Faugn a un nuevo territorio.</p><p>Chaugnar Faugn es venerado principalmente por el pueblo subhumano tcho-tcho de la meseta de Tsang. Además, tiene cultos dispersos entre los humanos de Asia Central. Algunos de estos han comenzado a expandirse, como The Blood, que emigró a Montreal, Canadá, en el siglo XVIII.</p>",
             "items": {
                 "LTID6CMAoD24MNxP": {
-                    "name": "Combate (Resistir)"
+                    "name": "Combate (Resistir)",
+                    "skillName": "Resistir",
+                    "specialization": "Combate"
                 },
                 "OTy9iJz7HD5wDHjr": {
                     "name": "Invocar/Atar Hermano de Chaugnar Faugn"
                 },
                 "R9k5azihJxFn2eDK": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "d2qbRCpCrxFPGYly": {
                     "name": "Contactar con la Deidad: Chaugnar Faugn"
@@ -171,7 +209,9 @@
             "description": "<p>Estas criaturas son como inmensos calamares terrestres; sus cuerpos alargados y vermiformes están recubiertos de baba. Un sonido de cántico les acompaña. Estos poderosos excavadores viven más de mil años y son protectores de sus crías. El ctnoniano más importante es el gigantesco Shudde M'ell.</p><p>Todos los estadios de los ctnoníanos se comunican mediante telepatía y pueden así contactar con otro de su raza en cualquier parte del mundo. Solo los adultos pueden controlar telepáticamente a miembros de otras especies con este poder. Pueden perforar la roca como si fuera mantequilla y no necesitan respirar. Son extremadamente susceptibles al agua; su revestimiento de baba los protege de pequeñas cantidades, pero la inmersión total destruye a un ctnoniano.</p>",
             "items": {
                 "2uY5MEVB56HYKq0j": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "5lhxtvI9rjaEtcIo": {
                     "name": "Sujetar y Drenar (mnvr)"
@@ -186,10 +226,14 @@
                     "name": "Aplastamiento"
                 },
                 "pmqKJ2AIao0IhRW8": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "uWx7j4j0UFcZvbE5": {
-                    "name": "Combate (Aplastamiento)"
+                    "name": "Combate (Aplastamiento)",
+                    "skillName": "Aplastamiento",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -197,10 +241,14 @@
             "description": "<p>Un color es un organismo consciente que se manifiesta como color puro: no es gaseoso, sino incorpóreo. Cuando se mueve, es visible como una mancha amorfa y reluciente de color, rodando y brillando en tonos que no tienen equivalente en el espectro conocido. Cuando se alimenta, la piel y el rostro de su víctima brillan con ese color. Los contadores Geiger registran su presencia como una ráfaga distintiva de radiación.</p><p>Los colores llegan del espacio profundo. Como larva, se infiltra en el ecosistema provocando un crecimiento tremendo pero enfermizo. La fruta sabe amarga. Los insectos y animales nacen deformes. Por las noches, toda la vegetación brilla con el color. Al madurar, el color drena la fuerza vital del área. La luz brillante inhibe a un color; pasa las horas de luz del día en escondites oscuros y fríos, preferiblemente bajo el agua.</p>",
             "items": {
                 "CgJDLl1TmJ05Pkam": {
-                    "name": "Combate (Opuesto)"
+                    "name": "Combate (Opuesto)",
+                    "skillName": "Opuesto",
+                    "specialization": "Combate"
                 },
                 "E6er3KjOUye4n6qU": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "NnqGISDrmmwZ78jz": {
                     "name": "Ataque Mental"
@@ -214,16 +262,22 @@
             "description": "<p>Pájaros comunes como la urraca, el cuervo y la grajilla no suponen normalmente ninguna amenaza para los humanos; sin embargo, en el género de terror estas criaturas a veces se convierten en enemigos. Las aves más grandes pueden suponer posibles amenazas. Solo las aves más grandes atacarán a los humanos, aunque los buitres atacarán a cualquier presa indefensa.</p>",
             "items": {
                 "Z3kNNpJdUjDAJhos": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "n9I3qSDu1EYoEIcy": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "xVJOd1GcANLSr6EP": {
                     "name": "Combate"
                 },
                 "xwjjBHIbe5ShCoMw": {
-                    "name": "Detectar lo Oculto"
+                    "name": "Detectar lo Oculto",
+                    "skillName": "Detectar lo Oculto",
+                    "specialization": ""
                 }
             }
         },
@@ -234,16 +288,22 @@
                     "name": "Combate"
                 },
                 "K0GgdpH03wzrshO0": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "QymUr8EvLsPWg7Ro": {
                     "name": "conoce al menos 1D10 hechizos."
                 },
                 "VWQufEST7OnDnU5p": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "bg1vZZ6iI0MtoaoD": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 }
             }
         },
@@ -254,19 +314,27 @@
                     "name": "Combate"
                 },
                 "TRJC47kbeWvjiUqN": {
-                    "name": "Sigilo [bajo el agua]"
+                    "name": "Sigilo [bajo el agua]",
+                    "skillName": "Sigilo [bajo el agua]",
+                    "specialization": ""
                 },
                 "XKpTSjRmBKEVJJc1": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "Z6w3Wmg00zSXNE9W": {
                     "name": "Morder y Sujetar (mnvr)"
                 },
                 "obdtYoyHXZvG4ytJ": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "zzX2aGbXFTL5TyEy": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 }
             }
         },
@@ -283,10 +351,14 @@
                     "name": "Todos los hechizos relacionados con entidades de fuego y consigo mismo"
                 },
                 "c2BsWWbEK0i8RDTL": {
-                    "name": "Combate (Resistir)"
+                    "name": "Combate (Resistir)",
+                    "skillName": "Resistir",
+                    "specialization": "Combate"
                 },
                 "eVqywj0L4naJ8VhV": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -300,7 +372,9 @@
                     "name": "Combate"
                 },
                 "cyXUsPwdlYUjrz3q": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -314,7 +388,9 @@
                     "name": "cualquier hechizo relacionado con ver o viajar a otros mundos, planos y dimensiones, y los que el Guardián considere apropiados"
                 },
                 "iymdgIzh5vxlpo1A": {
-                    "name": "Combate (Engullir)"
+                    "name": "Combate (Engullir)",
+                    "skillName": "Engullir",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -322,16 +398,24 @@
             "description": "<p>Estos seres son enormes masas retorciéndose, formadas de tentáculos negros y correosos. Por la superficie de estas cosas hay grandes bocas fruncidas que gotean baba verde. Bajo las criaturas, los tentáculos terminan en pezuñas negras sobre las que estampan. Los monstruos se asemejan vagamente a árboles en silueta —los troncos siendo las patas cortas y las copas representadas por los cuerpos que se ramifican. El conjunto de estas cosas huele a sepultura abierta. Los Retoños Oscuros miden entre 4 y 6 metros de altura.</p><p>Tales entidades son los «jóvenes» referidos en el epíteto de Shub-Niggurath, «Cabra Negra del Bosque con Mil Jóvenes». Actúan como intermediarios de Shub-Niggurath en la aceptación de sacrificios y la propagación de su fe.</p>",
             "items": {
                 "4vwsD6w4F7yJjGcs": {
-                    "name": "Combate (Pisotear)"
+                    "name": "Combate (Pisotear)",
+                    "skillName": "Pisotear",
+                    "specialization": "Combate"
                 },
                 "4xjn5Fm5mh4v5kq6": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "FkxifjlP1tnDYksP": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "IS2LUN7pqJIDaLnv": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "QpszM5TIx2YNJuRF": {
                     "name": "Agarrar (mnvr)"
@@ -351,7 +435,9 @@
             "description": "<p>Los híbridos de Hombre Marino son la progenie del apareamiento entre hombres marinos y humanos. Aunque la descendencia de tales uniones suele nacer como humanos normales, los cambios en apariencia y fisiología tienden a ocurrir en la adolescencia tardía —comúnmente conocido como el «Aspecto de Innsmouth». En la madurez, la mayoría de los híbridos muestran alguna forma de deformidad grave y se retiran a la privacidad de sus hogares con persianas cerradas. En pocos años, el híbrido sufre la transformación final en un hombre marino.</p>",
             "items": {
                 "5kGqc2tO21htLUYP": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "EkFC5Y9R1yhqePxf": {
                     "name": "10% de probabilidades de conocer 1D3 hechizos (solo híbridos más antiguos)"
@@ -360,19 +446,29 @@
                     "name": "Combate"
                 },
                 "RQPOabrNSiX6zsvp": {
-                    "name": "Escuchar"
+                    "name": "Escuchar",
+                    "skillName": "Escuchar",
+                    "specialization": ""
                 },
                 "Vr2f10s0IJAGv6EE": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "XURhOEGqviAlFhVG": {
-                    "name": "Nadar"
+                    "name": "Nadar",
+                    "skillName": "Nadar",
+                    "specialization": ""
                 },
                 "auTM5wnTJMmkZtyo": {
-                    "name": "Saltar"
+                    "name": "Saltar",
+                    "skillName": "Saltar",
+                    "specialization": ""
                 },
                 "ca1nwKeHz2LXaDI0": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 }
             }
         },
@@ -380,10 +476,14 @@
             "description": "<p>Los hombres marinos son una raza anfíbia que sirve principalmente a Cthulhu y a dos seres conocidos como el Padre Dagon y la Madre Hydra. Encerrados en las atemporales profundidades del mar, sus vidas alienígenas y arrogantes son fríamente bellas, increíblemente crueles y efectivamente inmortales. Son una raza marina, desconocida en entornos de agua dulce, y globalmente tienen muchas ciudades, todas sumergidas bajo las olas. Los hombres marinos pueden ser adorados por humanos con quienes se reproducen regularmente, pues son inmortales a menos que sean asesinados.</p>",
             "items": {
                 "Fk2S9P15PrC0GWzA": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "WnJKOs88SJ3R8jJd": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "bR4WtrqspecghxUW": {
                     "name": "Combate"
@@ -400,22 +500,30 @@
             "description": "<p>Los Dholes son gigantescas horrores excavadores con forma de gusano. No son nativos de la Tierra y ninguno parece haber sido traído aquí más que por breves períodos, afortunadamente, pues parecen haber socavado y arrasado varios otros mundos. No les gusta la luz, aunque no les daña visiblemente. Solo raramente se ven a la luz del día, y entonces solo en planetas que han conquistado completamente. Pueden existir alguna relación desconocida entre los dholes y los ctnoníanos.</p>",
             "items": {
                 "0EOXNsrA2LQxF24E": {
-                    "name": "Combate (Engullir)"
+                    "name": "Combate (Engullir)",
+                    "skillName": "Engullir",
+                    "specialization": "Combate"
                 },
                 "0bAS83kxQU3Qm1Er": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "4jRVG7UYNE7fk0nN": {
                     "name": "Engullir"
                 },
                 "kLAVNTkojOB39KYV": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "rQwrlLz3DODGDTGY": {
                     "name": "Combate"
                 },
                 "v4McQ32UFQE9VWAK": {
-                    "name": "Combate (Escupir)"
+                    "name": "Combate (Escupir)",
+                    "skillName": "Escupir",
+                    "specialization": "Combate"
                 },
                 "ySUf0FIXRE3JVJVk": {
                     "name": "Escupir Baba"
@@ -435,10 +543,14 @@
                     "name": "Agarrar"
                 },
                 "nl0tmPSyfY8jNFZ8": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "sHRsQd4Ohnugm3Qu": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 }
             }
         },
@@ -446,19 +558,27 @@
             "description": "<p>Los perros domésticos son generalmente dóciles y no agresivos hacia los humanos salvo que sean criados o entrenados para la agresión, o se encuentren en circunstancias extremas. Los perros salvajes o asilvestrados pueden ser más peligrosos, especialmente en manadas. En las historias de horror, los perros a veces actúan bajo la influencia de fuerzas sobrenaturales o han sido corrompidos por el contacto con el Mythos.</p>",
             "items": {
                 "2oelAWfK1Eg3wg5i": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "2tnSUEuofqYGt2TD": {
                     "name": "Combate"
                 },
                 "6ZAEMqwXuhGSmsBO": {
-                    "name": "Olfatear Algo Interesante"
+                    "name": "Olfatear Algo Interesante",
+                    "skillName": "Olfatear Algo Interesante",
+                    "specialization": ""
                 },
                 "Pk8IHDquQMkwzaUM": {
-                    "name": "Escuchar"
+                    "name": "Escuchar",
+                    "skillName": "Escuchar",
+                    "specialization": ""
                 },
                 "vLQePiSRWC7fROCG": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -478,7 +598,9 @@
                     "name": "Otros hechizos según desee el Guardián"
                 },
                 "Cs9NVDNICwnjTPO3": {
-                    "name": "Combate (Mordisco)"
+                    "name": "Combate (Mordisco)",
+                    "skillName": "Mordisco",
+                    "specialization": "Combate"
                 },
                 "Lzb3uJgKGiFmWASj": {
                     "name": "Mordisco"
@@ -493,10 +615,14 @@
                     "name": "Nublar la Memoria"
                 },
                 "mcEXS7RZ1WgruR4Q": {
-                    "name": "Combate (Aplastamiento)"
+                    "name": "Combate (Aplastamiento)",
+                    "skillName": "Aplastamiento",
+                    "specialization": "Combate"
                 },
                 "qRVrtdRtwjJw9UMf": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -504,7 +630,9 @@
             "description": "<p>Las Cosas Ancestrales son seres con forma de barril de unos 1,8 metros de altura. En cierto momento del pasado remoto de la Tierra, las Cosas Ancestrales establecieron una civilización en este planeta y crearon la vida en él, incluyendo a los shoggoths. Son altamente inteligentes, viviendo en ciudades subterráneas y submarinas. Lucharon guerras contra los Grandes Antiguos y contra otras razas. Su civilización fue destruida principalmente por los shoggoths, que se rebelaron contra ellos. Algunos pueden aún sobrevivir en las profundidades del océano Antártico.</p>",
             "items": {
                 "9GBIfgCjPEM8guEx": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "QVy4yS7PICcsOvx8": {
                     "name": "70% de probabilidades de conocer 1D4 hechizos"
@@ -516,7 +644,9 @@
                     "name": "Combate"
                 },
                 "emVxlIQdDnva7ixX": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 }
             }
         },
@@ -524,13 +654,17 @@
             "description": "<p>El Padre Dagon y la Madre Hydra son los señores de los hombres marinos. Son enormes, similares a los hombres marinos pero mucho mayores. Su tamaño y poder los hacen entidades casi divinas. Son venerados por los hombres marinos y por los humanos que han establecido lazos con esa raza. El Padre Dagon es convocado cerca del océano o mar salado, preferiblemente a medianoche durante la marea alta.</p>",
             "items": {
                 "48ULozxbvsuu3NM8": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "VC87l9Dh8AWa6Wax": {
                     "name": "Conoce todos los hechizos de Invocar, Atar y Contactar"
                 },
                 "qQVSJkC5ho0rDo8O": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "yo8ZdoafczLQLcks": {
                     "name": "Combate"
@@ -544,10 +678,14 @@
                     "name": "Combate"
                 },
                 "ECpj30unxBp1ORnY": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "pnsRMDdA0DsB299k": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "xfIUFaJDdXYQlEEV": {
                     "name": "20% de probabilidades de conocer 1D3 hechizos"
@@ -564,16 +702,22 @@
                     "name": "Combate"
                 },
                 "PwB7m7R2BLbcOjS4": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "Q6Onfms9iLvEAfed": {
-                    "name": "Combate (Ráfaga de Viento)"
+                    "name": "Combate (Ráfaga de Viento)",
+                    "skillName": "Ráfaga de Viento",
+                    "specialization": "Combate"
                 },
                 "QKRHrwv4rilLln4S": {
                     "name": "Ráfaga de Viento"
                 },
                 "S1A0V6iJXcsR5QX0": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "asapHPG0PfU7fO4d": {
                     "name": "70% de probabilidades de conocer 1D10 hechizos"
@@ -587,10 +731,14 @@
                     "name": "Agarrar"
                 },
                 "MGFfTmICAEPFXQt7": {
-                    "name": "Morder"
+                    "name": "Morder",
+                    "skillName": "Morder",
+                    "specialization": ""
                 },
                 "PRpWzEMEoXzTCin7": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "dZp5ObdXI0Zf3zuv": {
                     "name": "25% de probabilidades de conocer 1 hechizo; 2% conocen muchos"
@@ -599,7 +747,9 @@
                     "name": "Combate"
                 },
                 "o3FNdZuhhNP3nFYa": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "xmiVdTfIXDrvyhBf": {
                     "name": "Mordisco"
@@ -610,16 +760,22 @@
             "description": "<p>Los Ghasts son grandes criaturas que viven en los Reinos de los Sueños, específicamente en las Tierras del Crepúsculo. Se parecen vagamente a los ghouls pero son más grandes y más bestiales. Se mueven sobre dos patas delanteras cuando el terreno es irregular. Son absolutamente incapaces de tolerar la luz y se destruyen instantáneamente si son expuestos a ella. Los ghasts cazan manadas de zhorgs en los túneles bajo la Tierra de los Sueños y atacan a otros seres cuando tienen hambre.</p>",
             "items": {
                 "382IchAte4lM16W2": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "5jwcanRHvfsvmDBX": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "Y7n7gnaYOkl8fnjM": {
                     "name": "Combate"
                 },
                 "wxGuwes1FBGTzPrL": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -630,7 +786,9 @@
                     "name": "Todos los hechizos Invocar/Atar y Contactar relacionados con otros Grandes Antiguos y Descendientes Estelares de Cthulhu; otros a discreción del Guardián"
                 },
                 "HxA4ZIZKMr2hqUN6": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "IlBjcG6Qfpd9a2tI": {
                     "name": "Combate"
@@ -641,7 +799,9 @@
             "description": "<p>Cada fantasma debe ser elaborado por el Guardián para adaptarse a las circunstancias del escenario. Los fantasmas generalmente poseen solo INT y POD, apareciendo como formas tenues y neblinosas. Rondan ciertos lugares o personas específicas. Son los espíritus de los muertos que no han encontrado descanso, generalmente debido a algún trauma, crimen no resuelto, o vínculo fuerte con el mundo de los vivos. Sus capacidades varían enormemente según su naturaleza y el poder del hechicero que los creó.</p>",
             "items": {
                 "8wiJccRyqYrKzJus": {
-                    "name": "Combate (Opuesto)"
+                    "name": "Combate (Opuesto)",
+                    "skillName": "Opuesto",
+                    "specialization": "Combate"
                 },
                 "bmZXnhBiyAalmbWY": {
                     "name": "Ataque Fantasmal"
@@ -652,34 +812,48 @@
             "description": "<p>Estas figuras raramente son completamente humanas, pero a menudo se aproximan a la humanidad en diferentes grados. La mayoría de los cuerpos, aunque aproximadamente bípedos, tienen una inclinación hacia adelante y un aspecto vagamente canino. La textura de la piel recuerda a la de los reptiles. Los ghouls viven en necrópolis, catacumbas y tumbas, alimentándose de cadáveres. Su mente es inquietante pero inteligente. Son criaturas del Mythos que alguna vez pudieron haber sido humanas.</p>",
             "items": {
                 "3VeWSLVcMIqdCuyL": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "9OiFsLqE7nH7xO5d": {
                     "name": "15% de probabilidades de conocer 1D10 hechizos"
                 },
                 "BIID5ZsfDHi9qLNA": {
-                    "name": "Escuchar"
+                    "name": "Escuchar",
+                    "skillName": "Escuchar",
+                    "specialization": ""
                 },
                 "EAsnz20nrGBoAaEf": {
-                    "name": "Saltar"
+                    "name": "Saltar",
+                    "skillName": "Saltar",
+                    "specialization": ""
                 },
                 "FdiS5nxiSiSkGK1g": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "I7COQCmdMr3SGgOO": {
                     "name": "Combate"
                 },
                 "b94J7XFngqSqCy3c": {
-                    "name": "Detectar lo Oculto"
+                    "name": "Detectar lo Oculto",
+                    "skillName": "Detectar lo Oculto",
+                    "specialization": ""
                 },
                 "rmiZia0r2UULhhLt": {
                     "name": "Morder y Sujetar (mnvr)"
                 },
                 "saPyRWghPHJ3JdQz": {
-                    "name": "Trepar"
+                    "name": "Trepar",
+                    "skillName": "Trepar",
+                    "specialization": ""
                 },
                 "vfu5eqr7qzbz8kqg": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 }
             }
         },
@@ -688,7 +862,9 @@
             "description": "<p>De un cuerpo oval sobresalen infinidad de espinas finas y puntiagudas de metales multicolores; en el extremo más redondeado del óvalo, una boca circular de gruesos labios forma el centro de una cara esponjosa. Gla'aki mora en un lago oscuro y frío en el noroeste de Inglaterra. Su culto es notable por crear siervos no-muertos mediante sus espinas metálicas. Los que son heridos por sus espinas se convierten en servidores no-muertos de Gla'aki, compartiendo sus recuerdos y convirtiéndose casi en parte del Gran Antiguo.</p>",
             "items": {
                 "GofJUMTz8DqHqc9J": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "KGT3igAs5MtltBVK": {
                     "name": "Combate"
@@ -705,25 +881,35 @@
                     "name": "Cornada"
                 },
                 "2fN7ukGp2dbZyhvf": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "D7IknssfCE1AugVM": {
-                    "name": "Combate (Cornada)"
+                    "name": "Combate (Cornada)",
+                    "skillName": "Cornada",
+                    "specialization": "Combate"
                 },
                 "IkUrq1UMy3sDuYkj": {
                     "name": "75% de probabilidades de conocer 1D10 hechizos"
                 },
                 "ZVb1ToSZnw2TUtB6": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "l7LFQt6UQSAHPulr": {
                     "name": "Combate"
                 },
                 "wO6Qh2BDylqRVhVG": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "xR8I8KdkM2iVlMV8": {
-                    "name": "Detectar Presa"
+                    "name": "Detectar Presa",
+                    "skillName": "Detectar Presa",
+                    "specialization": ""
                 }
             }
         },
@@ -740,7 +926,9 @@
                     "name": "Arrastrar (mnvr)"
                 },
                 "mkX0duKG0rLcVHKm": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "uK44vP1hFuAH3rKK": {
                     "name": "Contactar con Hombre Marino"
@@ -754,34 +942,48 @@
             "description": "<p>Los Grandes de Yith son conos iridiscentes de unos tres metros de altura y tres metros de anchura en la base, compuestos de alguna materia acanalada, escamosa y semi-elástica. De sus vértices sobresalen cuatro miembros cilíndricos y flexibles, cada uno terminado en diferentes órganos. Son los maestros del tiempo, capaces de proyectar sus mentes hacia atrás y hacia adelante a través del tiempo y del espacio. Fueron los señores de la Tierra hace cientos de millones de años, antes de ser destruidos por los Polipos Voladores.</p>",
             "items": {
                 "1ohDZ8XeJXjK4rdz": {
-                    "name": "Ciencias (Física)"
+                    "name": "Ciencias (Física)",
+                    "skillName": "Física",
+                    "specialization": "Ciencias"
                 },
                 "R8eAgdf3KoXglbpi": {
-                    "name": "Ciencias (Biología)"
+                    "name": "Ciencias (Biología)",
+                    "skillName": "Biología",
+                    "specialization": "Ciencias"
                 },
                 "S2f7RwynrL9JtaaP": {
-                    "name": "Reparar Eléctrico"
+                    "name": "Reparar Eléctrico",
+                    "skillName": "Reparar Eléctrico",
+                    "specialization": ""
                 },
                 "Wz1wlL5uaQ8rjMTp": {
                     "name": "Combate"
                 },
                 "Z4afmV8lxdkGNub2": {
-                    "name": "Ciencias (Química)"
+                    "name": "Ciencias (Química)",
+                    "skillName": "Química",
+                    "specialization": "Ciencias"
                 },
                 "etvpwBpnVAf1i50X": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "jlEMJyUfVhu4ilZE": {
                     "name": "10% de probabilidades de conocer 1D3 hechizos"
                 },
                 "m4kcko32KicarXLl": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "oyUYkitmzCrzltNv": {
                     "name": "Pistola Rayo"
                 },
                 "ww5ER2Yz4X3qXGV7": {
-                    "name": "Armas de Fuego (Pistola Rayo)"
+                    "name": "Armas de Fuego (Pistola Rayo)",
+                    "skillName": "Pistola Rayo",
+                    "specialization": "Armas de Fuego"
                 }
             }
         },
@@ -798,7 +1000,9 @@
                     "name": "Invocar Byakhee"
                 },
                 "XxNLMRboX6zL7dTe": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "ijlX6XiQK3JGBzp9": {
                     "name": "Atar a Byakhee"
@@ -819,10 +1023,14 @@
                     "name": "Combate"
                 },
                 "V033C3tnRjyFR7JW": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "mtKvJqLLoqSOhE8P": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -830,13 +1038,17 @@
             "description": "<p>Los Sabuesos de Tindalos son seres que existen en los ángulos del tiempo, en lugares donde el tiempo dobla y se pliega. Son delgados y hambrientos, con cuerpos angulosos y lenguas alargadas que secretan un líquido negro. Pueden detectar a cualquier ser humano que haya viajado mentalmente a través del tiempo y lo persiguen a través de los ángulos del espacio hasta el presente. No pueden existir en espacios curvos; solo a través de ángulos pueden manifestarse.</p>",
             "items": {
                 "6HiC3tq5s4XCWSmV": {
-                    "name": "Combate (Lengua)"
+                    "name": "Combate (Lengua)",
+                    "skillName": "Lengua",
+                    "specialization": "Combate"
                 },
                 "RJFa35EWGH4J2Ipa": {
                     "name": "Combate"
                 },
                 "fabVHUhHfbfE0q8c": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "lakHP3Iv6m8O7R3e": {
                     "name": "Lengua"
@@ -845,7 +1057,9 @@
                     "name": "Conoce al menos 1D8 hechizos"
                 },
                 "uMMIUheyEeGXanMp": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 }
             }
         },
@@ -853,7 +1067,9 @@
             "description": "<p>Los Horrores Cazadores son criaturas voladoras enormes de tipo víbora con cabezas curiosamente distorsionadas y apéndices grotescamente grandes con garras, que se sostienen con facilidad mediante sus alas negras y gomosas. Son siervos de Nyarlathotep y son convocados por aquellos que invocan a ese dios exterior. Atacan con sus poderosas garras y pueden llevarse a las víctimas en vuelo.</p>",
             "items": {
                 "5gEMOBSMoMQdSnT9": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "TsSFvEuR9btwNGfg": {
                     "name": "Combate"
@@ -865,13 +1081,19 @@
                     "name": "25% de probabilidades de conocer 2D10 hechizos"
                 },
                 "gSdbhdacn0o5lLij": {
-                    "name": "Detectar lo Oculto"
+                    "name": "Detectar lo Oculto",
+                    "skillName": "Detectar lo Oculto",
+                    "specialization": ""
                 },
                 "hBZJm68UMkeYHOse": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "izmrJxhcHwhSVQny": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 }
             }
         },
@@ -879,7 +1101,9 @@
             "description": "<p>Los Insectos de Shaggai son seres de aspecto insectoide que llegaron a la Tierra desde el planeta Shaggai, destruido por una catástrofe cósmica. Son diminutos pero increíblemente inteligentes. Pueden poseer mentes humanas y a veces utilizan a los humanos como huéspedes involuntarios. Tienen ojos enormes sin párpados que miran con odio, y zarcillos articulados. Su culto en la Tierra tiene algunos seguidores que los adoran como dioses.</p>",
             "items": {
                 "47YeUPedQrMjpn71": {
-                    "name": "Combate (Látigo Nervioso)"
+                    "name": "Combate (Látigo Nervioso)",
+                    "skillName": "Látigo Nervioso",
+                    "specialization": "Combate"
                 },
                 "7KbK8Pa2fNPcQ4NS": {
                     "name": "Convocar a Azathoth"
@@ -888,13 +1112,17 @@
                     "name": "Fusión"
                 },
                 "NolJBKCsmRtNdWvU": {
-                    "name": "Combate (Fusión)"
+                    "name": "Combate (Fusión)",
+                    "skillName": "Fusión",
+                    "specialization": "Combate"
                 },
                 "hmOFqerj5XBveyay": {
                     "name": "Látigo Nervioso"
                 },
                 "qluv3vAih1Zuwwgk": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "yoZNckDnm9dL141v": {
                     "name": "80% de probabilidades de conocer 2D10 hechizos"
@@ -908,13 +1136,17 @@
                     "name": "Golpe de Viento"
                 },
                 "SGcWZsQXMdh6Xu3o": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "Y9PdT9CPvnIKZmw8": {
                     "name": "Combate"
                 },
                 "icyy2lNAYTEv2jGf": {
-                    "name": "Combate (Golpe de Viento)"
+                    "name": "Combate (Golpe de Viento)",
+                    "skillName": "Golpe de Viento",
+                    "specialization": "Combate"
                 },
                 "zpaiEjVjFNvfGuYt": {
                     "name": "Todos los hechizos Convocar y Contactar"
@@ -926,19 +1158,27 @@
             "description": "<p>Incluye leones, tigres, pumas y jaguares. Los valores para un León se enumeran a continuación y pueden usarse para todos los grandes felinos con pequeñas variaciones. Un tigre es algo más fuerte pero menos rápido; un puma es más ligero. Los grandes felinos son depredadores supremos capaces de matar a humanos sin esfuerzo.</p>",
             "items": {
                 "0d2saEV0P3gKqEWj": {
-                    "name": "Rastrear"
+                    "name": "Rastrear",
+                    "skillName": "Rastrear",
+                    "specialization": ""
                 },
                 "EEDBkmlMekEWzTTM": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "QQltoAFbobQfHnu9": {
                     "name": "Ataque de Combate"
                 },
                 "WzobCYXh3tZvRaug": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "lusse8UXYhiAYM6y": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -946,10 +1186,14 @@
             "description": "<p>Los Lloigor son seres invisibles que llegaron de las estrellas hace eones. Aunque invisibles para el ojo humano ordinario, pueden manifestarse en forma física cuando lo desean, generalmente como dragones o lagartos gigantes. Su presencia drena la fuerza vital de las personas y animales cercanos. Su culto existe en zonas remotas del País de Gales y en otros lugares del mundo. Son caprichosos y potencialmente peligrosos de contactar.</p>",
             "items": {
                 "5BzJRCjsWxLuT46d": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "lISpPVtq8aLHbXhz": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "qztTJsItijpmue1u": {
                     "name": "conoce al menos 1D4 hechizos"
@@ -972,10 +1216,14 @@
                     "name": "Combate"
                 },
                 "Zq7FDmuln8p1JtWQ": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "w0rf08Vf4uUdjuRN": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 }
             }
         },
@@ -983,13 +1231,17 @@
             "description": "<p>La Madre Hydra y el Padre Dagon son los señores de los hombres marinos. Son enormes, similares a los hombres marinos pero mucho mayores. Forman junto con Dagon la trinidad divina de la raza de los hombres marinos. La Madre Hydra es especialmente asociada con la reproducción y la continuidad de la raza de los profundos. Debe ser convocada cerca del océano, preferiblemente a medianoche durante la marea alta.</p>",
             "items": {
                 "48ULozxbvsuu3NM8": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "VC87l9Dh8AWa6Wax": {
                     "name": "Conoce todos los hechizos de Invocar, Atar y Contactar"
                 },
                 "qQVSJkC5ho0rDo8O": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "yo8ZdoafczLQLcks": {
                     "name": "Combate"
@@ -1001,16 +1253,22 @@
             "description": "<p>Estos seres no muertos son similares a los zombis inteligentes. Algunos cultos mantienen momias en sus templos como guardianes. Las momias deben ser destrozadas para que dejen de actuar. Al contrario de la creencia popular, muchas momias no necesitan vendas —el proceso de momificación puede preservar la piel de forma diferente según los métodos culturales utilizados. Algunas momias son el resultado de rituales de momificación mágica que mantienen activa la voluntad del muerto.</p>",
             "items": {
                 "CgwNLDAToGOxYULV": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "ma26CW0cf61HYOvk": {
                     "name": "Combate"
                 },
                 "rQEUNcC6MaNhZ8CL": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "woUz70UAhEm1ESFn": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -1024,7 +1282,9 @@
             "description": "<p>Criaturas negras impactantes e inelegantes con superficies lisas, aceitosas, como de ballena, cuernos desagradables que se curvaban el uno hacia el otro, alas de murciélago cuyo batir no hacía ningún ruido, garras prehensiles feas y una cola con gancho. Los nightgaunts no tienen rostro —donde debería estar hay solo una superficie lisa y negra. Son siervos de Nodens y llevan a los que los ofenden al vacío oscuro del espacio exterior.</p>",
             "items": {
                 "2ic0kl1DykaaU48n": {
-                    "name": "Combate (Cosquillear)"
+                    "name": "Combate (Cosquillear)",
+                    "skillName": "Cosquillear",
+                    "specialization": "Combate"
                 },
                 "QPlgAOaKT1xDwqfR": {
                     "name": "Combate"
@@ -1033,16 +1293,22 @@
                     "name": "Cosquillear"
                 },
                 "WuDqhkLcQweT4Gji": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "XXTSTt340LYHoN3F": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "hmcWjssDWUQYtd1p": {
                     "name": "Aferrar (mnvr)"
                 },
                 "jjua1nVTXlsi9B2g": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 }
             }
         },
@@ -1071,13 +1337,17 @@
                     "name": "Combate"
                 },
                 "DRi2hh5vzNIRTTY0": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "FndxyQHFU24GyD1C": {
                     "name": "puede invocar monstruos a razón de 1 punto de magia por cada 5 puntos de POD del monstruo"
                 },
                 "QudPI7E37KW9MZIs": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "RsA9gXk24ARc2ZNK": {
                     "name": "conoce todos los hechizos del Mito"
@@ -1095,7 +1365,9 @@
                     "name": "conoce todos los hechizos del Mito"
                 },
                 "8J6Wpco0NJ3FK0jS": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "HXw5343ZVsJ2skZV": {
                     "name": "Combate"
@@ -1121,7 +1393,9 @@
                     "name": "Todos los hechizos Convocar y Contactar"
                 },
                 "efjmUFO4gUjMQ2QU": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -1130,7 +1404,9 @@
             "description": "<p>Las ratas individuales no son adversarios dignos, pero una infestación de ratas puede ser intimidante. Se asume que hay diez ratas por manada. Un ataque exitoso de un investigador mata una o dos ratas y generalmente ahuyenta al resto de esa manada.</p>",
             "items": {
                 "UZ57vMVgj3rlJoUS": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "ZvQTa34N9O9r5dIF": {
                     "name": "Combate"
@@ -1139,7 +1415,9 @@
                     "name": "Abrumar (mnvr)"
                 },
                 "ffe7aRk7lbWBj7SO": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -1148,7 +1426,9 @@
             "description": "<p>Se parecen a ratas ordinarias y pueden confundirse fácilmente con ellas a distancia. Sin embargo, de cerca, la cabeza de una rata-cosa es una caricatura malvada de una cabeza humana, y sus patas son como pequeñas manos humanas. Todas tienen dientes extremadamente fuertes y afilados. Estas criaturas antinaturales son posiblemente creadas por brujería maligna. A veces un siervo fiel puede ser transformado en una rata-cosa, continuando así sirviendo a su amo.</p>",
             "items": {
                 "0MbbhRUA3oadWkBx": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "arttzgIl8oEZGUPW": {
                     "name": "Combate"
@@ -1157,13 +1437,19 @@
                     "name": "30% de probabilidades de conocer 1D3 hechizos"
                 },
                 "k4CyGnWRUgFdIXq4": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "y7WNnvL9vyccoCrS": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "yNeHWiNXh15jfWbN": {
-                    "name": "Escuchar"
+                    "name": "Escuchar",
+                    "skillName": "Escuchar",
+                    "specialization": ""
                 }
             }
         },
@@ -1174,7 +1460,9 @@
                     "name": "Cualquiera"
                 },
                 "uX70eonDq79VMYfM": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "wHWf7NeXSVyVwtlU": {
                     "name": "Combate"
@@ -1186,22 +1474,32 @@
             "description": "<p>Esta oscura raza parece estar incrustada de arena. Viven en cavernas en el interior de áreas desérticas y salen de noche para merodear y cazar presas. Se sabe que viven en el suroeste americano y pueden habitar también en otros desiertos del mundo. Se sabe que sirven a los Grandes Antiguos. Son de aspecto grotesco, con ojos y orejas grandes y un horrible parecido distorsionado con el oso koala en el rostro, aunque su cuerpo tiene aspecto de emaciación.</p>",
             "items": {
                 "D1tBpBMK6TInzXgM": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "DMlj8Ry0vlsjcJTU": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "DovjA99d4hv3rwSX": {
-                    "name": "Detectar lo Oculto"
+                    "name": "Detectar lo Oculto",
+                    "skillName": "Detectar lo Oculto",
+                    "specialization": ""
                 },
                 "cy5yIHDV6vncQrou": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "nbjPaMMCNU6vVALp": {
                     "name": "Combate"
                 },
                 "rw0NZcwHY4y6MvUu": {
-                    "name": "Escuchar"
+                    "name": "Escuchar",
+                    "skillName": "Escuchar",
+                    "specialization": ""
                 },
                 "wFMfL1DvwZa2CjH2": {
                     "name": "30% de probabilidades de conocer 1D6 hechizos"
@@ -1213,13 +1511,19 @@
             "description": "<p>Los hombres serpiente se parecen a serpientes erguidas con cabezas ofídeas y escamas, una cola, y dos brazos y piernas. Una raza refinada y culta, que a menudo se encuentra vestida con túnicas. Por encima de todos los dioses, los hombres serpiente veneran a Yig, pues es el padre de todas las serpientes. El primer reino de los hombres serpiente, Valusia, floreció antes incluso de que los dinosaurios caminaran por la Tierra, hace unos 275 millones de años. Fueron grandes hechiceros que dedicaron mucha energía a convocar demonios terribles y elaborar venenos potentes.</p>",
             "items": {
                 "7kU3IziM5jsoglJ3": {
-                    "name": "Ciencias (Biología)"
+                    "name": "Ciencias (Biología)",
+                    "skillName": "Biología",
+                    "specialization": "Ciencias"
                 },
                 "8My2tIyrKg64IyuG": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "8Q6R1tWg3ijeWeY9": {
-                    "name": "Ciencias (Química)"
+                    "name": "Ciencias (Química)",
+                    "skillName": "Química",
+                    "specialization": "Ciencias"
                 },
                 "HxaMYKvTI5cTIBy9": {
                     "name": "Combate"
@@ -1228,22 +1532,30 @@
                     "name": "Mordisco"
                 },
                 "Y1CClLxidkTkBEIl": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "aa2Vi8SMxMnGayLl": {
                     "name": "Consumir la Apariencia"
                 },
                 "bIUwnwxJYqgQm0Ve": {
-                    "name": "Intimidar"
+                    "name": "Intimidar",
+                    "skillName": "Intimidar",
+                    "specialization": ""
                 },
                 "bP1GDGDrDrHvHGoO": {
-                    "name": "Detectar lo Oculto"
+                    "name": "Detectar lo Oculto",
+                    "skillName": "Detectar lo Oculto",
+                    "specialization": ""
                 },
                 "e0o1tdLjfeQSxyqS": {
                     "name": "Al menos 2D6 hechizos"
                 },
                 "yfKSIE5d1POCzg1c": {
-                    "name": "Combate (Mordisco)"
+                    "name": "Combate (Mordisco)",
+                    "skillName": "Mordisco",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -1258,10 +1570,14 @@
                     "name": "Combate"
                 },
                 "evF0XjUIqrp1KIf1": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "vH2OpXxl6fUNg1Wn": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 }
             }
         },
@@ -1270,13 +1586,17 @@
             "description": "<p>Vagamente parecidos a las ranas, así como a los calamares u octópodos, estos seres amorfos avanzan rodando, deslizándose o tambaleándose. Sus formas en constante cambio son una blasfema contorsión. Los Servidores acompañan a sus amos según se requiera, aunque se los encuentra más comúnmente en la corte de Azathoth. Son los demoniácos flautistas que tocan la música de flauta para que sus amos dancen. El ruido se describe mejor como una especie de elegía de fondo que sube hasta una enloquecedora cacofonía de silbidos.</p>",
             "items": {
                 "EZeTFbpAGRkTgTq4": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "nN6xGuAB66hbFCGB": {
                     "name": "Combate"
                 },
                 "oYvlnUFLwAJsm6zT": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "zUZjdsA6mlOnFU4x": {
                     "name": "Conoce 1D10 hechizos, siempre incluyendo varios hechizos de Invocar/Atar y Convocar"
@@ -1293,10 +1613,14 @@
                     "name": "Combate"
                 },
                 "JMUkAqkBTOMuPplS": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "uabVejw3Nht6BqQ5": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 }
             }
         },
@@ -1305,19 +1629,25 @@
             "description": "<p>Peligrosos y temidos en todos los océanos del mundo por la humanidad y las criaturas marinas por igual, estos depredadores han sido llamados la máquina de matar perfecta. Un tiburón atacará cuando está hambriento, cuando detecta sangre en el agua, o cuando siente que su territorio es amenazado. Los tipos más comunes son el tiburón toro, el gran tiburón blanco y el tiburón martillo.</p>",
             "items": {
                 "6IpMtPiw4Wt4BhZ2": {
-                    "name": "Detectar Vida"
+                    "name": "Detectar Vida",
+                    "skillName": "Detectar Vida",
+                    "specialization": ""
                 },
                 "8uRnrE8vu40TCDQ2": {
                     "name": "Combate"
                 },
                 "Nx5I3qC5oLAfxX10": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "hfZBlOE3lqeqIWbB": {
                     "name": "Morder y Sujetar (mnvr)"
                 },
                 "m656NHQvvh21YZtK": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 }
             }
         },
@@ -1326,25 +1656,37 @@
             "description": "<p>Los Señores Shoggoth son descendientes más pequeños e inteligentes de sus primos monstruosos más grandes. A través de algún capricho de la evolución, un puñado de shoggoths han evolucionado hasta convertirse en criaturas inteligentes capaces de imitar a los humanos en apariencia y habla. Sin excepción, estas criaturas aparecen en forma humana como figuras grotescamente obesas y sin cabello. Son astutos y encantadores, y un tanto torpes en sus interacciones con los humanos.</p>",
             "items": {
                 "03oriWsfbo9Mzl84": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "3yjYtWQk5OSZveBC": {
-                    "name": "Embelesar"
+                    "name": "Embelesar",
+                    "skillName": "Embelesar",
+                    "specialization": ""
                 },
                 "LDFm3kk4CBxuok2O": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "VTzRMPgTciktqlkj": {
                     "name": "Combate"
                 },
                 "VkySj2rRyepoPpDa": {
-                    "name": "Intimidar"
+                    "name": "Intimidar",
+                    "skillName": "Intimidar",
+                    "specialization": ""
                 },
                 "fjxI3qWB7m0uDaVy": {
-                    "name": "Persuadir"
+                    "name": "Persuadir",
+                    "skillName": "Persuadir",
+                    "specialization": ""
                 },
                 "g0KCirWqsgbzaUok": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "mkEK1XC1RpsgDxdl": {
                     "name": "1D3 hechizos"
@@ -1356,25 +1698,37 @@
             "description": "<p>En su verdadera forma, los Señores Shoggoth revelan su naturaleza como enormes masas de protoplasma negro y gelatinoso. Su forma humana requiere gran concentración y control; si son sorprendidos, enfadados o distraídos, el Señor Shoggoth se derrite rápidamente revelando su horrible forma verdadera gelatinosa. Estas criaturas guardan bien sus secretos e identidades, viviendo y alimentándose solos en privado.</p>",
             "items": {
                 "03oriWsfbo9Mzl84": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "3yjYtWQk5OSZveBC": {
-                    "name": "Embelesar"
+                    "name": "Embelesar",
+                    "skillName": "Embelesar",
+                    "specialization": ""
                 },
                 "LDFm3kk4CBxuok2O": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "VTzRMPgTciktqlkj": {
                     "name": "Combate"
                 },
                 "VkySj2rRyepoPpDa": {
-                    "name": "Intimidar"
+                    "name": "Intimidar",
+                    "skillName": "Intimidar",
+                    "specialization": ""
                 },
                 "fjxI3qWB7m0uDaVy": {
-                    "name": "Persuadir"
+                    "name": "Persuadir",
+                    "skillName": "Persuadir",
+                    "specialization": ""
                 },
                 "g0KCirWqsgbzaUok": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "mkEK1XC1RpsgDxdl": {
                     "name": "1D3 hechizos"
@@ -1388,10 +1742,14 @@
                     "name": "Combate"
                 },
                 "Gd5Xxyo1OKdQzMkK": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "HTNeo3FYgRiGG3tY": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "cifUoAHqq4XSLtmV": {
                     "name": "Engullir"
@@ -1408,10 +1766,14 @@
                     "name": "Aferrar (mnvr)"
                 },
                 "AdG6taYxR7MuZpRS": {
-                    "name": "Combate (Pisotear)"
+                    "name": "Combate (Pisotear)",
+                    "skillName": "Pisotear",
+                    "specialization": "Combate"
                 },
                 "HsPfoihy6oiNpg3u": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "O0OSGQ2FLV0z2KMF": {
                     "name": "como mínimo, todos los hechizos relacionados con los dioses"
@@ -1438,13 +1800,17 @@
                     "name": "Agarrar y Alimentarse (mnvr)"
                 },
                 "Ovw0vC9as7k5wUDl": {
-                    "name": "Combate (Aplastamiento)"
+                    "name": "Combate (Aplastamiento)",
+                    "skillName": "Aplastamiento",
+                    "specialization": "Combate"
                 },
                 "X794l6YMffwwEKjT": {
                     "name": "Aplastamiento"
                 },
                 "d9BgAW7MJG0gbZb5": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "v0PpuvgbrKkoexDW": {
                     "name": "Conoce todos los hechizos que el Guardián considere apropiados"
@@ -1462,10 +1828,14 @@
                     "name": "Combate"
                 },
                 "k17diSO04DUo8mQL": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "zGpHnGN5eTNggbat": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 }
             }
         },
@@ -1477,16 +1847,22 @@
                     "name": "Constricción (mnvr)"
                 },
                 "8mrB8rQYEQQA8zvV": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "OX9358vvculy5BQp": {
                     "name": "Combate"
                 },
                 "OzPQBXTc6ivkqmrn": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "Yfm2MZEfDR3WjqRC": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 }
             }
         },
@@ -1495,16 +1871,22 @@
             "description": "<p>Las serpientes venenosas inyectan toxinas potencialmente letales mediante su mordisco. La toxicidad del veneno de serpiente puede variar enormemente según la especie. Las víctimas deben realizar una tirada de CON Extrema para resistir el efecto completo del veneno. Sin antídoto o tratamiento médico adecuado, la víctima de una mordedura puede morir.</p>",
             "items": {
                 "0HJ53Gizq9dkuolo": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "5HuMViPrCh5LYmWR": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "WBneZvzHhk160Tly": {
                     "name": "Combate"
                 },
                 "atsRi6ZmAMTnDuBM": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 }
             }
         },
@@ -1519,10 +1901,14 @@
                     "name": "Combate"
                 },
                 "o0QcY55T5Ttxvx2k": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "qaAuPWXgrYjRhiLu": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 }
             }
         },
@@ -1531,10 +1917,14 @@
             "description": "<p>El tamaño medio de la especie es un cuerpo de unos tres metros y medio de longitud, con tentáculos de hasta dieciocho metros adicionales. Los calamares son criaturas del océano profundo capaces de atacar barcos pequeños. Son peligrosos principalmente debido a sus tentáculos que agarran y su poderoso pico envenenado. Los calamares de gran tamaño —«haceluchasadores»— son criaturas legendariamente peligrosas.</p>",
             "items": {
                 "AOFQA3RyzKEn90iA": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "Bu9aFxL7ViS2XnsH": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "NRoh12etC7mSruHZ": {
                     "name": "Mordisco (debe estar aferrado)"
@@ -1546,7 +1936,9 @@
                     "name": "Aferrar (mnvr)"
                 },
                 "dPwwaR4SnADY2eYM": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 }
             }
         },
@@ -1561,10 +1953,14 @@
                     "name": "3D6 hechizos"
                 },
                 "SU1LzH7ovOCbh4Qu": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "fOIuFrjFbBUKr07v": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 }
             }
         },
@@ -1575,10 +1971,14 @@
                     "name": "30% de probabilidades de conocer 1D3 hechizos"
                 },
                 "YvLmKRA45uApfKZk": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "gR3KTM5w2ZMbAdDI": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "la1Sz8PQy93CTjrW": {
                     "name": "Mordisco"
@@ -1595,16 +1995,24 @@
             "description": "<p>Los Tcho-Tcho son una raza subhumana de pequeña estatura —el más alto de ellos no mide más de un metro veinte— con ojos singularmente pequeños fijados en cabezas cúpula sin cabello. Son adoradores de los Grandes Antiguos, especialmente de Lloigor, Zhar y Chaugnar Faugn. Se los encuentra en el Tíbet y el sudeste asiático. Son salvajes y despiadados, atacando a intrusos en manadas. A pesar de su tamaño, son adversarios formidables.</p>",
             "items": {
                 "KHuLPEXyUdu4I1g5": {
-                    "name": "Nadar"
+                    "name": "Nadar",
+                    "skillName": "Nadar",
+                    "specialization": ""
                 },
                 "KUxTJVJ1azYA1ncp": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "KemH2aBUoQskr0yi": {
-                    "name": "Rastrear"
+                    "name": "Rastrear",
+                    "skillName": "Rastrear",
+                    "specialization": ""
                 },
                 "Oxe3XT4d5EiwTViT": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "Pg6qOa1HUFRmCaW1": {
                     "name": "Combate"
@@ -1613,13 +2021,17 @@
                     "name": "Signo Voorish"
                 },
                 "eX5aK5rQECcqTOuU": {
-                    "name": "Intimidar"
+                    "name": "Intimidar",
+                    "skillName": "Intimidar",
+                    "specialization": ""
                 },
                 "oNlRwvRq2do3at19": {
                     "name": "Al menos 3 hechizos"
                 },
                 "urmb3cCb5meleYeG": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 }
             }
         },
@@ -1636,7 +2048,9 @@
                     "name": "Tentáculo Facial"
                 },
                 "sewy7zCNpvfS1OFY": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "z2PvfcEp8nYZh9Oe": {
                     "name": "Jirones Afilados como Cuchillas"
@@ -1656,7 +2070,9 @@
                     "name": "Amplios poderes mágicos, como corresponde a un Gran Antiguo"
                 },
                 "mHEpWrmLkVrJD8sM": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "uPqmsgBY5Xtqxt6Q": {
                     "name": "Crear Portal"
@@ -1670,7 +2086,9 @@
             "description": "<p>Tulzscha es el Gran Ser que danza en el centro de los aquelarres que adoran a Azathoth. Aparece como una columna de llama verde enfermiza que brota volcánicamente de profundidades profundas e inconceibles, sin arrojar sombras como debería hacer una llama sana. Cubre la piedra con un revestimiento asqueroso y venenoso. Es una manifestación de la energía de Azathoth y puede convocar a otros Dioses Exteriores. Su presencia es profundamente perturbadora para la cordura humana.</p>",
             "items": {
                 "D6hzpCUkWsv2BVc4": {
-                    "name": "Combate (Automático)"
+                    "name": "Combate (Automático)",
+                    "skillName": "Automático",
+                    "specialization": "Combate"
                 },
                 "DUpF5gp6OOsw2iKM": {
                     "name": "Combate"
@@ -1679,7 +2097,9 @@
                     "name": "Chorro de Llama"
                 },
                 "QNVv5vMaiuDGZZfS": {
-                    "name": "Combate (Chorro de Llama)"
+                    "name": "Combate (Chorro de Llama)",
+                    "skillName": "Chorro de Llama",
+                    "specialization": "Combate"
                 },
                 "xTkVoygaIZ7GdXFr": {
                     "name": "Todos los del Grimorio y los que el Guardián desee"
@@ -1690,13 +2110,17 @@
             "description": "<p>Ubbo-Sathla es la fuente de toda vida en la Tierra —una entidad primordial que existía antes de que cualquier otra forma de vida apareciera. Es una masa sin forma reposando en el barro y los vapores del mundo primitivo. Todos los seres vivos son, en cierto sentido, descendientes de Ubbo-Sathla. Es inmortal e indestructible, pues incluso si es destruido, puede regenerarse. En sus estanques primordiales se guardan las tablillas perdidas de los Antiguos que contienen todo el saber del universo.</p>",
             "items": {
                 "CBzC2wx5aMGwDqnu": {
-                    "name": "Generar Engendros"
+                    "name": "Generar Engendros",
+                    "skillName": "Generar Engendros",
+                    "specialization": ""
                 },
                 "gIrY9G5anTqCE565": {
                     "name": "Combate"
                 },
                 "xoUmLPH5okBwJF0h": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -1705,31 +2129,47 @@
             "description": "<p>Todo jugador estará interesado en enfrentarse a estos chupasangres; sin embargo, las historias sobre vampiros y sus poderes son tan contradictorias que el Guardián individual debe determinar cuáles de sus poderes están activos en la campaña. Los vampiros son seres no-muertos que se alimentan de la sangre de los vivos. Sus poderes incluyen generalmente la transformación, la hipnosis y la resistencia al daño físico normal. Solo son vulnerables a ciertos medios específicos como estacas de madera, agua bendita, luz solar o plata.</p>",
             "items": {
                 "4BRGkOVzaP2p54Um": {
-                    "name": "Psicología Humana"
+                    "name": "Psicología Humana",
+                    "skillName": "Psicología Humana",
+                    "specialization": ""
                 },
                 "4qvWYsxCcXfEnqin": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "6SO4kcGW7oSrS7Ci": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "APs72sJWaqNqqLqZ": {
-                    "name": "Combate (Opuesto)"
+                    "name": "Combate (Opuesto)",
+                    "skillName": "Opuesto",
+                    "specialization": "Combate"
                 },
                 "BI5WEb2tkdkAa696": {
-                    "name": "Rastrear [Olfatear Sangre]"
+                    "name": "Rastrear [Olfatear Sangre]",
+                    "skillName": "Rastrear [Olfatear Sangre]",
+                    "specialization": ""
                 },
                 "DHfRQjOXzIfzEbBl": {
                     "name": "Combate"
                 },
                 "I2OnG0WUpQ5sJbin": {
-                    "name": "Embelesar"
+                    "name": "Embelesar",
+                    "skillName": "Embelesar",
+                    "specialization": ""
                 },
                 "RFxc0URC9g3sCxme": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "kuEOopAT8cD9rSHl": {
-                    "name": "Combate (Mordisco)"
+                    "name": "Combate (Mordisco)",
+                    "skillName": "Mordisco",
+                    "specialization": "Combate"
                 },
                 "u7QHQZ2zRnu0zNNf": {
                     "name": "Mordisco"
@@ -1748,19 +2188,27 @@
             "description": "<p>Tradicionalmente, un humano normal es maldecido y ocasionalmente a partir de entonces se convierte en un monstruo, mitad humano y mitad bestia —clásicamente en luna llena. Este desafortunado puede ignorar la maldición o puede ser completamente consciente de ella. Los hombres lobo son vulnerables a la plata y no pueden cambiar de forma cuando están en contacto con este metal. Muchos no controlan sus transformaciones y no recuerdan lo que hacen en forma de lobo.</p>",
             "items": {
                 "bJrJa51MUmTputKx": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "e7qkZhV3E6J2uWYN": {
                     "name": "Combate"
                 },
                 "hCvlD5fPkZawp8Rd": {
-                    "name": "Sigilo"
+                    "name": "Sigilo",
+                    "skillName": "Sigilo",
+                    "specialization": ""
                 },
                 "jbSCZq4tK8fJPdjO": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "sm5hrTuIvRJkWFDh": {
-                    "name": "Rastrear [por olfato]"
+                    "name": "Rastrear [por olfato]",
+                    "skillName": "Rastrear [por olfato]",
+                    "specialization": ""
                 }
             }
         },
@@ -1769,19 +2217,27 @@
             "description": "<p>Los lobos pueden cazar en manadas cuando siguen manadas de alces o caribúes; también cazan solos o en parejas familiares. Los lobos son normalmente tímidos y los ataques verificados a humanos sanos se dicen que son raros o inexistentes. Sin embargo, en las historias de terror pueden ser utilizados como presagios o sirvientes de fuerzas oscuras, o estar directamente bajo el control de vampiros u otros seres del Mythos.</p>",
             "items": {
                 "1npZvZwwN8GwGqiH": {
-                    "name": "Detectar lo Oculto"
+                    "name": "Detectar lo Oculto",
+                    "skillName": "Detectar lo Oculto",
+                    "specialization": ""
                 },
                 "AvQIT5hgGnD7JPWc": {
                     "name": "Combate"
                 },
                 "DTyzQb7L3K9V5RL6": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "MkTVWFUmTEwmh54m": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "iYoZKwRhBkv9cTXE": {
-                    "name": "Rastrear [por olfato]"
+                    "name": "Rastrear [por olfato]",
+                    "skillName": "Rastrear [por olfato]",
+                    "specialization": ""
                 }
             }
         },
@@ -1793,10 +2249,14 @@
                     "name": "Combate"
                 },
                 "BqrdnSIvG4KBtBik": {
-                    "name": "Combate (Mordisco)"
+                    "name": "Combate (Mordisco)",
+                    "skillName": "Mordisco",
+                    "specialization": "Combate"
                 },
                 "GsTDFQ8hbXRMINjv": {
-                    "name": "Esquivar"
+                    "name": "Esquivar",
+                    "skillName": "Esquivar",
+                    "specialization": ""
                 },
                 "iHZ9iug3sviNLwAz": {
                     "name": "Hechizos de Invocar/Atar y Contactar, y los que el Guardián considere apropiados"
@@ -1805,7 +2265,9 @@
                     "name": "Mordisco"
                 },
                 "tOIQAAb9KAIREvmZ": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -1825,7 +2287,9 @@
                     "name": "Toque"
                 },
                 "bzunaR1pVZSpnlhV": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "pOTUa4ew3J6HL6El": {
                     "name": "Atar a Nightgaunt"
@@ -1839,7 +2303,9 @@
                     "name": "Aferrar (mnvr)"
                 },
                 "kcGLfGIyaQJNPfu5": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "nrHtwfLYWvz3ydMQ": {
                     "name": "Todos los hechizos habituales de Invocar/Atar y Contactar; el Guardián puede añadir otros a su criterio."
@@ -1865,10 +2331,14 @@
                     "name": "Rayos"
                 },
                 "RfByE1XfoUdRbMjo": {
-                    "name": "Combate (Rayos)"
+                    "name": "Combate (Rayos)",
+                    "skillName": "Rayos",
+                    "specialization": "Combate"
                 },
                 "m6MzvxZUz5NJpotO": {
-                    "name": "Combate (Esferas)"
+                    "name": "Combate (Esferas)",
+                    "skillName": "Esferas",
+                    "specialization": "Combate"
                 }
             }
         },
@@ -1877,7 +2347,9 @@
             "description": "<p>El hechizo que crea el zombi suministra los puntos de POD que lo motivan. Cada hechicero dirige lo que crea: los zombis, en su mayoría, no tienen voluntad propia. A discreción del Guardián, algunos pocos zombis pueden retener algo de su antigua personalidad o habilidades. Los zombis son seres no-muertos que obedecen las órdenes de quien los creó. No sienten dolor, no necesitan comer ni dormir, y continúan funcionando incluso con heridas graves. Solo la destrucción total del cuerpo los detiene definitivamente.</p>",
             "items": {
                 "C8xzMoyLjGSc95mV": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "wP4glI9NxrUr4E3i": {
                     "name": "Combate"
@@ -1888,7 +2360,9 @@
             "description": "<p>Zoth-Ommog tiene un cuerpo con forma de cono truncado de base ancha. Una cabeza plana, roma y vagamente reptiliana corona este torso cónico, y la cabeza está casi completamente oculta detrás de mechones arremolinados de tentáculos. Es uno de los vastagos de Cthulhu, y mora en las profundidades del océano Pacífico. Fue aprisionado bajo el suelo oceánico hace eones. Su culto se asocia con las antiguas civilizaciones de Mu y R'lyeh.</p>",
             "items": {
                 "CYSgrzdWl5wXkbVf": {
-                    "name": "Combate (Combate)"
+                    "name": "Combate (Combate)",
+                    "skillName": "Combate",
+                    "specialization": "Combate"
                 },
                 "VfGBlgYpcz3oIblI": {
                     "name": "Todos los hechizos Convocar y Contactar, más los que el Guardián considere apropiados"

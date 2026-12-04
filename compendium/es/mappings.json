@@ -3,11 +3,8 @@
         "description": "system.biography.personalDescription.value"
     },
     "Item": {
-        "description": "system.description.value",
         "specialDescription": "system.description.special",
-        "spells": {
-            "path": "system.spells",
-            "converter": "tomeSpells"
-        }
+        "skillName": "system.skillName",
+        "specialization": "system.specialization"
     }
 }
